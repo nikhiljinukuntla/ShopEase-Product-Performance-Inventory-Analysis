@@ -1,0 +1,1215 @@
+inventory_id,product_id,warehouse,stock_quantity,reorder_point,reorder_quantity,last_restock_date,unit_cost,stock_status
+80001,10001,North Hub (Delhi),28,5,13,2025-09-23,33079.0,Healthy
+80002,10002,South Hub (Bengaluru),9,5,14,2025-08-19,69053.0,Healthy
+80003,10003,North Hub (Delhi),15,7,21,2025-08-11,16585.0,Healthy
+80004,10004,North Hub (Delhi),8,6,17,2025-09-04,5727.0,Healthy
+80005,10005,East Hub (Kolkata),14,5,11,2025-09-15,55550.0,Healthy
+80006,10006,North Hub (Delhi),12,5,10,2025-08-29,2359.0,Healthy
+80007,10007,East Hub (Kolkata),10,8,24,2025-11-15,84625.0,Healthy
+80008,10008,South Hub (Bengaluru),5,5,12,2025-12-13,19118.0,Low Stock
+80009,10009,South Hub (Bengaluru),13,5,10,2025-10-25,29506.0,Healthy
+80010,10010,South Hub (Bengaluru),10,14,42,2025-09-28,43577.0,Low Stock
+80011,10011,South Hub (Bengaluru),14,5,16,2025-09-06,63239.0,Healthy
+80012,10012,East Hub (Kolkata),3,5,10,2025-09-26,29261.0,Low Stock
+80013,10013,North Hub (Delhi),10,5,17,2025-11-13,41614.0,Healthy
+80014,10014,South Hub (Bengaluru),42,9,27,2025-10-30,19625.0,Healthy
+80015,10015,East Hub (Kolkata),52,9,28,2025-08-20,62315.0,Healthy
+80016,10016,North Hub (Delhi),21,5,10,2025-10-26,62435.0,Healthy
+80017,10017,East Hub (Kolkata),4,5,13,2025-11-22,6229.0,Low Stock
+80018,10018,South Hub (Bengaluru),25,8,24,2025-09-01,87003.0,Healthy
+80019,10019,East Hub (Kolkata),44,5,14,2025-08-30,32077.0,Healthy
+80020,10020,East Hub (Kolkata),13,5,10,2025-10-02,66677.0,Healthy
+80021,10021,North Hub (Delhi),30,8,23,2025-08-17,12289.0,Healthy
+80022,10022,South Hub (Bengaluru),25,5,16,2025-09-18,3598.0,Healthy
+80023,10023,North Hub (Delhi),3,5,13,2025-09-11,24495.0,Low Stock
+80024,10024,North Hub (Delhi),11,5,14,2025-11-01,30243.0,Healthy
+80025,10025,West Hub (Mumbai),16,5,11,2025-08-29,56101.0,Healthy
+80026,10026,North Hub (Delhi),5,5,10,2025-11-12,87976.0,Low Stock
+80027,10027,North Hub (Delhi),26,6,19,2025-09-10,83105.0,Healthy
+80028,10028,West Hub (Mumbai),19,7,20,2025-08-30,52791.0,Healthy
+80029,10029,North Hub (Delhi),12,5,13,2025-10-28,9630.0,Healthy
+80030,10030,South Hub (Bengaluru),7,7,22,2025-08-24,5126.0,Low Stock
+80031,10031,East Hub (Kolkata),4,5,11,2025-08-20,39428.0,Low Stock
+80032,10032,West Hub (Mumbai),31,10,29,2025-11-30,81951.0,Healthy
+80033,10033,West Hub (Mumbai),9,5,16,2025-10-04,27195.0,Healthy
+80034,10034,North Hub (Delhi),16,8,24,2025-08-14,13228.0,Healthy
+80035,10035,West Hub (Mumbai),7,5,10,2025-11-19,6994.0,Healthy
+80036,10036,South Hub (Bengaluru),9,5,13,2025-09-29,78758.0,Healthy
+80037,10037,North Hub (Delhi),22,8,26,2025-08-15,1093.0,Healthy
+80038,10038,North Hub (Delhi),1,5,10,2025-11-03,64929.0,Low Stock
+80039,10039,South Hub (Bengaluru),10,8,24,2025-08-04,80508.0,Healthy
+80040,10040,North Hub (Delhi),4,5,10,2025-11-26,37499.0,Low Stock
+80041,10041,North Hub (Delhi),18,8,23,2025-11-24,80900.0,Healthy
+80042,10042,North Hub (Delhi),46,7,21,2025-09-14,35005.0,Healthy
+80043,10043,South Hub (Bengaluru),21,7,21,2025-09-12,31354.0,Healthy
+80044,10044,North Hub (Delhi),10,5,15,2025-08-31,68283.0,Healthy
+80045,10045,South Hub (Bengaluru),12,10,30,2025-10-14,85719.0,Healthy
+80046,10046,South Hub (Bengaluru),16,9,26,2025-11-16,11531.0,Healthy
+80047,10047,East Hub (Kolkata),7,5,12,2025-11-04,72292.0,Healthy
+80048,10048,South Hub (Bengaluru),2,5,10,2025-10-31,74251.0,Low Stock
+80049,10049,West Hub (Mumbai),10,5,17,2025-11-07,51220.0,Healthy
+80050,10050,West Hub (Mumbai),10,5,14,2025-08-12,3304.0,Healthy
+80051,10051,East Hub (Kolkata),16,5,16,2025-09-21,3538.0,Healthy
+80052,10052,North Hub (Delhi),11,10,29,2025-11-13,30564.0,Healthy
+80053,10053,West Hub (Mumbai),28,5,17,2025-11-15,91557.0,Healthy
+80054,10054,South Hub (Bengaluru),37,8,24,2025-10-31,37742.0,Healthy
+80055,10055,West Hub (Mumbai),2,5,10,2025-12-03,24358.0,Low Stock
+80056,10056,East Hub (Kolkata),1,5,12,2025-09-27,30186.0,Low Stock
+80057,10057,East Hub (Kolkata),14,6,17,2025-09-30,83793.0,Healthy
+80058,10058,North Hub (Delhi),13,7,21,2025-12-04,56507.0,Healthy
+80059,10059,West Hub (Mumbai),11,9,26,2025-11-09,82123.0,Healthy
+80060,10060,East Hub (Kolkata),9,5,12,2025-09-11,85080.0,Healthy
+80061,10061,East Hub (Kolkata),44,5,15,2025-10-01,71487.0,Healthy
+80062,10062,South Hub (Bengaluru),9,5,16,2025-10-09,33380.0,Healthy
+80063,10063,South Hub (Bengaluru),21,5,13,2025-11-16,22702.0,Healthy
+80064,10064,East Hub (Kolkata),7,7,21,2025-08-09,72972.0,Low Stock
+80065,10065,West Hub (Mumbai),21,5,16,2025-10-08,1300.0,Healthy
+80066,10066,North Hub (Delhi),22,5,16,2025-08-13,42692.0,Healthy
+80067,10067,South Hub (Bengaluru),8,5,10,2025-09-14,12462.0,Healthy
+80068,10068,South Hub (Bengaluru),1,5,10,2025-11-20,93758.0,Low Stock
+80069,10069,North Hub (Delhi),30,9,28,2025-11-27,48077.0,Healthy
+80070,10070,South Hub (Bengaluru),7,9,27,2025-09-04,31984.0,Low Stock
+80071,10071,West Hub (Mumbai),13,6,18,2025-10-29,97007.0,Healthy
+80072,10072,West Hub (Mumbai),8,5,17,2025-10-15,49971.0,Healthy
+80073,10073,North Hub (Delhi),10,5,16,2025-08-10,30378.0,Healthy
+80074,10074,North Hub (Delhi),13,6,17,2025-08-14,58737.0,Healthy
+80075,10075,East Hub (Kolkata),10,8,23,2025-11-16,5794.0,Healthy
+80076,10076,North Hub (Delhi),7,5,10,2025-09-25,91797.0,Healthy
+80077,10077,West Hub (Mumbai),27,10,30,2025-09-10,14487.0,Healthy
+80078,10078,North Hub (Delhi),12,5,10,2025-10-04,99514.0,Healthy
+80079,10079,West Hub (Mumbai),24,5,17,2025-11-20,61348.0,Healthy
+80080,10080,East Hub (Kolkata),11,5,11,2025-10-08,22237.0,Healthy
+80081,10081,East Hub (Kolkata),11,5,10,2025-09-04,34767.0,Healthy
+80082,10082,West Hub (Mumbai),46,10,29,2025-11-23,60617.0,Healthy
+80083,10083,East Hub (Kolkata),3,5,10,2025-08-22,8630.0,Low Stock
+80084,10084,North Hub (Delhi),16,7,22,2025-09-03,33188.0,Healthy
+80085,10085,South Hub (Bengaluru),14,6,18,2025-11-08,4446.0,Healthy
+80086,10086,West Hub (Mumbai),11,5,10,2025-08-09,71562.0,Healthy
+80087,10087,South Hub (Bengaluru),12,5,10,2025-08-27,52179.0,Healthy
+80088,10088,South Hub (Bengaluru),5,6,19,2025-11-06,66213.0,Low Stock
+80089,10089,East Hub (Kolkata),11,7,20,2025-08-28,68035.0,Healthy
+80090,10090,West Hub (Mumbai),60,8,25,2025-12-06,96489.0,Healthy
+80091,10091,North Hub (Delhi),8,7,21,2025-10-30,35728.0,Healthy
+80092,10092,West Hub (Mumbai),19,5,16,2025-11-18,82115.0,Healthy
+80093,10093,West Hub (Mumbai),9,6,17,2025-11-24,24430.0,Healthy
+80094,10094,South Hub (Bengaluru),5,5,12,2025-09-05,77703.0,Low Stock
+80095,10095,East Hub (Kolkata),11,6,18,2025-11-04,53788.0,Healthy
+80096,10096,East Hub (Kolkata),12,5,13,2025-08-02,8762.0,Healthy
+80097,10097,West Hub (Mumbai),24,5,14,2025-08-26,84201.0,Healthy
+80098,10098,East Hub (Kolkata),12,7,20,2025-09-05,33964.0,Healthy
+80099,10099,West Hub (Mumbai),14,5,13,2025-09-21,64318.0,Healthy
+80100,10100,North Hub (Delhi),4,5,10,2025-09-23,80462.0,Low Stock
+80101,10101,South Hub (Bengaluru),28,7,21,2025-10-10,67009.0,Healthy
+80102,10102,East Hub (Kolkata),10,5,11,2025-08-21,14773.0,Healthy
+80103,10103,West Hub (Mumbai),15,5,10,2025-10-30,64208.0,Healthy
+80104,10104,South Hub (Bengaluru),48,7,22,2025-09-28,9979.0,Healthy
+80105,10105,North Hub (Delhi),9,5,16,2025-09-15,1199.0,Healthy
+80106,10106,West Hub (Mumbai),10,6,17,2025-11-12,50934.0,Healthy
+80107,10107,East Hub (Kolkata),2,5,11,2025-10-08,66275.0,Low Stock
+80108,10108,North Hub (Delhi),6,6,19,2025-10-08,72156.0,Low Stock
+80109,10109,North Hub (Delhi),14,5,17,2025-08-26,30109.0,Healthy
+80110,10110,West Hub (Mumbai),10,5,11,2025-10-24,58217.0,Healthy
+80111,10111,North Hub (Delhi),55,7,22,2025-09-17,62484.0,Healthy
+80112,10112,East Hub (Kolkata),2,5,10,2025-09-09,9826.0,Low Stock
+80113,10113,West Hub (Mumbai),3,5,14,2025-10-31,27257.0,Low Stock
+80114,10114,South Hub (Bengaluru),23,5,16,2025-11-12,95424.0,Healthy
+80115,10115,North Hub (Delhi),16,9,27,2025-08-03,83458.0,Healthy
+80116,10116,East Hub (Kolkata),6,5,16,2025-12-01,76393.0,Healthy
+80117,10117,East Hub (Kolkata),42,6,19,2025-08-13,55737.0,Healthy
+80118,10118,South Hub (Bengaluru),3,6,19,2025-08-18,18402.0,Low Stock
+80119,10119,South Hub (Bengaluru),9,5,10,2025-10-24,30023.0,Healthy
+80120,10120,North Hub (Delhi),4,5,16,2025-10-31,66208.0,Low Stock
+80121,10121,North Hub (Delhi),25,5,13,2025-08-20,82122.0,Healthy
+80122,10122,South Hub (Bengaluru),20,8,26,2025-10-14,90164.0,Healthy
+80123,10123,East Hub (Kolkata),58,9,28,2025-10-04,1933.0,Healthy
+80124,10124,West Hub (Mumbai),24,5,14,2025-10-20,37601.0,Healthy
+80125,10125,West Hub (Mumbai),16,5,12,2025-08-10,85998.0,Healthy
+80126,10126,East Hub (Kolkata),55,8,24,2025-08-28,29378.0,Healthy
+80127,10127,East Hub (Kolkata),20,5,12,2025-12-04,84799.0,Healthy
+80128,10128,South Hub (Bengaluru),9,5,10,2025-12-08,16612.0,Healthy
+80129,10129,North Hub (Delhi),34,5,16,2025-08-07,86387.0,Healthy
+80130,10130,East Hub (Kolkata),23,5,10,2025-08-02,59432.0,Healthy
+80131,10131,South Hub (Bengaluru),3,5,10,2025-11-24,53476.0,Low Stock
+80132,10132,South Hub (Bengaluru),11,9,26,2025-09-07,13947.0,Healthy
+80133,10133,North Hub (Delhi),8,8,24,2025-10-12,80247.0,Low Stock
+80134,10134,North Hub (Delhi),10,5,15,2025-08-18,64390.0,Healthy
+80135,10135,East Hub (Kolkata),10,5,10,2025-08-24,36362.0,Healthy
+80136,10136,East Hub (Kolkata),50,8,25,2025-10-10,72994.0,Healthy
+80137,10137,West Hub (Mumbai),3,7,21,2025-09-29,76437.0,Low Stock
+80138,10138,South Hub (Bengaluru),8,5,11,2025-10-22,49387.0,Healthy
+80139,10139,West Hub (Mumbai),11,5,12,2025-10-29,74463.0,Healthy
+80140,10140,East Hub (Kolkata),10,5,12,2025-12-09,63581.0,Healthy
+80141,10141,West Hub (Mumbai),14,5,10,2025-09-29,88282.0,Healthy
+80142,10142,South Hub (Bengaluru),23,9,26,2025-10-10,39415.0,Healthy
+80143,10143,East Hub (Kolkata),23,6,20,2025-10-04,60962.0,Healthy
+80144,10144,East Hub (Kolkata),7,6,19,2025-10-01,44655.0,Healthy
+80145,10145,North Hub (Delhi),6,5,10,2025-11-30,27457.0,Healthy
+80146,10146,North Hub (Delhi),8,5,14,2025-10-10,3877.0,Healthy
+80147,10147,West Hub (Mumbai),27,7,22,2025-11-08,81295.0,Healthy
+80148,10148,North Hub (Delhi),27,6,17,2025-11-23,12700.0,Healthy
+80149,10149,West Hub (Mumbai),12,6,19,2025-12-13,78276.0,Healthy
+80150,10150,North Hub (Delhi),9,5,10,2025-11-02,65018.0,Healthy
+80151,10151,North Hub (Delhi),4,7,21,2025-09-11,5533.0,Low Stock
+80152,10152,North Hub (Delhi),16,8,25,2025-10-29,50761.0,Healthy
+80153,10153,South Hub (Bengaluru),29,7,21,2025-08-25,63229.0,Healthy
+80154,10154,West Hub (Mumbai),29,8,23,2025-08-27,51640.0,Healthy
+80155,10155,North Hub (Delhi),2,5,10,2025-11-28,79974.0,Low Stock
+80156,10156,North Hub (Delhi),28,6,19,2025-11-20,46083.0,Healthy
+80157,10157,South Hub (Bengaluru),14,5,13,2025-09-05,2775.0,Healthy
+80158,10158,West Hub (Mumbai),30,9,27,2025-11-09,77210.0,Healthy
+80159,10159,East Hub (Kolkata),21,7,20,2025-09-02,42228.0,Healthy
+80160,10160,East Hub (Kolkata),16,11,34,2025-12-03,16335.0,Healthy
+80161,10161,East Hub (Kolkata),5,6,18,2025-09-18,50739.0,Low Stock
+80162,10162,North Hub (Delhi),17,8,24,2025-10-01,66396.0,Healthy
+80163,10163,West Hub (Mumbai),5,6,17,2025-08-02,87333.0,Low Stock
+80164,10164,South Hub (Bengaluru),8,5,12,2025-09-18,52308.0,Healthy
+80165,10165,East Hub (Kolkata),13,6,18,2025-09-06,42704.0,Healthy
+80166,10166,West Hub (Mumbai),6,6,17,2025-10-14,32802.0,Low Stock
+80167,10167,West Hub (Mumbai),13,7,21,2025-09-18,2167.0,Healthy
+80168,10168,West Hub (Mumbai),7,5,12,2025-08-15,5489.0,Healthy
+80169,10169,South Hub (Bengaluru),8,6,18,2025-10-03,78868.0,Healthy
+80170,10170,South Hub (Bengaluru),22,7,22,2025-10-14,49546.0,Healthy
+80171,10171,South Hub (Bengaluru),12,9,26,2025-10-04,47773.0,Healthy
+80172,10172,North Hub (Delhi),4,5,17,2025-11-18,17384.0,Low Stock
+80173,10173,North Hub (Delhi),12,8,24,2025-11-11,37746.0,Healthy
+80174,10174,West Hub (Mumbai),6,5,12,2025-09-20,66768.0,Healthy
+80175,10175,East Hub (Kolkata),2,5,16,2025-08-18,35448.0,Low Stock
+80176,10176,South Hub (Bengaluru),14,7,22,2025-11-18,45153.0,Healthy
+80177,10177,West Hub (Mumbai),5,7,21,2025-09-29,67730.0,Low Stock
+80178,10178,West Hub (Mumbai),10,5,10,2025-08-28,7160.0,Healthy
+80179,10179,South Hub (Bengaluru),11,7,21,2025-11-04,3114.0,Healthy
+80180,10180,North Hub (Delhi),17,5,13,2025-09-18,88937.0,Healthy
+80181,10181,West Hub (Mumbai),14,6,18,2025-08-28,36577.0,Healthy
+80182,10182,West Hub (Mumbai),28,8,24,2025-08-09,43935.0,Healthy
+80183,10183,South Hub (Bengaluru),12,6,19,2025-11-30,92478.0,Healthy
+80184,10184,East Hub (Kolkata),3,5,10,2025-11-23,84816.0,Low Stock
+80185,10185,West Hub (Mumbai),26,5,13,2025-11-20,20974.0,Healthy
+80186,10186,North Hub (Delhi),26,5,11,2025-10-01,11238.0,Healthy
+80187,10187,East Hub (Kolkata),21,5,10,2025-12-11,9293.0,Healthy
+80188,10188,East Hub (Kolkata),15,5,14,2025-11-28,7698.0,Healthy
+80189,10189,South Hub (Bengaluru),26,8,25,2025-09-23,88950.0,Healthy
+80190,10190,North Hub (Delhi),4,5,13,2025-09-01,81725.0,Low Stock
+80191,10191,West Hub (Mumbai),3,5,11,2025-09-19,11439.0,Low Stock
+80192,10192,South Hub (Bengaluru),32,7,21,2025-09-22,56040.0,Healthy
+80193,10193,North Hub (Delhi),18,5,10,2025-11-19,66443.0,Healthy
+80194,10194,West Hub (Mumbai),11,7,22,2025-10-03,29312.0,Healthy
+80195,10195,North Hub (Delhi),24,5,15,2025-12-01,67787.0,Healthy
+80196,10196,South Hub (Bengaluru),53,9,26,2025-10-30,96756.0,Healthy
+80197,10197,East Hub (Kolkata),25,5,12,2025-10-01,34119.0,Healthy
+80198,10198,North Hub (Delhi),6,5,14,2025-12-03,30284.0,Healthy
+80199,10199,East Hub (Kolkata),7,5,14,2025-09-04,83670.0,Healthy
+80200,10200,West Hub (Mumbai),11,5,10,2025-08-19,68565.0,Healthy
+80201,10201,East Hub (Kolkata),15,5,10,2025-08-24,9630.0,Healthy
+80202,10202,North Hub (Delhi),4,6,19,2025-09-15,45633.0,Low Stock
+80203,10203,North Hub (Delhi),54,6,20,2025-09-18,28695.0,Healthy
+80204,10204,North Hub (Delhi),4,5,16,2025-08-24,41448.0,Low Stock
+80205,10205,South Hub (Bengaluru),3,5,10,2025-12-04,94087.0,Low Stock
+80206,10206,West Hub (Mumbai),5,5,10,2025-08-25,28291.0,Low Stock
+80207,10207,West Hub (Mumbai),3,7,22,2025-09-03,89949.0,Low Stock
+80208,10208,West Hub (Mumbai),38,8,25,2025-12-04,61520.0,Healthy
+80209,10209,North Hub (Delhi),17,5,10,2025-12-09,29581.0,Healthy
+80210,10210,North Hub (Delhi),28,5,11,2025-09-25,61502.0,Healthy
+80211,10211,South Hub (Bengaluru),8,5,13,2025-10-25,3536.0,Healthy
+80212,10212,South Hub (Bengaluru),20,5,14,2025-10-29,602.0,Healthy
+80213,10213,East Hub (Kolkata),11,5,12,2025-12-09,432.0,Healthy
+80214,10214,East Hub (Kolkata),3,5,10,2025-09-13,1956.0,Low Stock
+80215,10215,South Hub (Bengaluru),21,5,10,2025-12-09,2100.0,Healthy
+80216,10216,South Hub (Bengaluru),27,6,18,2025-11-27,768.0,Healthy
+80217,10217,East Hub (Kolkata),6,5,10,2025-12-08,3575.0,Healthy
+80218,10218,South Hub (Bengaluru),9,5,16,2025-11-01,526.0,Healthy
+80219,10219,South Hub (Bengaluru),7,5,10,2025-10-18,453.0,Healthy
+80220,10220,East Hub (Kolkata),5,5,10,2025-08-17,4083.0,Low Stock
+80221,10221,North Hub (Delhi),4,5,14,2025-11-19,469.0,Low Stock
+80222,10222,South Hub (Bengaluru),6,5,10,2025-08-21,2047.0,Healthy
+80223,10223,South Hub (Bengaluru),28,7,20,2025-08-24,3394.0,Healthy
+80224,10224,South Hub (Bengaluru),16,8,25,2025-12-10,4433.0,Healthy
+80225,10225,East Hub (Kolkata),15,5,17,2025-11-04,2262.0,Healthy
+80226,10226,North Hub (Delhi),3,5,13,2025-11-26,3801.0,Low Stock
+80227,10227,South Hub (Bengaluru),9,5,13,2025-09-03,1870.0,Healthy
+80228,10228,North Hub (Delhi),8,5,12,2025-11-08,698.0,Healthy
+80229,10229,West Hub (Mumbai),13,5,14,2025-08-05,221.0,Healthy
+80230,10230,East Hub (Kolkata),2,6,19,2025-12-08,494.0,Low Stock
+80231,10231,West Hub (Mumbai),8,6,19,2025-11-09,687.0,Healthy
+80232,10232,West Hub (Mumbai),50,7,22,2025-12-14,3621.0,Healthy
+80233,10233,South Hub (Bengaluru),29,9,28,2025-12-10,4985.0,Healthy
+80234,10234,East Hub (Kolkata),4,5,10,2025-09-30,1326.0,Low Stock
+80235,10235,North Hub (Delhi),26,10,30,2025-12-04,1026.0,Healthy
+80236,10236,West Hub (Mumbai),13,7,21,2025-08-16,185.0,Healthy
+80237,10237,East Hub (Kolkata),8,5,10,2025-11-08,318.0,Healthy
+80238,10238,South Hub (Bengaluru),28,5,14,2025-08-31,2207.0,Healthy
+80239,10239,West Hub (Mumbai),36,11,34,2025-08-10,507.0,Healthy
+80240,10240,North Hub (Delhi),7,5,12,2025-08-07,4762.0,Healthy
+80241,10241,West Hub (Mumbai),4,7,21,2025-09-13,2950.0,Low Stock
+80242,10242,East Hub (Kolkata),7,5,12,2025-12-07,2231.0,Healthy
+80243,10243,North Hub (Delhi),1,5,10,2025-11-08,2529.0,Low Stock
+80244,10244,South Hub (Bengaluru),39,6,20,2025-11-27,412.0,Healthy
+80245,10245,East Hub (Kolkata),31,8,25,2025-11-25,4044.0,Healthy
+80246,10246,West Hub (Mumbai),25,5,13,2025-11-17,2242.0,Healthy
+80247,10247,South Hub (Bengaluru),3,6,18,2025-08-24,1661.0,Low Stock
+80248,10248,South Hub (Bengaluru),37,6,17,2025-08-05,2510.0,Healthy
+80249,10249,South Hub (Bengaluru),8,5,10,2025-08-29,3411.0,Healthy
+80250,10250,East Hub (Kolkata),21,5,10,2025-08-26,3973.0,Healthy
+80251,10251,East Hub (Kolkata),2,5,11,2025-10-19,3459.0,Low Stock
+80252,10252,South Hub (Bengaluru),50,8,23,2025-08-01,1458.0,Healthy
+80253,10253,South Hub (Bengaluru),11,9,28,2025-08-31,3863.0,Healthy
+80254,10254,West Hub (Mumbai),26,8,26,2025-08-04,3993.0,Healthy
+80255,10255,North Hub (Delhi),4,7,22,2025-09-26,4323.0,Low Stock
+80256,10256,South Hub (Bengaluru),28,5,12,2025-09-16,3192.0,Healthy
+80257,10257,North Hub (Delhi),11,9,27,2025-11-15,4012.0,Healthy
+80258,10258,East Hub (Kolkata),12,10,30,2025-10-13,446.0,Healthy
+80259,10259,East Hub (Kolkata),47,6,17,2025-08-18,1744.0,Healthy
+80260,10260,South Hub (Bengaluru),5,5,12,2025-10-14,5510.0,Low Stock
+80261,10261,South Hub (Bengaluru),16,5,17,2025-10-06,3138.0,Healthy
+80262,10262,North Hub (Delhi),30,9,28,2025-10-31,4208.0,Healthy
+80263,10263,North Hub (Delhi),16,5,16,2025-11-28,4223.0,Healthy
+80264,10264,East Hub (Kolkata),28,5,14,2025-09-12,2327.0,Healthy
+80265,10265,West Hub (Mumbai),40,8,26,2025-11-21,376.0,Healthy
+80266,10266,East Hub (Kolkata),15,6,19,2025-08-11,3317.0,Healthy
+80267,10267,West Hub (Mumbai),36,8,24,2025-10-22,4834.0,Healthy
+80268,10268,South Hub (Bengaluru),56,9,26,2025-12-01,3222.0,Healthy
+80269,10269,West Hub (Mumbai),17,7,22,2025-08-02,4619.0,Healthy
+80270,10270,South Hub (Bengaluru),22,7,21,2025-08-23,2633.0,Healthy
+80271,10271,East Hub (Kolkata),6,8,25,2025-11-19,4547.0,Low Stock
+80272,10272,South Hub (Bengaluru),15,5,10,2025-10-26,1180.0,Healthy
+80273,10273,North Hub (Delhi),22,7,21,2025-09-18,3283.0,Healthy
+80274,10274,South Hub (Bengaluru),4,5,16,2025-11-10,664.0,Low Stock
+80275,10275,North Hub (Delhi),12,8,23,2025-10-18,2391.0,Healthy
+80276,10276,East Hub (Kolkata),6,5,10,2025-11-25,2313.0,Healthy
+80277,10277,North Hub (Delhi),4,8,24,2025-08-01,2743.0,Low Stock
+80278,10278,West Hub (Mumbai),8,5,14,2025-09-13,4512.0,Healthy
+80279,10279,South Hub (Bengaluru),12,6,19,2025-11-21,944.0,Healthy
+80280,10280,North Hub (Delhi),13,5,10,2025-08-16,3613.0,Healthy
+80281,10281,North Hub (Delhi),14,10,29,2025-08-30,3902.0,Healthy
+80282,10282,East Hub (Kolkata),3,5,11,2025-09-05,961.0,Low Stock
+80283,10283,South Hub (Bengaluru),16,9,26,2025-09-08,1782.0,Healthy
+80284,10284,North Hub (Delhi),12,5,10,2025-10-19,2088.0,Healthy
+80285,10285,East Hub (Kolkata),1,5,12,2025-09-13,4739.0,Low Stock
+80286,10286,South Hub (Bengaluru),31,6,17,2025-11-21,2353.0,Healthy
+80287,10287,North Hub (Delhi),12,6,20,2025-11-27,1970.0,Healthy
+80288,10288,North Hub (Delhi),44,7,22,2025-11-23,3590.0,Healthy
+80289,10289,South Hub (Bengaluru),28,9,26,2025-10-17,734.0,Healthy
+80290,10290,West Hub (Mumbai),4,5,10,2025-10-30,2740.0,Low Stock
+80291,10291,South Hub (Bengaluru),37,6,19,2025-09-02,1949.0,Healthy
+80292,10292,South Hub (Bengaluru),10,5,10,2025-09-09,2679.0,Healthy
+80293,10293,West Hub (Mumbai),25,6,17,2025-10-09,3497.0,Healthy
+80294,10294,North Hub (Delhi),3,5,10,2025-10-19,599.0,Low Stock
+80295,10295,South Hub (Bengaluru),45,9,27,2025-12-01,876.0,Healthy
+80296,10296,West Hub (Mumbai),56,8,24,2025-09-21,786.0,Healthy
+80297,10297,West Hub (Mumbai),31,7,21,2025-08-19,1093.0,Healthy
+80298,10298,East Hub (Kolkata),10,5,16,2025-08-12,4498.0,Healthy
+80299,10299,North Hub (Delhi),29,8,24,2025-11-17,3759.0,Healthy
+80300,10300,South Hub (Bengaluru),6,7,21,2025-11-29,1266.0,Low Stock
+80301,10301,West Hub (Mumbai),33,7,21,2025-12-01,1051.0,Healthy
+80302,10302,North Hub (Delhi),15,10,29,2025-09-29,1163.0,Healthy
+80303,10303,East Hub (Kolkata),55,8,23,2025-08-26,753.0,Healthy
+80304,10304,South Hub (Bengaluru),23,10,29,2025-09-12,1209.0,Healthy
+80305,10305,West Hub (Mumbai),4,5,11,2025-09-01,2395.0,Low Stock
+80306,10306,East Hub (Kolkata),7,8,23,2025-09-13,314.0,Low Stock
+80307,10307,East Hub (Kolkata),13,8,24,2025-10-06,3651.0,Healthy
+80308,10308,East Hub (Kolkata),3,5,15,2025-09-28,3680.0,Low Stock
+80309,10309,North Hub (Delhi),4,7,20,2025-09-05,494.0,Low Stock
+80310,10310,South Hub (Bengaluru),23,13,37,2025-09-29,3659.0,Healthy
+80311,10311,South Hub (Bengaluru),13,6,17,2025-11-28,1158.0,Healthy
+80312,10312,South Hub (Bengaluru),9,6,18,2025-08-18,1948.0,Healthy
+80313,10313,West Hub (Mumbai),3,5,10,2025-09-20,3272.0,Low Stock
+80314,10314,East Hub (Kolkata),26,5,13,2025-08-14,2164.0,Healthy
+80315,10315,South Hub (Bengaluru),7,5,11,2025-11-01,370.0,Healthy
+80316,10316,West Hub (Mumbai),21,7,21,2025-10-24,3064.0,Healthy
+80317,10317,West Hub (Mumbai),46,10,29,2025-12-10,2583.0,Healthy
+80318,10318,South Hub (Bengaluru),8,7,21,2025-11-05,690.0,Healthy
+80319,10319,West Hub (Mumbai),3,6,17,2025-11-23,2967.0,Low Stock
+80320,10320,East Hub (Kolkata),6,5,16,2025-08-09,1517.0,Healthy
+80321,10321,West Hub (Mumbai),34,6,18,2025-08-24,278.0,Healthy
+80322,10322,South Hub (Bengaluru),8,5,13,2025-08-11,1250.0,Healthy
+80323,10323,South Hub (Bengaluru),35,7,22,2025-09-16,633.0,Healthy
+80324,10324,North Hub (Delhi),25,5,16,2025-09-30,2809.0,Healthy
+80325,10325,South Hub (Bengaluru),46,8,26,2025-08-09,3943.0,Healthy
+80326,10326,East Hub (Kolkata),3,5,13,2025-11-12,572.0,Low Stock
+80327,10327,West Hub (Mumbai),49,8,23,2025-08-20,2707.0,Healthy
+80328,10328,East Hub (Kolkata),6,5,11,2025-11-24,2532.0,Healthy
+80329,10329,East Hub (Kolkata),17,5,11,2025-08-28,1598.0,Healthy
+80330,10330,North Hub (Delhi),10,5,12,2025-12-09,3171.0,Healthy
+80331,10331,West Hub (Mumbai),19,7,22,2025-11-02,1538.0,Healthy
+80332,10332,East Hub (Kolkata),7,5,12,2025-08-28,3356.0,Healthy
+80333,10333,South Hub (Bengaluru),6,5,12,2025-08-25,734.0,Healthy
+80334,10334,South Hub (Bengaluru),2,5,12,2025-10-08,1507.0,Low Stock
+80335,10335,East Hub (Kolkata),10,5,12,2025-08-30,1140.0,Healthy
+80336,10336,South Hub (Bengaluru),2,5,10,2025-09-18,850.0,Low Stock
+80337,10337,East Hub (Kolkata),13,5,14,2025-11-23,543.0,Healthy
+80338,10338,East Hub (Kolkata),27,9,27,2025-12-12,1755.0,Healthy
+80339,10339,East Hub (Kolkata),3,6,19,2025-10-29,727.0,Low Stock
+80340,10340,East Hub (Kolkata),4,5,16,2025-09-03,4165.0,Low Stock
+80341,10341,East Hub (Kolkata),42,6,17,2025-10-24,4433.0,Healthy
+80342,10342,North Hub (Delhi),10,5,16,2025-11-15,922.0,Healthy
+80343,10343,North Hub (Delhi),5,5,11,2025-11-04,4517.0,Low Stock
+80344,10344,East Hub (Kolkata),20,5,16,2025-10-16,3132.0,Healthy
+80345,10345,North Hub (Delhi),14,8,25,2025-09-09,4284.0,Healthy
+80346,10346,West Hub (Mumbai),15,5,10,2025-08-06,1760.0,Healthy
+80347,10347,South Hub (Bengaluru),25,9,27,2025-11-27,2836.0,Healthy
+80348,10348,West Hub (Mumbai),13,5,11,2025-10-24,685.0,Healthy
+80349,10349,South Hub (Bengaluru),7,5,12,2025-11-09,1500.0,Healthy
+80350,10350,West Hub (Mumbai),13,5,15,2025-10-21,909.0,Healthy
+80351,10351,South Hub (Bengaluru),33,8,24,2025-11-26,3155.0,Healthy
+80352,10352,North Hub (Delhi),5,5,13,2025-10-11,2011.0,Low Stock
+80353,10353,East Hub (Kolkata),38,5,16,2025-12-09,384.0,Healthy
+80354,10354,West Hub (Mumbai),6,5,16,2025-12-07,1514.0,Healthy
+80355,10355,East Hub (Kolkata),5,5,12,2025-08-16,1291.0,Low Stock
+80356,10356,North Hub (Delhi),19,5,14,2025-10-20,3670.0,Healthy
+80357,10357,East Hub (Kolkata),29,5,16,2025-10-19,2499.0,Healthy
+80358,10358,East Hub (Kolkata),18,5,16,2025-12-14,1547.0,Healthy
+80359,10359,North Hub (Delhi),8,9,26,2025-11-26,3439.0,Low Stock
+80360,10360,North Hub (Delhi),20,5,16,2025-11-29,695.0,Healthy
+80361,10361,North Hub (Delhi),33,8,24,2025-10-10,5194.0,Healthy
+80362,10362,South Hub (Bengaluru),40,9,28,2025-12-03,441.0,Healthy
+80363,10363,North Hub (Delhi),41,8,23,2025-09-12,2551.0,Healthy
+80364,10364,South Hub (Bengaluru),27,6,17,2025-11-21,744.0,Healthy
+80365,10365,North Hub (Delhi),4,5,14,2025-10-17,1267.0,Low Stock
+80366,10366,South Hub (Bengaluru),38,6,18,2025-11-22,842.0,Healthy
+80367,10367,East Hub (Kolkata),9,5,10,2025-08-06,3319.0,Healthy
+80368,10368,South Hub (Bengaluru),16,6,19,2025-09-13,1623.0,Healthy
+80369,10369,North Hub (Delhi),35,5,15,2025-08-10,1807.0,Healthy
+80370,10370,North Hub (Delhi),3,5,10,2025-09-05,2367.0,Low Stock
+80371,10371,North Hub (Delhi),32,7,21,2025-12-04,2550.0,Healthy
+80372,10372,West Hub (Mumbai),9,5,14,2025-08-01,3738.0,Healthy
+80373,10373,West Hub (Mumbai),8,9,26,2025-10-27,1090.0,Low Stock
+80374,10374,East Hub (Kolkata),9,5,15,2025-11-19,1970.0,Healthy
+80375,10375,West Hub (Mumbai),19,6,19,2025-12-14,4298.0,Healthy
+80376,10376,West Hub (Mumbai),19,6,17,2025-09-11,608.0,Healthy
+80377,10377,West Hub (Mumbai),31,7,22,2025-11-16,3358.0,Healthy
+80378,10378,South Hub (Bengaluru),9,5,12,2025-10-10,742.0,Healthy
+80379,10379,South Hub (Bengaluru),5,5,11,2025-09-30,3094.0,Low Stock
+80380,10380,North Hub (Delhi),31,6,19,2025-10-14,3976.0,Healthy
+80381,10381,East Hub (Kolkata),13,5,14,2025-12-10,951.0,Healthy
+80382,10382,West Hub (Mumbai),16,5,10,2025-11-01,1233.0,Healthy
+80383,10383,North Hub (Delhi),34,6,17,2025-08-10,317.0,Healthy
+80384,10384,North Hub (Delhi),46,10,31,2025-08-17,3290.0,Healthy
+80385,10385,North Hub (Delhi),19,11,32,2025-10-01,1591.0,Healthy
+80386,10386,West Hub (Mumbai),25,6,18,2025-10-02,606.0,Healthy
+80387,10387,North Hub (Delhi),4,7,21,2025-09-11,803.0,Low Stock
+80388,10388,North Hub (Delhi),3,5,10,2025-12-10,4486.0,Low Stock
+80389,10389,West Hub (Mumbai),18,8,23,2025-12-09,1159.0,Healthy
+80390,10390,West Hub (Mumbai),65,9,27,2025-12-06,3424.0,Healthy
+80391,10391,North Hub (Delhi),14,7,22,2025-10-31,3431.0,Healthy
+80392,10392,East Hub (Kolkata),33,5,15,2025-10-01,1446.0,Healthy
+80393,10393,North Hub (Delhi),25,7,22,2025-09-04,880.0,Healthy
+80394,10394,East Hub (Kolkata),42,6,18,2025-12-11,3063.0,Healthy
+80395,10395,East Hub (Kolkata),4,5,11,2025-11-27,1989.0,Low Stock
+80396,10396,North Hub (Delhi),5,5,10,2025-10-31,870.0,Low Stock
+80397,10397,North Hub (Delhi),50,7,20,2025-09-02,2480.0,Healthy
+80398,10398,South Hub (Bengaluru),15,5,17,2025-12-12,217.0,Healthy
+80399,10399,East Hub (Kolkata),14,5,16,2025-09-16,4515.0,Healthy
+80400,10400,East Hub (Kolkata),1,5,10,2025-09-28,2961.0,Low Stock
+80401,10401,West Hub (Mumbai),54,7,22,2025-11-30,3997.0,Healthy
+80402,10402,West Hub (Mumbai),8,5,10,2025-12-06,2809.0,Healthy
+80403,10403,South Hub (Bengaluru),12,5,11,2025-12-14,2005.0,Healthy
+80404,10404,East Hub (Kolkata),8,8,26,2025-08-14,3918.0,Low Stock
+80405,10405,North Hub (Delhi),4,6,17,2025-08-29,2648.0,Low Stock
+80406,10406,East Hub (Kolkata),43,6,17,2025-10-22,4276.0,Healthy
+80407,10407,West Hub (Mumbai),4,5,10,2025-11-24,645.0,Low Stock
+80408,10408,North Hub (Delhi),9,5,12,2025-11-16,4297.0,Healthy
+80409,10409,West Hub (Mumbai),20,7,21,2025-09-08,3104.0,Healthy
+80410,10410,West Hub (Mumbai),11,7,22,2025-11-11,452.0,Healthy
+80411,10411,West Hub (Mumbai),5,5,10,2025-09-20,27092.0,Low Stock
+80412,10412,West Hub (Mumbai),12,5,10,2025-09-16,10149.0,Healthy
+80413,10413,West Hub (Mumbai),4,5,12,2025-11-13,13740.0,Low Stock
+80414,10414,East Hub (Kolkata),11,5,11,2025-10-01,10696.0,Healthy
+80415,10415,East Hub (Kolkata),9,5,12,2025-12-11,21924.0,Healthy
+80416,10416,South Hub (Bengaluru),6,5,15,2025-10-17,6768.0,Healthy
+80417,10417,South Hub (Bengaluru),4,5,10,2025-10-11,4653.0,Low Stock
+80418,10418,North Hub (Delhi),0,5,10,2025-08-25,15007.0,Out of Stock
+80419,10419,East Hub (Kolkata),34,6,18,2025-12-04,27904.0,Healthy
+80420,10420,South Hub (Bengaluru),3,5,10,2025-08-13,16343.0,Low Stock
+80421,10421,South Hub (Bengaluru),13,5,13,2025-10-27,485.0,Healthy
+80422,10422,East Hub (Kolkata),26,6,19,2025-10-07,4560.0,Healthy
+80423,10423,East Hub (Kolkata),19,6,18,2025-08-27,4575.0,Healthy
+80424,10424,North Hub (Delhi),3,5,11,2025-11-24,2215.0,Low Stock
+80425,10425,East Hub (Kolkata),11,6,19,2025-10-15,14321.0,Healthy
+80426,10426,East Hub (Kolkata),1,5,12,2025-11-18,1922.0,Low Stock
+80427,10427,East Hub (Kolkata),17,5,17,2025-11-01,5477.0,Healthy
+80428,10428,West Hub (Mumbai),18,5,10,2025-08-13,6684.0,Healthy
+80429,10429,North Hub (Delhi),16,5,13,2025-11-25,1204.0,Healthy
+80430,10430,South Hub (Bengaluru),41,5,17,2025-08-24,18793.0,Healthy
+80431,10431,East Hub (Kolkata),8,5,10,2025-10-28,23039.0,Healthy
+80432,10432,North Hub (Delhi),13,5,10,2025-10-16,15680.0,Healthy
+80433,10433,East Hub (Kolkata),5,5,14,2025-11-23,11584.0,Low Stock
+80434,10434,North Hub (Delhi),37,6,19,2025-12-11,5105.0,Healthy
+80435,10435,South Hub (Bengaluru),19,6,18,2025-12-10,21763.0,Healthy
+80436,10436,North Hub (Delhi),11,6,17,2025-11-22,11777.0,Healthy
+80437,10437,East Hub (Kolkata),9,5,10,2025-10-16,19413.0,Healthy
+80438,10438,North Hub (Delhi),3,5,10,2025-09-15,960.0,Low Stock
+80439,10439,South Hub (Bengaluru),4,5,14,2025-12-09,19953.0,Low Stock
+80440,10440,West Hub (Mumbai),6,5,10,2025-09-15,997.0,Healthy
+80441,10441,East Hub (Kolkata),23,9,26,2025-11-23,6495.0,Healthy
+80442,10442,East Hub (Kolkata),2,5,10,2025-08-14,789.0,Low Stock
+80443,10443,South Hub (Bengaluru),15,5,10,2025-08-23,25740.0,Healthy
+80444,10444,North Hub (Delhi),5,5,10,2025-09-19,20680.0,Low Stock
+80445,10445,West Hub (Mumbai),8,5,11,2025-11-12,3264.0,Healthy
+80446,10446,South Hub (Bengaluru),6,6,18,2025-09-03,18846.0,Low Stock
+80447,10447,West Hub (Mumbai),19,5,10,2025-10-09,25075.0,Healthy
+80448,10448,South Hub (Bengaluru),1,5,10,2025-10-06,21362.0,Low Stock
+80449,10449,East Hub (Kolkata),8,5,10,2025-10-18,7609.0,Healthy
+80450,10450,North Hub (Delhi),14,5,12,2025-10-21,572.0,Healthy
+80451,10451,West Hub (Mumbai),2,5,10,2025-09-05,7084.0,Low Stock
+80452,10452,West Hub (Mumbai),11,5,14,2025-10-30,5274.0,Healthy
+80453,10453,South Hub (Bengaluru),9,6,18,2025-08-22,10903.0,Healthy
+80454,10454,South Hub (Bengaluru),13,5,10,2025-11-03,25099.0,Healthy
+80455,10455,East Hub (Kolkata),2,5,10,2025-08-17,7968.0,Low Stock
+80456,10456,West Hub (Mumbai),4,5,10,2025-11-02,18555.0,Low Stock
+80457,10457,South Hub (Bengaluru),1,5,10,2025-08-20,18815.0,Low Stock
+80458,10458,South Hub (Bengaluru),23,5,13,2025-08-02,16524.0,Healthy
+80459,10459,East Hub (Kolkata),4,5,11,2025-10-07,7503.0,Low Stock
+80460,10460,North Hub (Delhi),3,5,13,2025-11-20,24843.0,Low Stock
+80461,10461,East Hub (Kolkata),4,5,12,2025-09-01,25518.0,Low Stock
+80462,10462,East Hub (Kolkata),6,5,10,2025-09-26,23764.0,Healthy
+80463,10463,East Hub (Kolkata),5,9,26,2025-11-22,14350.0,Low Stock
+80464,10464,West Hub (Mumbai),6,5,13,2025-11-12,7852.0,Healthy
+80465,10465,South Hub (Bengaluru),2,5,12,2025-08-05,19960.0,Low Stock
+80466,10466,West Hub (Mumbai),9,5,14,2025-10-23,3756.0,Healthy
+80467,10467,South Hub (Bengaluru),21,5,14,2025-11-30,28568.0,Healthy
+80468,10468,South Hub (Bengaluru),8,5,10,2025-08-04,5488.0,Healthy
+80469,10469,East Hub (Kolkata),34,6,18,2025-09-01,580.0,Healthy
+80470,10470,North Hub (Delhi),9,5,14,2025-08-26,3474.0,Healthy
+80471,10471,North Hub (Delhi),19,5,15,2025-08-10,7975.0,Healthy
+80472,10472,North Hub (Delhi),9,5,16,2025-10-03,17161.0,Healthy
+80473,10473,West Hub (Mumbai),2,5,12,2025-10-07,7064.0,Low Stock
+80474,10474,West Hub (Mumbai),15,5,14,2025-11-24,3609.0,Healthy
+80475,10475,North Hub (Delhi),40,5,13,2025-10-08,24811.0,Healthy
+80476,10476,North Hub (Delhi),8,7,20,2025-11-24,16722.0,Healthy
+80477,10477,East Hub (Kolkata),13,5,10,2025-08-05,4569.0,Healthy
+80478,10478,East Hub (Kolkata),11,5,10,2025-11-15,12767.0,Healthy
+80479,10479,South Hub (Bengaluru),2,5,12,2025-11-07,17365.0,Low Stock
+80480,10480,West Hub (Mumbai),2,5,12,2025-08-29,4608.0,Low Stock
+80481,10481,West Hub (Mumbai),13,5,13,2025-10-03,2460.0,Healthy
+80482,10482,North Hub (Delhi),18,5,13,2025-08-30,7522.0,Healthy
+80483,10483,West Hub (Mumbai),10,5,11,2025-12-10,8916.0,Healthy
+80484,10484,East Hub (Kolkata),17,5,17,2025-10-12,22384.0,Healthy
+80485,10485,East Hub (Kolkata),7,5,10,2025-12-08,16746.0,Healthy
+80486,10486,North Hub (Delhi),4,5,14,2025-10-17,16841.0,Low Stock
+80487,10487,North Hub (Delhi),37,5,16,2025-12-05,23345.0,Healthy
+80488,10488,South Hub (Bengaluru),4,5,10,2025-11-24,1113.0,Low Stock
+80489,10489,North Hub (Delhi),3,5,10,2025-08-24,19868.0,Low Stock
+80490,10490,North Hub (Delhi),5,5,10,2025-11-14,14149.0,Low Stock
+80491,10491,North Hub (Delhi),10,5,10,2025-09-21,9040.0,Healthy
+80492,10492,East Hub (Kolkata),12,5,13,2025-10-05,3656.0,Healthy
+80493,10493,South Hub (Bengaluru),7,8,23,2025-09-05,21365.0,Low Stock
+80494,10494,North Hub (Delhi),26,5,16,2025-08-25,20581.0,Healthy
+80495,10495,West Hub (Mumbai),18,5,10,2025-12-12,6587.0,Healthy
+80496,10496,South Hub (Bengaluru),5,8,25,2025-11-11,22007.0,Low Stock
+80497,10497,North Hub (Delhi),3,5,10,2025-08-10,7831.0,Low Stock
+80498,10498,East Hub (Kolkata),4,5,10,2025-08-06,11978.0,Low Stock
+80499,10499,East Hub (Kolkata),45,6,18,2025-12-08,29842.0,Healthy
+80500,10500,West Hub (Mumbai),6,5,11,2025-10-14,28263.0,Healthy
+80501,10501,West Hub (Mumbai),9,5,10,2025-10-29,5449.0,Healthy
+80502,10502,West Hub (Mumbai),20,7,22,2025-08-10,23725.0,Healthy
+80503,10503,South Hub (Bengaluru),15,6,18,2025-08-11,22463.0,Healthy
+80504,10504,East Hub (Kolkata),22,5,14,2025-08-01,18109.0,Healthy
+80505,10505,East Hub (Kolkata),5,5,10,2025-11-19,7424.0,Low Stock
+80506,10506,South Hub (Bengaluru),5,5,10,2025-10-17,5585.0,Low Stock
+80507,10507,West Hub (Mumbai),9,5,10,2025-12-02,31535.0,Healthy
+80508,10508,West Hub (Mumbai),6,5,10,2025-08-14,17971.0,Healthy
+80509,10509,West Hub (Mumbai),4,5,10,2025-12-09,5275.0,Low Stock
+80510,10510,East Hub (Kolkata),13,7,21,2025-08-16,30631.0,Healthy
+80511,10511,West Hub (Mumbai),3,5,10,2025-12-08,21713.0,Low Stock
+80512,10512,North Hub (Delhi),1,5,10,2025-09-24,23128.0,Low Stock
+80513,10513,North Hub (Delhi),16,5,10,2025-11-14,27846.0,Healthy
+80514,10514,North Hub (Delhi),10,5,12,2025-10-22,22557.0,Healthy
+80515,10515,West Hub (Mumbai),7,5,11,2025-12-12,8468.0,Healthy
+80516,10516,North Hub (Delhi),11,5,11,2025-10-23,1171.0,Healthy
+80517,10517,West Hub (Mumbai),9,6,20,2025-10-02,7625.0,Healthy
+80518,10518,North Hub (Delhi),11,5,10,2025-08-04,2227.0,Healthy
+80519,10519,South Hub (Bengaluru),12,5,10,2025-12-01,9333.0,Healthy
+80520,10520,East Hub (Kolkata),4,5,10,2025-08-05,2148.0,Low Stock
+80521,10521,North Hub (Delhi),2,5,14,2025-11-25,14423.0,Low Stock
+80522,10522,South Hub (Bengaluru),3,5,12,2025-11-18,9047.0,Low Stock
+80523,10523,West Hub (Mumbai),4,5,13,2025-12-04,25005.0,Low Stock
+80524,10524,East Hub (Kolkata),10,5,17,2025-09-07,7925.0,Healthy
+80525,10525,West Hub (Mumbai),6,7,22,2025-08-22,29218.0,Low Stock
+80526,10526,West Hub (Mumbai),10,6,17,2025-10-01,25374.0,Healthy
+80527,10527,East Hub (Kolkata),6,5,10,2025-09-15,24950.0,Healthy
+80528,10528,South Hub (Bengaluru),40,5,17,2025-09-26,30530.0,Healthy
+80529,10529,South Hub (Bengaluru),3,5,11,2025-10-07,23149.0,Low Stock
+80530,10530,West Hub (Mumbai),7,5,10,2025-08-10,13550.0,Healthy
+80531,10531,North Hub (Delhi),2,5,10,2025-08-10,21763.0,Low Stock
+80532,10532,East Hub (Kolkata),33,5,12,2025-10-22,23071.0,Healthy
+80533,10533,East Hub (Kolkata),2,5,13,2025-10-26,11493.0,Low Stock
+80534,10534,East Hub (Kolkata),5,5,13,2025-11-12,7931.0,Low Stock
+80535,10535,North Hub (Delhi),9,5,10,2025-08-29,11140.0,Healthy
+80536,10536,North Hub (Delhi),5,5,10,2025-10-05,9476.0,Low Stock
+80537,10537,West Hub (Mumbai),14,5,16,2025-08-24,1556.0,Healthy
+80538,10538,South Hub (Bengaluru),28,5,11,2025-09-16,29535.0,Healthy
+80539,10539,North Hub (Delhi),10,5,16,2025-08-25,10695.0,Healthy
+80540,10540,North Hub (Delhi),13,5,12,2025-10-13,5587.0,Healthy
+80541,10541,East Hub (Kolkata),4,5,10,2025-10-02,25937.0,Low Stock
+80542,10542,West Hub (Mumbai),2,5,11,2025-08-29,10856.0,Low Stock
+80543,10543,North Hub (Delhi),12,5,16,2025-10-27,27918.0,Healthy
+80544,10544,South Hub (Bengaluru),41,8,25,2025-10-12,19835.0,Healthy
+80545,10545,North Hub (Delhi),23,6,17,2025-11-24,31386.0,Healthy
+80546,10546,West Hub (Mumbai),11,6,20,2025-08-14,26312.0,Healthy
+80547,10547,South Hub (Bengaluru),1,5,10,2025-08-15,17757.0,Low Stock
+80548,10548,South Hub (Bengaluru),9,5,10,2025-11-25,7528.0,Healthy
+80549,10549,East Hub (Kolkata),3,5,14,2025-10-01,7182.0,Low Stock
+80550,10550,South Hub (Bengaluru),34,7,22,2025-11-24,23884.0,Healthy
+80551,10551,North Hub (Delhi),6,5,12,2025-10-15,1552.0,Healthy
+80552,10552,West Hub (Mumbai),24,6,19,2025-09-08,22461.0,Healthy
+80553,10553,South Hub (Bengaluru),20,5,10,2025-08-23,32022.0,Healthy
+80554,10554,North Hub (Delhi),14,5,10,2025-08-24,10741.0,Healthy
+80555,10555,West Hub (Mumbai),7,5,13,2025-11-24,22570.0,Healthy
+80556,10556,South Hub (Bengaluru),22,5,12,2025-11-05,25912.0,Healthy
+80557,10557,East Hub (Kolkata),3,5,10,2025-09-11,6571.0,Low Stock
+80558,10558,North Hub (Delhi),9,5,10,2025-09-06,16967.0,Healthy
+80559,10559,North Hub (Delhi),3,5,10,2025-08-11,2469.0,Low Stock
+80560,10560,East Hub (Kolkata),9,6,19,2025-09-15,8760.0,Healthy
+80561,10561,South Hub (Bengaluru),25,5,16,2025-08-24,22364.0,Healthy
+80562,10562,North Hub (Delhi),17,6,18,2025-08-29,22832.0,Healthy
+80563,10563,North Hub (Delhi),19,5,13,2025-11-18,18909.0,Healthy
+80564,10564,South Hub (Bengaluru),14,5,11,2025-11-08,2737.0,Healthy
+80565,10565,East Hub (Kolkata),6,5,16,2025-08-17,11794.0,Healthy
+80566,10566,South Hub (Bengaluru),3,5,10,2025-11-01,21223.0,Low Stock
+80567,10567,West Hub (Mumbai),22,6,18,2025-09-12,2704.0,Healthy
+80568,10568,South Hub (Bengaluru),6,5,10,2025-11-17,22638.0,Healthy
+80569,10569,North Hub (Delhi),4,5,16,2025-10-13,24954.0,Low Stock
+80570,10570,West Hub (Mumbai),27,5,11,2025-12-03,13723.0,Healthy
+80571,10571,West Hub (Mumbai),13,5,10,2025-09-18,25276.0,Healthy
+80572,10572,South Hub (Bengaluru),12,5,16,2025-12-05,19472.0,Healthy
+80573,10573,North Hub (Delhi),6,5,10,2025-08-14,6984.0,Healthy
+80574,10574,West Hub (Mumbai),3,5,10,2025-08-23,22212.0,Low Stock
+80575,10575,East Hub (Kolkata),6,5,10,2025-09-25,22085.0,Healthy
+80576,10576,North Hub (Delhi),2,5,10,2025-10-29,18605.0,Low Stock
+80577,10577,North Hub (Delhi),12,5,13,2025-09-20,19307.0,Healthy
+80578,10578,South Hub (Bengaluru),12,5,10,2025-12-04,16733.0,Healthy
+80579,10579,North Hub (Delhi),13,5,10,2025-09-18,4192.0,Healthy
+80580,10580,East Hub (Kolkata),3,5,13,2025-09-04,29214.0,Low Stock
+80581,10581,North Hub (Delhi),9,5,14,2025-11-11,26938.0,Healthy
+80582,10582,East Hub (Kolkata),8,5,10,2025-08-13,9148.0,Healthy
+80583,10583,West Hub (Mumbai),5,5,10,2025-10-29,4340.0,Low Stock
+80584,10584,South Hub (Bengaluru),4,5,14,2025-09-12,24305.0,Low Stock
+80585,10585,North Hub (Delhi),31,5,10,2025-08-19,336.0,Healthy
+80586,10586,North Hub (Delhi),4,5,10,2025-09-07,15416.0,Low Stock
+80587,10587,North Hub (Delhi),6,5,10,2025-10-10,19898.0,Healthy
+80588,10588,East Hub (Kolkata),20,5,13,2025-09-15,18363.0,Healthy
+80589,10589,West Hub (Mumbai),1,5,11,2025-11-04,25601.0,Low Stock
+80590,10590,South Hub (Bengaluru),3,5,17,2025-10-21,22008.0,Low Stock
+80591,10591,East Hub (Kolkata),21,5,10,2025-10-17,29543.0,Healthy
+80592,10592,East Hub (Kolkata),1,5,10,2025-08-28,16086.0,Low Stock
+80593,10593,South Hub (Bengaluru),16,5,10,2025-12-12,2696.0,Healthy
+80594,10594,West Hub (Mumbai),31,5,16,2025-10-24,22842.0,Healthy
+80595,10595,North Hub (Delhi),11,5,13,2025-10-31,8324.0,Healthy
+80596,10596,North Hub (Delhi),5,6,17,2025-12-01,2038.0,Low Stock
+80597,10597,North Hub (Delhi),10,5,16,2025-10-05,9822.0,Healthy
+80598,10598,West Hub (Mumbai),5,5,13,2025-11-03,1294.0,Low Stock
+80599,10599,East Hub (Kolkata),2,5,11,2025-09-23,24369.0,Low Stock
+80600,10600,North Hub (Delhi),23,7,21,2025-09-08,24459.0,Healthy
+80601,10601,East Hub (Kolkata),5,5,14,2025-11-13,25459.0,Low Stock
+80602,10602,North Hub (Delhi),4,5,13,2025-09-21,815.0,Low Stock
+80603,10603,East Hub (Kolkata),6,5,10,2025-12-11,13164.0,Healthy
+80604,10604,East Hub (Kolkata),13,5,10,2025-08-02,20361.0,Healthy
+80605,10605,West Hub (Mumbai),5,5,11,2025-10-30,6859.0,Low Stock
+80606,10606,East Hub (Kolkata),3,5,10,2025-08-22,1115.0,Low Stock
+80607,10607,East Hub (Kolkata),14,5,13,2025-11-23,397.0,Healthy
+80608,10608,West Hub (Mumbai),6,5,10,2025-11-27,1944.0,Healthy
+80609,10609,North Hub (Delhi),24,9,26,2025-08-26,233.0,Healthy
+80610,10610,East Hub (Kolkata),13,5,11,2025-11-18,1803.0,Healthy
+80611,10611,North Hub (Delhi),29,5,13,2025-11-04,2711.0,Healthy
+80612,10612,South Hub (Bengaluru),24,6,18,2025-08-18,912.0,Healthy
+80613,10613,South Hub (Bengaluru),16,5,10,2025-10-28,1018.0,Healthy
+80614,10614,West Hub (Mumbai),7,5,11,2025-08-25,1116.0,Healthy
+80615,10615,South Hub (Bengaluru),8,5,15,2025-10-29,2549.0,Healthy
+80616,10616,East Hub (Kolkata),11,5,16,2025-10-13,2482.0,Healthy
+80617,10617,North Hub (Delhi),6,5,10,2025-11-04,679.0,Healthy
+80618,10618,West Hub (Mumbai),6,5,10,2025-11-30,1733.0,Healthy
+80619,10619,West Hub (Mumbai),7,5,11,2025-11-10,2190.0,Healthy
+80620,10620,North Hub (Delhi),10,7,23,2025-11-25,2726.0,Healthy
+80621,10621,North Hub (Delhi),3,6,18,2025-08-20,1937.0,Low Stock
+80622,10622,West Hub (Mumbai),5,5,10,2025-08-16,1671.0,Low Stock
+80623,10623,East Hub (Kolkata),50,6,17,2025-08-06,1817.0,Healthy
+80624,10624,North Hub (Delhi),5,5,13,2025-08-13,440.0,Low Stock
+80625,10625,North Hub (Delhi),8,5,14,2025-10-14,2198.0,Healthy
+80626,10626,West Hub (Mumbai),16,5,12,2025-11-08,2016.0,Healthy
+80627,10627,North Hub (Delhi),3,5,15,2025-11-27,388.0,Low Stock
+80628,10628,North Hub (Delhi),0,5,10,2025-11-27,1777.0,Out of Stock
+80629,10629,North Hub (Delhi),28,7,21,2025-08-20,543.0,Healthy
+80630,10630,West Hub (Mumbai),2,5,10,2025-09-13,200.0,Low Stock
+80631,10631,East Hub (Kolkata),7,5,17,2025-09-14,624.0,Healthy
+80632,10632,West Hub (Mumbai),7,5,12,2025-09-15,825.0,Healthy
+80633,10633,South Hub (Bengaluru),8,5,10,2025-11-10,91.0,Healthy
+80634,10634,North Hub (Delhi),23,7,21,2025-10-24,1019.0,Healthy
+80635,10635,South Hub (Bengaluru),12,5,14,2025-08-30,1646.0,Healthy
+80636,10636,South Hub (Bengaluru),5,5,10,2025-08-17,1500.0,Low Stock
+80637,10637,West Hub (Mumbai),2,5,10,2025-09-01,2321.0,Low Stock
+80638,10638,South Hub (Bengaluru),22,8,25,2025-09-01,1420.0,Healthy
+80639,10639,West Hub (Mumbai),12,5,16,2025-09-04,517.0,Healthy
+80640,10640,East Hub (Kolkata),15,7,22,2025-09-04,399.0,Healthy
+80641,10641,East Hub (Kolkata),8,6,20,2025-08-02,1437.0,Healthy
+80642,10642,North Hub (Delhi),5,7,22,2025-09-07,1699.0,Low Stock
+80643,10643,North Hub (Delhi),33,5,14,2025-09-22,843.0,Healthy
+80644,10644,North Hub (Delhi),27,5,11,2025-12-02,281.0,Healthy
+80645,10645,South Hub (Bengaluru),31,5,13,2025-09-10,153.0,Healthy
+80646,10646,West Hub (Mumbai),12,5,11,2025-08-30,1172.0,Healthy
+80647,10647,East Hub (Kolkata),5,6,18,2025-10-07,1331.0,Low Stock
+80648,10648,South Hub (Bengaluru),6,5,14,2025-08-31,2252.0,Healthy
+80649,10649,West Hub (Mumbai),6,5,10,2025-11-04,533.0,Healthy
+80650,10650,East Hub (Kolkata),7,5,11,2025-08-28,1476.0,Healthy
+80651,10651,South Hub (Bengaluru),1,5,10,2025-11-06,105.0,Low Stock
+80652,10652,South Hub (Bengaluru),2,5,15,2025-09-28,174.0,Low Stock
+80653,10653,South Hub (Bengaluru),1,5,10,2025-10-15,1521.0,Low Stock
+80654,10654,West Hub (Mumbai),2,5,12,2025-10-19,1582.0,Low Stock
+80655,10655,South Hub (Bengaluru),27,5,10,2025-08-28,770.0,Healthy
+80656,10656,South Hub (Bengaluru),11,5,13,2025-12-12,207.0,Healthy
+80657,10657,North Hub (Delhi),4,5,10,2025-12-11,1214.0,Low Stock
+80658,10658,North Hub (Delhi),14,7,20,2025-09-04,1091.0,Healthy
+80659,10659,South Hub (Bengaluru),8,6,20,2025-10-16,1215.0,Healthy
+80660,10660,East Hub (Kolkata),11,7,21,2025-09-11,293.0,Healthy
+80661,10661,East Hub (Kolkata),8,6,18,2025-09-06,744.0,Healthy
+80662,10662,South Hub (Bengaluru),7,9,27,2025-09-04,2431.0,Low Stock
+80663,10663,North Hub (Delhi),42,6,18,2025-08-27,2600.0,Healthy
+80664,10664,West Hub (Mumbai),8,5,10,2025-10-29,438.0,Healthy
+80665,10665,West Hub (Mumbai),11,6,18,2025-08-21,1665.0,Healthy
+80666,10666,West Hub (Mumbai),9,6,17,2025-09-08,1286.0,Healthy
+80667,10667,South Hub (Bengaluru),14,5,10,2025-08-18,488.0,Healthy
+80668,10668,West Hub (Mumbai),4,6,19,2025-09-16,2291.0,Low Stock
+80669,10669,North Hub (Delhi),5,5,12,2025-10-10,500.0,Low Stock
+80670,10670,South Hub (Bengaluru),3,5,10,2025-08-01,269.0,Low Stock
+80671,10671,West Hub (Mumbai),30,7,20,2025-09-11,691.0,Healthy
+80672,10672,North Hub (Delhi),9,5,10,2025-11-04,1979.0,Healthy
+80673,10673,West Hub (Mumbai),5,5,10,2025-09-10,1925.0,Low Stock
+80674,10674,East Hub (Kolkata),7,5,10,2025-08-12,943.0,Healthy
+80675,10675,East Hub (Kolkata),8,7,23,2025-11-10,2923.0,Healthy
+80676,10676,North Hub (Delhi),10,5,13,2025-08-15,2105.0,Healthy
+80677,10677,North Hub (Delhi),12,5,10,2025-08-18,1023.0,Healthy
+80678,10678,East Hub (Kolkata),8,5,14,2025-11-25,1056.0,Healthy
+80679,10679,North Hub (Delhi),7,5,12,2025-11-29,2327.0,Healthy
+80680,10680,South Hub (Bengaluru),20,9,26,2025-08-17,701.0,Healthy
+80681,10681,South Hub (Bengaluru),24,5,15,2025-12-04,2549.0,Healthy
+80682,10682,East Hub (Kolkata),10,6,18,2025-11-19,1493.0,Healthy
+80683,10683,South Hub (Bengaluru),11,5,15,2025-10-02,2117.0,Healthy
+80684,10684,North Hub (Delhi),14,5,13,2025-09-14,1508.0,Healthy
+80685,10685,North Hub (Delhi),23,5,10,2025-11-24,541.0,Healthy
+80686,10686,South Hub (Bengaluru),32,7,22,2025-12-03,2740.0,Healthy
+80687,10687,East Hub (Kolkata),2,5,10,2025-08-09,2149.0,Low Stock
+80688,10688,East Hub (Kolkata),8,5,16,2025-10-26,558.0,Healthy
+80689,10689,North Hub (Delhi),2,5,10,2025-12-10,1134.0,Low Stock
+80690,10690,East Hub (Kolkata),16,5,10,2025-10-17,895.0,Healthy
+80691,10691,East Hub (Kolkata),9,5,16,2025-10-09,470.0,Healthy
+80692,10692,East Hub (Kolkata),4,5,10,2025-09-27,2659.0,Low Stock
+80693,10693,North Hub (Delhi),5,6,19,2025-11-01,1774.0,Low Stock
+80694,10694,West Hub (Mumbai),10,5,10,2025-11-05,2232.0,Healthy
+80695,10695,West Hub (Mumbai),15,5,11,2025-11-12,2470.0,Healthy
+80696,10696,East Hub (Kolkata),20,5,10,2025-12-10,735.0,Healthy
+80697,10697,West Hub (Mumbai),9,6,18,2025-08-08,462.0,Healthy
+80698,10698,East Hub (Kolkata),7,5,10,2025-08-15,760.0,Healthy
+80699,10699,North Hub (Delhi),27,8,25,2025-11-14,1216.0,Healthy
+80700,10700,South Hub (Bengaluru),12,5,14,2025-09-13,1432.0,Healthy
+80701,10701,North Hub (Delhi),7,5,12,2025-09-01,520.0,Healthy
+80702,10702,South Hub (Bengaluru),30,9,28,2025-08-26,126.0,Healthy
+80703,10703,North Hub (Delhi),17,6,19,2025-08-15,1693.0,Healthy
+80704,10704,South Hub (Bengaluru),31,7,22,2025-11-10,1859.0,Healthy
+80705,10705,South Hub (Bengaluru),14,7,22,2025-10-06,1265.0,Healthy
+80706,10706,West Hub (Mumbai),9,6,18,2025-08-29,640.0,Healthy
+80707,10707,North Hub (Delhi),3,5,10,2025-09-05,836.0,Low Stock
+80708,10708,South Hub (Bengaluru),7,5,11,2025-11-22,1115.0,Healthy
+80709,10709,East Hub (Kolkata),6,5,10,2025-11-27,168.0,Healthy
+80710,10710,East Hub (Kolkata),11,5,10,2025-12-05,957.0,Healthy
+80711,10711,North Hub (Delhi),6,5,10,2025-08-11,822.0,Healthy
+80712,10712,North Hub (Delhi),18,5,13,2025-11-17,173.0,Healthy
+80713,10713,East Hub (Kolkata),8,5,13,2025-08-30,2008.0,Healthy
+80714,10714,South Hub (Bengaluru),49,7,20,2025-10-28,50.0,Healthy
+80715,10715,East Hub (Kolkata),16,6,19,2025-08-04,1378.0,Healthy
+80716,10716,East Hub (Kolkata),4,5,15,2025-10-02,1156.0,Low Stock
+80717,10717,South Hub (Bengaluru),17,5,10,2025-10-04,1164.0,Healthy
+80718,10718,West Hub (Mumbai),10,5,10,2025-11-11,465.0,Healthy
+80719,10719,East Hub (Kolkata),9,5,12,2025-08-28,738.0,Healthy
+80720,10720,East Hub (Kolkata),4,5,10,2025-09-24,506.0,Low Stock
+80721,10721,West Hub (Mumbai),7,5,10,2025-10-30,2820.0,Healthy
+80722,10722,West Hub (Mumbai),11,7,20,2025-09-06,1736.0,Healthy
+80723,10723,North Hub (Delhi),30,5,13,2025-11-12,2458.0,Healthy
+80724,10724,South Hub (Bengaluru),30,6,18,2025-11-03,1510.0,Healthy
+80725,10725,South Hub (Bengaluru),2,5,10,2025-10-21,2191.0,Low Stock
+80726,10726,North Hub (Delhi),17,5,14,2025-11-04,1208.0,Healthy
+80727,10727,West Hub (Mumbai),21,8,24,2025-09-18,2117.0,Healthy
+80728,10728,South Hub (Bengaluru),16,6,17,2025-12-14,103.0,Healthy
+80729,10729,South Hub (Bengaluru),8,5,13,2025-10-18,1616.0,Healthy
+80730,10730,East Hub (Kolkata),32,5,13,2025-10-17,541.0,Healthy
+80731,10731,North Hub (Delhi),7,5,11,2025-10-17,953.0,Healthy
+80732,10732,South Hub (Bengaluru),28,6,20,2025-08-25,291.0,Healthy
+80733,10733,South Hub (Bengaluru),6,5,10,2025-08-02,2949.0,Healthy
+80734,10734,South Hub (Bengaluru),7,5,10,2025-08-15,2534.0,Healthy
+80735,10735,South Hub (Bengaluru),3,5,12,2025-09-10,1936.0,Low Stock
+80736,10736,North Hub (Delhi),8,5,16,2025-09-06,1301.0,Healthy
+80737,10737,North Hub (Delhi),24,5,10,2025-08-22,2286.0,Healthy
+80738,10738,South Hub (Bengaluru),5,5,10,2025-08-19,793.0,Low Stock
+80739,10739,South Hub (Bengaluru),9,5,14,2025-09-24,1816.0,Healthy
+80740,10740,South Hub (Bengaluru),4,5,10,2025-11-04,2056.0,Low Stock
+80741,10741,West Hub (Mumbai),3,5,10,2025-10-14,2365.0,Low Stock
+80742,10742,East Hub (Kolkata),30,7,22,2025-08-27,1657.0,Healthy
+80743,10743,East Hub (Kolkata),8,5,10,2025-09-20,890.0,Healthy
+80744,10744,North Hub (Delhi),14,5,13,2025-12-12,940.0,Healthy
+80745,10745,East Hub (Kolkata),41,6,19,2025-10-04,1022.0,Healthy
+80746,10746,North Hub (Delhi),9,6,20,2025-11-24,664.0,Healthy
+80747,10747,East Hub (Kolkata),10,7,20,2025-12-10,710.0,Healthy
+80748,10748,North Hub (Delhi),29,5,14,2025-08-24,1425.0,Healthy
+80749,10749,South Hub (Bengaluru),15,5,16,2025-08-05,1590.0,Healthy
+80750,10750,East Hub (Kolkata),24,5,11,2025-11-06,838.0,Healthy
+80751,10751,West Hub (Mumbai),24,6,18,2025-10-20,1333.0,Healthy
+80752,10752,East Hub (Kolkata),8,7,21,2025-10-08,120.0,Healthy
+80753,10753,North Hub (Delhi),8,5,10,2025-11-20,1021.0,Healthy
+80754,10754,North Hub (Delhi),20,7,20,2025-08-05,1451.0,Healthy
+80755,10755,South Hub (Bengaluru),11,5,15,2025-09-25,1376.0,Healthy
+80756,10756,South Hub (Bengaluru),8,7,20,2025-08-28,1863.0,Healthy
+80757,10757,North Hub (Delhi),15,7,21,2025-08-20,2851.0,Healthy
+80758,10758,East Hub (Kolkata),5,5,12,2025-08-03,633.0,Low Stock
+80759,10759,West Hub (Mumbai),27,5,15,2025-09-19,1376.0,Healthy
+80760,10760,South Hub (Bengaluru),14,5,13,2025-09-18,536.0,Healthy
+80761,10761,South Hub (Bengaluru),22,5,14,2025-11-11,163.0,Healthy
+80762,10762,South Hub (Bengaluru),9,5,17,2025-09-14,1056.0,Healthy
+80763,10763,East Hub (Kolkata),39,6,17,2025-11-19,1361.0,Healthy
+80764,10764,West Hub (Mumbai),11,6,18,2025-09-10,805.0,Healthy
+80765,10765,West Hub (Mumbai),13,6,19,2025-10-22,1985.0,Healthy
+80766,10766,West Hub (Mumbai),25,6,17,2025-08-18,776.0,Healthy
+80767,10767,West Hub (Mumbai),9,5,16,2025-08-02,1968.0,Healthy
+80768,10768,North Hub (Delhi),21,6,20,2025-11-03,1223.0,Healthy
+80769,10769,West Hub (Mumbai),7,6,19,2025-11-28,458.0,Healthy
+80770,10770,North Hub (Delhi),9,5,11,2025-08-27,489.0,Healthy
+80771,10771,North Hub (Delhi),3,5,15,2025-10-27,2067.0,Low Stock
+80772,10772,West Hub (Mumbai),28,6,18,2025-09-02,1580.0,Healthy
+80773,10773,East Hub (Kolkata),19,5,10,2025-08-17,2424.0,Healthy
+80774,10774,South Hub (Bengaluru),4,5,10,2025-10-17,1983.0,Low Stock
+80775,10775,North Hub (Delhi),17,5,14,2025-11-02,148.0,Healthy
+80776,10776,West Hub (Mumbai),13,5,12,2025-11-27,2284.0,Healthy
+80777,10777,North Hub (Delhi),2,5,11,2025-12-14,1740.0,Low Stock
+80778,10778,South Hub (Bengaluru),7,7,21,2025-09-14,679.0,Low Stock
+80779,10779,South Hub (Bengaluru),2,5,10,2025-10-07,1602.0,Low Stock
+80780,10780,North Hub (Delhi),6,5,10,2025-09-10,1770.0,Healthy
+80781,10781,South Hub (Bengaluru),2,5,10,2025-08-16,1012.0,Low Stock
+80782,10782,North Hub (Delhi),43,5,14,2025-08-21,2139.0,Healthy
+80783,10783,West Hub (Mumbai),5,5,13,2025-11-18,2128.0,Low Stock
+80784,10784,South Hub (Bengaluru),4,5,10,2025-08-26,1958.0,Low Stock
+80785,10785,North Hub (Delhi),12,6,18,2025-09-27,1608.0,Healthy
+80786,10786,North Hub (Delhi),22,5,13,2025-08-14,1684.0,Healthy
+80787,10787,East Hub (Kolkata),4,7,20,2025-09-21,1586.0,Low Stock
+80788,10788,North Hub (Delhi),5,8,24,2025-11-14,674.0,Low Stock
+80789,10789,North Hub (Delhi),8,5,15,2025-08-20,101.0,Healthy
+80790,10790,West Hub (Mumbai),5,5,12,2025-10-20,1508.0,Low Stock
+80791,10791,West Hub (Mumbai),16,5,10,2025-09-01,645.0,Healthy
+80792,10792,South Hub (Bengaluru),6,5,11,2025-12-05,1508.0,Healthy
+80793,10793,South Hub (Bengaluru),13,6,17,2025-08-31,2829.0,Healthy
+80794,10794,East Hub (Kolkata),35,7,21,2025-08-21,1820.0,Healthy
+80795,10795,North Hub (Delhi),22,5,14,2025-09-14,1003.0,Healthy
+80796,10796,East Hub (Kolkata),11,5,16,2025-10-12,1403.0,Healthy
+80797,10797,South Hub (Bengaluru),2,5,10,2025-09-14,422.0,Low Stock
+80798,10798,West Hub (Mumbai),4,5,17,2025-08-23,1767.0,Low Stock
+80799,10799,North Hub (Delhi),17,6,18,2025-10-15,842.0,Healthy
+80800,10800,South Hub (Bengaluru),5,5,10,2025-11-28,219.0,Low Stock
+80801,10801,South Hub (Bengaluru),21,5,14,2025-11-12,556.0,Healthy
+80802,10802,South Hub (Bengaluru),11,7,21,2025-11-14,640.0,Healthy
+80803,10803,East Hub (Kolkata),20,5,17,2025-12-10,218.0,Healthy
+80804,10804,South Hub (Bengaluru),19,6,20,2025-11-04,189.0,Healthy
+80805,10805,East Hub (Kolkata),19,6,19,2025-09-06,612.0,Healthy
+80806,10806,South Hub (Bengaluru),31,5,14,2025-10-18,2072.0,Healthy
+80807,10807,North Hub (Delhi),3,5,10,2025-09-18,1450.0,Low Stock
+80808,10808,West Hub (Mumbai),18,8,25,2025-11-16,807.0,Healthy
+80809,10809,South Hub (Bengaluru),16,5,16,2025-10-24,2324.0,Healthy
+80810,10810,North Hub (Delhi),12,7,21,2025-10-17,1285.0,Healthy
+80811,10811,South Hub (Bengaluru),26,7,22,2025-11-03,1399.0,Healthy
+80812,10812,West Hub (Mumbai),15,5,15,2025-09-12,1166.0,Healthy
+80813,10813,North Hub (Delhi),20,6,18,2025-10-20,443.0,Healthy
+80814,10814,North Hub (Delhi),4,5,10,2025-12-01,3096.0,Low Stock
+80815,10815,West Hub (Mumbai),3,6,20,2025-11-01,1611.0,Low Stock
+80816,10816,South Hub (Bengaluru),3,5,11,2025-10-08,11957.0,Low Stock
+80817,10817,South Hub (Bengaluru),9,5,11,2025-08-18,9036.0,Healthy
+80818,10818,West Hub (Mumbai),10,5,10,2025-12-11,15150.0,Healthy
+80819,10819,East Hub (Kolkata),17,6,18,2025-12-03,6784.0,Healthy
+80820,10820,North Hub (Delhi),8,5,13,2025-09-20,12769.0,Healthy
+80821,10821,West Hub (Mumbai),3,5,14,2025-09-24,7237.0,Low Stock
+80822,10822,East Hub (Kolkata),33,5,13,2025-10-10,7561.0,Healthy
+80823,10823,North Hub (Delhi),8,5,13,2025-09-17,1348.0,Healthy
+80824,10824,North Hub (Delhi),7,5,10,2025-11-07,1824.0,Healthy
+80825,10825,West Hub (Mumbai),18,5,16,2025-09-16,10945.0,Healthy
+80826,10826,East Hub (Kolkata),6,5,10,2025-08-28,731.0,Healthy
+80827,10827,North Hub (Delhi),6,5,10,2025-08-28,4246.0,Healthy
+80828,10828,North Hub (Delhi),3,5,10,2025-08-19,1239.0,Low Stock
+80829,10829,East Hub (Kolkata),7,5,10,2025-08-23,8916.0,Healthy
+80830,10830,East Hub (Kolkata),5,5,12,2025-09-07,6151.0,Low Stock
+80831,10831,South Hub (Bengaluru),5,5,10,2025-09-20,9021.0,Low Stock
+80832,10832,South Hub (Bengaluru),9,5,10,2025-11-18,13817.0,Healthy
+80833,10833,West Hub (Mumbai),9,5,10,2025-11-03,13140.0,Healthy
+80834,10834,South Hub (Bengaluru),9,5,12,2025-09-08,2780.0,Healthy
+80835,10835,West Hub (Mumbai),4,5,10,2025-11-19,1679.0,Low Stock
+80836,10836,South Hub (Bengaluru),13,5,12,2025-11-12,5071.0,Healthy
+80837,10837,West Hub (Mumbai),2,5,10,2025-08-30,11711.0,Low Stock
+80838,10838,South Hub (Bengaluru),2,5,10,2025-11-01,12655.0,Low Stock
+80839,10839,West Hub (Mumbai),37,5,13,2025-08-28,1395.0,Healthy
+80840,10840,East Hub (Kolkata),2,5,10,2025-08-02,2549.0,Low Stock
+80841,10841,South Hub (Bengaluru),9,5,10,2025-08-05,4450.0,Healthy
+80842,10842,North Hub (Delhi),23,5,16,2025-12-08,8629.0,Healthy
+80843,10843,West Hub (Mumbai),2,5,10,2025-09-24,1862.0,Low Stock
+80844,10844,East Hub (Kolkata),1,5,10,2025-08-19,13913.0,Low Stock
+80845,10845,East Hub (Kolkata),5,5,14,2025-08-10,8345.0,Low Stock
+80846,10846,South Hub (Bengaluru),11,5,12,2025-10-24,2743.0,Healthy
+80847,10847,North Hub (Delhi),1,5,10,2025-08-25,6785.0,Low Stock
+80848,10848,South Hub (Bengaluru),24,5,10,2025-09-25,6415.0,Healthy
+80849,10849,North Hub (Delhi),9,5,14,2025-08-24,598.0,Healthy
+80850,10850,South Hub (Bengaluru),4,5,10,2025-09-29,14214.0,Low Stock
+80851,10851,East Hub (Kolkata),2,5,10,2025-11-11,14818.0,Low Stock
+80852,10852,West Hub (Mumbai),7,5,13,2025-08-05,4770.0,Healthy
+80853,10853,East Hub (Kolkata),14,5,15,2025-11-10,7554.0,Healthy
+80854,10854,East Hub (Kolkata),8,5,12,2025-08-12,10581.0,Healthy
+80855,10855,West Hub (Mumbai),45,6,19,2025-11-18,8882.0,Healthy
+80856,10856,West Hub (Mumbai),1,5,10,2025-09-25,2759.0,Low Stock
+80857,10857,West Hub (Mumbai),9,5,10,2025-11-26,11902.0,Healthy
+80858,10858,East Hub (Kolkata),8,5,10,2025-08-26,846.0,Healthy
+80859,10859,West Hub (Mumbai),27,5,16,2025-10-22,942.0,Healthy
+80860,10860,South Hub (Bengaluru),13,5,10,2025-08-03,16041.0,Healthy
+80861,10861,South Hub (Bengaluru),1,5,10,2025-10-07,2547.0,Low Stock
+80862,10862,South Hub (Bengaluru),22,5,16,2025-09-11,5272.0,Healthy
+80863,10863,South Hub (Bengaluru),7,5,10,2025-11-28,11950.0,Healthy
+80864,10864,North Hub (Delhi),6,5,10,2025-11-04,6437.0,Healthy
+80865,10865,North Hub (Delhi),3,5,14,2025-11-11,11768.0,Low Stock
+80866,10866,East Hub (Kolkata),13,7,21,2025-10-29,4503.0,Healthy
+80867,10867,East Hub (Kolkata),13,5,13,2025-08-15,8173.0,Healthy
+80868,10868,West Hub (Mumbai),5,5,10,2025-10-31,1821.0,Low Stock
+80869,10869,East Hub (Kolkata),3,5,10,2025-11-09,7524.0,Low Stock
+80870,10870,West Hub (Mumbai),3,5,10,2025-10-15,5771.0,Low Stock
+80871,10871,West Hub (Mumbai),1,5,10,2025-11-06,11470.0,Low Stock
+80872,10872,East Hub (Kolkata),25,5,10,2025-09-11,13460.0,Healthy
+80873,10873,North Hub (Delhi),4,5,10,2025-11-05,6369.0,Low Stock
+80874,10874,West Hub (Mumbai),3,5,12,2025-11-08,469.0,Low Stock
+80875,10875,North Hub (Delhi),11,5,11,2025-08-18,12824.0,Healthy
+80876,10876,East Hub (Kolkata),6,5,10,2025-11-15,8868.0,Healthy
+80877,10877,South Hub (Bengaluru),4,5,10,2025-08-11,358.0,Low Stock
+80878,10878,East Hub (Kolkata),6,5,10,2025-10-25,13170.0,Healthy
+80879,10879,North Hub (Delhi),2,5,10,2025-09-11,14458.0,Low Stock
+80880,10880,West Hub (Mumbai),11,5,11,2025-08-18,1751.0,Healthy
+80881,10881,North Hub (Delhi),7,6,17,2025-08-28,6105.0,Healthy
+80882,10882,East Hub (Kolkata),5,5,10,2025-08-08,1612.0,Low Stock
+80883,10883,North Hub (Delhi),23,6,17,2025-11-05,2517.0,Healthy
+80884,10884,West Hub (Mumbai),3,5,10,2025-09-08,11188.0,Low Stock
+80885,10885,North Hub (Delhi),20,5,10,2025-10-06,5933.0,Healthy
+80886,10886,West Hub (Mumbai),4,5,10,2025-09-14,6310.0,Low Stock
+80887,10887,East Hub (Kolkata),6,5,10,2025-09-11,11364.0,Healthy
+80888,10888,East Hub (Kolkata),2,5,10,2025-11-05,12564.0,Low Stock
+80889,10889,South Hub (Bengaluru),13,5,10,2025-11-17,10584.0,Healthy
+80890,10890,West Hub (Mumbai),8,6,17,2025-09-17,3485.0,Healthy
+80891,10891,East Hub (Kolkata),5,5,10,2025-12-07,624.0,Low Stock
+80892,10892,West Hub (Mumbai),24,5,12,2025-12-11,6682.0,Healthy
+80893,10893,South Hub (Bengaluru),16,5,12,2025-10-30,8632.0,Healthy
+80894,10894,North Hub (Delhi),4,5,10,2025-08-18,9239.0,Low Stock
+80895,10895,South Hub (Bengaluru),32,6,18,2025-08-08,1132.0,Healthy
+80896,10896,South Hub (Bengaluru),5,5,10,2025-11-12,2191.0,Low Stock
+80897,10897,North Hub (Delhi),1,5,10,2025-10-20,7290.0,Low Stock
+80898,10898,North Hub (Delhi),29,7,20,2025-08-28,874.0,Healthy
+80899,10899,North Hub (Delhi),18,5,13,2025-12-09,12326.0,Healthy
+80900,10900,South Hub (Bengaluru),13,5,10,2025-10-24,1404.0,Healthy
+80901,10901,East Hub (Kolkata),5,5,10,2025-08-01,13217.0,Low Stock
+80902,10902,East Hub (Kolkata),5,5,10,2025-09-24,5761.0,Low Stock
+80903,10903,East Hub (Kolkata),7,5,12,2025-08-02,4854.0,Healthy
+80904,10904,East Hub (Kolkata),11,5,10,2025-11-09,11018.0,Healthy
+80905,10905,South Hub (Bengaluru),24,5,10,2025-10-10,3101.0,Healthy
+80906,10906,East Hub (Kolkata),9,5,16,2025-09-03,9078.0,Healthy
+80907,10907,West Hub (Mumbai),3,5,11,2025-10-17,4738.0,Low Stock
+80908,10908,West Hub (Mumbai),4,5,10,2025-08-18,1156.0,Low Stock
+80909,10909,North Hub (Delhi),4,5,10,2025-10-04,4130.0,Low Stock
+80910,10910,West Hub (Mumbai),3,5,10,2025-08-10,9797.0,Low Stock
+80911,10911,North Hub (Delhi),9,5,10,2025-08-19,3608.0,Healthy
+80912,10912,South Hub (Bengaluru),16,5,12,2025-10-20,8433.0,Healthy
+80913,10913,East Hub (Kolkata),5,5,10,2025-10-05,9614.0,Low Stock
+80914,10914,East Hub (Kolkata),14,5,10,2025-08-12,652.0,Healthy
+80915,10915,South Hub (Bengaluru),13,5,12,2025-08-08,12840.0,Healthy
+80916,10916,East Hub (Kolkata),19,5,12,2025-12-11,14203.0,Healthy
+80917,10917,West Hub (Mumbai),8,5,10,2025-10-28,8071.0,Healthy
+80918,10918,South Hub (Bengaluru),6,5,10,2025-08-24,11568.0,Healthy
+80919,10919,North Hub (Delhi),25,5,13,2025-08-19,2162.0,Healthy
+80920,10920,West Hub (Mumbai),11,6,17,2025-09-21,15211.0,Healthy
+80921,10921,South Hub (Bengaluru),18,5,12,2025-08-12,5805.0,Healthy
+80922,10922,East Hub (Kolkata),5,5,10,2025-09-08,6424.0,Low Stock
+80923,10923,South Hub (Bengaluru),5,5,10,2025-08-17,15378.0,Low Stock
+80924,10924,North Hub (Delhi),11,5,13,2025-08-10,2151.0,Healthy
+80925,10925,East Hub (Kolkata),2,5,10,2025-09-04,12673.0,Low Stock
+80926,10926,South Hub (Bengaluru),17,5,12,2025-09-22,3932.0,Healthy
+80927,10927,South Hub (Bengaluru),12,5,10,2025-12-11,11447.0,Healthy
+80928,10928,East Hub (Kolkata),10,5,11,2025-10-07,14935.0,Healthy
+80929,10929,South Hub (Bengaluru),23,5,11,2025-09-01,11512.0,Healthy
+80930,10930,West Hub (Mumbai),8,6,18,2025-11-05,11690.0,Healthy
+80931,10931,West Hub (Mumbai),5,5,10,2025-10-03,11072.0,Low Stock
+80932,10932,North Hub (Delhi),12,5,13,2025-11-07,2743.0,Healthy
+80933,10933,West Hub (Mumbai),2,5,12,2025-09-10,12619.0,Low Stock
+80934,10934,East Hub (Kolkata),6,5,16,2025-09-12,879.0,Healthy
+80935,10935,South Hub (Bengaluru),42,7,21,2025-08-23,1947.0,Healthy
+80936,10936,South Hub (Bengaluru),9,5,16,2025-09-17,13468.0,Healthy
+80937,10937,North Hub (Delhi),13,5,10,2025-10-25,6791.0,Healthy
+80938,10938,South Hub (Bengaluru),7,5,10,2025-12-06,10877.0,Healthy
+80939,10939,South Hub (Bengaluru),6,5,12,2025-08-11,8892.0,Healthy
+80940,10940,West Hub (Mumbai),5,5,10,2025-08-25,4469.0,Low Stock
+80941,10941,North Hub (Delhi),7,5,17,2025-11-25,9088.0,Healthy
+80942,10942,South Hub (Bengaluru),1,5,10,2025-10-31,8763.0,Low Stock
+80943,10943,South Hub (Bengaluru),6,5,11,2025-08-16,2559.0,Healthy
+80944,10944,East Hub (Kolkata),17,6,17,2025-10-25,312.0,Healthy
+80945,10945,East Hub (Kolkata),56,6,19,2025-09-11,9145.0,Healthy
+80946,10946,West Hub (Mumbai),4,5,11,2025-09-12,1676.0,Low Stock
+80947,10947,West Hub (Mumbai),12,5,15,2025-10-04,13218.0,Healthy
+80948,10948,South Hub (Bengaluru),20,5,10,2025-08-01,7741.0,Healthy
+80949,10949,South Hub (Bengaluru),15,5,10,2025-10-05,10264.0,Healthy
+80950,10950,North Hub (Delhi),11,5,16,2025-09-16,4914.0,Healthy
+80951,10951,West Hub (Mumbai),22,5,14,2025-11-10,9762.0,Healthy
+80952,10952,South Hub (Bengaluru),3,5,10,2025-10-26,13224.0,Low Stock
+80953,10953,West Hub (Mumbai),8,5,13,2025-08-02,12337.0,Healthy
+80954,10954,North Hub (Delhi),6,5,10,2025-11-27,15010.0,Healthy
+80955,10955,West Hub (Mumbai),4,5,10,2025-10-12,5590.0,Low Stock
+80956,10956,West Hub (Mumbai),25,6,19,2025-12-14,4099.0,Healthy
+80957,10957,North Hub (Delhi),10,5,11,2025-12-04,15601.0,Healthy
+80958,10958,North Hub (Delhi),5,5,10,2025-09-10,6308.0,Low Stock
+80959,10959,West Hub (Mumbai),4,5,12,2025-10-02,12897.0,Low Stock
+80960,10960,North Hub (Delhi),14,5,16,2025-09-20,6138.0,Healthy
+80961,10961,East Hub (Kolkata),19,5,10,2025-10-27,12215.0,Healthy
+80962,10962,North Hub (Delhi),7,5,10,2025-09-16,9801.0,Healthy
+80963,10963,South Hub (Bengaluru),15,5,10,2025-11-18,13564.0,Healthy
+80964,10964,West Hub (Mumbai),15,5,12,2025-09-16,8941.0,Healthy
+80965,10965,South Hub (Bengaluru),3,5,17,2025-09-25,11093.0,Low Stock
+80966,10966,East Hub (Kolkata),13,5,14,2025-11-17,8583.0,Healthy
+80967,10967,East Hub (Kolkata),2,5,10,2025-11-23,8183.0,Low Stock
+80968,10968,West Hub (Mumbai),14,5,10,2025-10-28,9159.0,Healthy
+80969,10969,East Hub (Kolkata),7,5,14,2025-11-14,3706.0,Healthy
+80970,10970,South Hub (Bengaluru),5,5,10,2025-10-01,8613.0,Low Stock
+80971,10971,North Hub (Delhi),11,5,10,2025-10-10,1075.0,Healthy
+80972,10972,North Hub (Delhi),12,5,13,2025-08-20,10988.0,Healthy
+80973,10973,East Hub (Kolkata),12,5,10,2025-11-09,11793.0,Healthy
+80974,10974,East Hub (Kolkata),19,5,13,2025-11-24,7472.0,Healthy
+80975,10975,East Hub (Kolkata),16,7,21,2025-12-05,5134.0,Healthy
+80976,10976,South Hub (Bengaluru),3,5,10,2025-11-03,1602.0,Low Stock
+80977,10977,North Hub (Delhi),3,5,10,2025-11-20,8324.0,Low Stock
+80978,10978,West Hub (Mumbai),3,5,10,2025-08-15,12813.0,Low Stock
+80979,10979,South Hub (Bengaluru),4,5,13,2025-11-11,9946.0,Low Stock
+80980,10980,North Hub (Delhi),3,5,10,2025-08-27,8683.0,Low Stock
+80981,10981,South Hub (Bengaluru),10,5,10,2025-11-19,1964.0,Healthy
+80982,10982,North Hub (Delhi),5,5,16,2025-08-15,13110.0,Low Stock
+80983,10983,West Hub (Mumbai),4,5,15,2025-09-10,8389.0,Low Stock
+80984,10984,North Hub (Delhi),15,5,11,2025-10-18,3022.0,Healthy
+80985,10985,South Hub (Bengaluru),1,5,10,2025-12-02,5925.0,Low Stock
+80986,10986,West Hub (Mumbai),12,7,20,2025-09-05,453.0,Healthy
+80987,10987,South Hub (Bengaluru),5,5,10,2025-12-10,4179.0,Low Stock
+80988,10988,South Hub (Bengaluru),9,5,10,2025-09-20,3912.0,Healthy
+80989,10989,East Hub (Kolkata),13,7,20,2025-12-12,4094.0,Healthy
+80990,10990,North Hub (Delhi),16,5,13,2025-11-25,11616.0,Healthy
+80991,10991,South Hub (Bengaluru),9,5,10,2025-12-06,2619.0,Healthy
+80992,10992,North Hub (Delhi),4,5,12,2025-09-19,6993.0,Low Stock
+80993,10993,East Hub (Kolkata),7,5,10,2025-12-07,2430.0,Healthy
+80994,10994,North Hub (Delhi),15,5,15,2025-11-19,10973.0,Healthy
+80995,10995,South Hub (Bengaluru),5,5,17,2025-08-22,6129.0,Low Stock
+80996,10996,West Hub (Mumbai),4,5,10,2025-08-06,12827.0,Low Stock
+80997,10997,North Hub (Delhi),3,5,14,2025-10-13,10331.0,Low Stock
+80998,10998,North Hub (Delhi),3,5,13,2025-08-26,10716.0,Low Stock
+80999,10999,West Hub (Mumbai),46,5,15,2025-12-08,16418.0,Healthy
+81000,11000,West Hub (Mumbai),7,5,12,2025-11-14,1069.0,Healthy
+81001,11001,East Hub (Kolkata),34,5,11,2025-10-03,4376.0,Healthy
+81002,11002,West Hub (Mumbai),7,5,11,2025-10-26,14744.0,Healthy
+81003,11003,West Hub (Mumbai),26,5,10,2025-09-23,3826.0,Healthy
+81004,11004,South Hub (Bengaluru),3,5,10,2025-10-25,6199.0,Low Stock
+81005,11005,East Hub (Kolkata),27,5,15,2025-08-22,1125.0,Healthy
+81006,11006,West Hub (Mumbai),28,5,10,2025-08-23,743.0,Healthy
+81007,11007,East Hub (Kolkata),17,5,11,2025-08-07,15247.0,Healthy
+81008,11008,West Hub (Mumbai),5,5,15,2025-09-06,8295.0,Low Stock
+81009,11009,East Hub (Kolkata),12,5,10,2025-08-13,574.0,Healthy
+81010,11010,South Hub (Bengaluru),8,5,10,2025-10-08,98.0,Healthy
+81011,11011,West Hub (Mumbai),4,5,10,2025-08-10,1606.0,Low Stock
+81012,11012,West Hub (Mumbai),4,5,10,2025-09-28,1742.0,Low Stock
+81013,11013,North Hub (Delhi),8,5,10,2025-12-13,785.0,Healthy
+81014,11014,West Hub (Mumbai),7,5,10,2025-10-22,1117.0,Healthy
+81015,11015,North Hub (Delhi),1,5,10,2025-10-08,466.0,Low Stock
+81016,11016,East Hub (Kolkata),2,5,10,2025-08-14,382.0,Low Stock
+81017,11017,North Hub (Delhi),3,5,10,2025-09-03,732.0,Low Stock
+81018,11018,East Hub (Kolkata),8,5,12,2025-09-24,1088.0,Healthy
+81019,11019,West Hub (Mumbai),0,5,10,2025-08-23,271.0,Out of Stock
+81020,11020,West Hub (Mumbai),2,5,10,2025-10-16,456.0,Low Stock
+81021,11021,North Hub (Delhi),3,5,10,2025-12-10,1425.0,Low Stock
+81022,11022,East Hub (Kolkata),18,5,10,2025-08-06,993.0,Healthy
+81023,11023,South Hub (Bengaluru),5,5,10,2025-09-12,1388.0,Low Stock
+81024,11024,East Hub (Kolkata),4,5,10,2025-09-01,168.0,Low Stock
+81025,11025,West Hub (Mumbai),20,5,10,2025-08-21,1035.0,Healthy
+81026,11026,South Hub (Bengaluru),4,5,10,2025-10-13,812.0,Low Stock
+81027,11027,East Hub (Kolkata),6,5,10,2025-08-15,302.0,Healthy
+81028,11028,West Hub (Mumbai),5,5,10,2025-11-06,1390.0,Low Stock
+81029,11029,South Hub (Bengaluru),2,5,10,2025-08-03,832.0,Low Stock
+81030,11030,West Hub (Mumbai),17,5,10,2025-11-03,1110.0,Healthy
+81031,11031,South Hub (Bengaluru),19,5,10,2025-11-26,167.0,Healthy
+81032,11032,East Hub (Kolkata),4,5,10,2025-10-28,1385.0,Low Stock
+81033,11033,East Hub (Kolkata),3,5,10,2025-10-29,142.0,Low Stock
+81034,11034,East Hub (Kolkata),3,5,10,2025-10-06,414.0,Low Stock
+81035,11035,South Hub (Bengaluru),2,5,10,2025-09-22,346.0,Low Stock
+81036,11036,East Hub (Kolkata),6,5,10,2025-09-09,1287.0,Healthy
+81037,11037,South Hub (Bengaluru),20,5,11,2025-11-23,365.0,Healthy
+81038,11038,North Hub (Delhi),3,5,10,2025-09-16,1369.0,Low Stock
+81039,11039,West Hub (Mumbai),19,5,10,2025-09-30,459.0,Healthy
+81040,11040,North Hub (Delhi),1,5,10,2025-09-03,1562.0,Low Stock
+81041,11041,South Hub (Bengaluru),2,5,10,2025-10-26,121.0,Low Stock
+81042,11042,East Hub (Kolkata),6,5,10,2025-10-25,744.0,Healthy
+81043,11043,East Hub (Kolkata),1,5,10,2025-09-02,940.0,Low Stock
+81044,11044,South Hub (Bengaluru),3,5,10,2025-10-08,229.0,Low Stock
+81045,11045,West Hub (Mumbai),7,5,11,2025-11-10,1436.0,Healthy
+81046,11046,East Hub (Kolkata),14,5,10,2025-09-11,1186.0,Healthy
+81047,11047,North Hub (Delhi),6,5,10,2025-12-04,395.0,Healthy
+81048,11048,West Hub (Mumbai),9,5,10,2025-11-05,497.0,Healthy
+81049,11049,East Hub (Kolkata),7,5,10,2025-08-14,972.0,Healthy
+81050,11050,South Hub (Bengaluru),6,5,10,2025-11-13,1391.0,Healthy
+81051,11051,North Hub (Delhi),16,5,10,2025-09-27,1538.0,Healthy
+81052,11052,South Hub (Bengaluru),7,5,10,2025-09-15,309.0,Healthy
+81053,11053,East Hub (Kolkata),5,5,10,2025-09-06,1407.0,Low Stock
+81054,11054,West Hub (Mumbai),0,5,10,2025-09-21,1324.0,Out of Stock
+81055,11055,East Hub (Kolkata),13,5,15,2025-10-03,460.0,Healthy
+81056,11056,East Hub (Kolkata),24,5,15,2025-09-17,315.0,Healthy
+81057,11057,East Hub (Kolkata),6,5,10,2025-08-20,333.0,Healthy
+81058,11058,West Hub (Mumbai),19,5,10,2025-08-16,1214.0,Healthy
+81059,11059,North Hub (Delhi),1,5,10,2025-09-01,760.0,Low Stock
+81060,11060,South Hub (Bengaluru),6,5,10,2025-12-10,185.0,Healthy
+81061,11061,South Hub (Bengaluru),40,5,12,2025-11-17,1367.0,Healthy
+81062,11062,West Hub (Mumbai),6,5,11,2025-11-21,1663.0,Healthy
+81063,11063,East Hub (Kolkata),0,5,10,2025-08-17,1599.0,Out of Stock
+81064,11064,North Hub (Delhi),10,5,10,2025-08-31,1176.0,Healthy
+81065,11065,South Hub (Bengaluru),7,5,10,2025-08-08,1520.0,Healthy
+81066,11066,South Hub (Bengaluru),3,5,10,2025-08-15,365.0,Low Stock
+81067,11067,South Hub (Bengaluru),1,5,11,2025-08-02,967.0,Low Stock
+81068,11068,East Hub (Kolkata),11,5,14,2025-12-14,1125.0,Healthy
+81069,11069,East Hub (Kolkata),5,5,10,2025-08-01,186.0,Low Stock
+81070,11070,East Hub (Kolkata),2,5,11,2025-08-13,341.0,Low Stock
+81071,11071,East Hub (Kolkata),5,5,10,2025-12-12,1381.0,Low Stock
+81072,11072,East Hub (Kolkata),1,5,10,2025-09-09,1268.0,Low Stock
+81073,11073,South Hub (Bengaluru),6,5,10,2025-08-14,771.0,Healthy
+81074,11074,North Hub (Delhi),8,5,10,2025-10-09,836.0,Healthy
+81075,11075,South Hub (Bengaluru),22,5,11,2025-11-16,804.0,Healthy
+81076,11076,East Hub (Kolkata),1,5,10,2025-09-22,654.0,Low Stock
+81077,11077,West Hub (Mumbai),27,5,13,2025-09-12,1132.0,Healthy
+81078,11078,South Hub (Bengaluru),5,5,10,2025-09-20,243.0,Low Stock
+81079,11079,North Hub (Delhi),7,5,11,2025-11-24,307.0,Healthy
+81080,11080,South Hub (Bengaluru),1,5,10,2025-10-22,752.0,Low Stock
+81081,11081,East Hub (Kolkata),6,5,10,2025-10-12,1092.0,Healthy
+81082,11082,East Hub (Kolkata),3,5,10,2025-08-03,589.0,Low Stock
+81083,11083,West Hub (Mumbai),5,5,10,2025-08-28,742.0,Low Stock
+81084,11084,West Hub (Mumbai),5,5,10,2025-11-01,1185.0,Low Stock
+81085,11085,West Hub (Mumbai),7,5,11,2025-08-11,1208.0,Healthy
+81086,11086,North Hub (Delhi),8,5,10,2025-11-19,1291.0,Healthy
+81087,11087,South Hub (Bengaluru),3,5,10,2025-11-03,323.0,Low Stock
+81088,11088,West Hub (Mumbai),5,5,10,2025-11-20,402.0,Low Stock
+81089,11089,North Hub (Delhi),8,5,10,2025-11-17,503.0,Healthy
+81090,11090,North Hub (Delhi),10,5,10,2025-08-11,1188.0,Healthy
+81091,11091,East Hub (Kolkata),4,5,10,2025-08-27,597.0,Low Stock
+81092,11092,North Hub (Delhi),23,5,14,2025-10-18,126.0,Healthy
+81093,11093,South Hub (Bengaluru),3,5,10,2025-10-10,1016.0,Low Stock
+81094,11094,South Hub (Bengaluru),4,5,10,2025-10-16,1391.0,Low Stock
+81095,11095,North Hub (Delhi),1,5,10,2025-10-20,1295.0,Low Stock
+81096,11096,North Hub (Delhi),3,5,10,2025-10-04,444.0,Low Stock
+81097,11097,West Hub (Mumbai),21,5,11,2025-09-01,1138.0,Healthy
+81098,11098,South Hub (Bengaluru),16,5,10,2025-08-05,249.0,Healthy
+81099,11099,West Hub (Mumbai),1,5,10,2025-10-14,747.0,Low Stock
+81100,11100,West Hub (Mumbai),8,5,10,2025-10-16,978.0,Healthy
+81101,11101,East Hub (Kolkata),1,5,10,2025-11-18,1792.0,Low Stock
+81102,11102,West Hub (Mumbai),8,5,10,2025-11-23,828.0,Healthy
+81103,11103,South Hub (Bengaluru),1,5,10,2025-12-02,1148.0,Low Stock
+81104,11104,West Hub (Mumbai),6,5,10,2025-09-17,479.0,Healthy
+81105,11105,South Hub (Bengaluru),6,5,10,2025-10-29,491.0,Healthy
+81106,11106,South Hub (Bengaluru),37,5,15,2025-11-06,1201.0,Healthy
+81107,11107,East Hub (Kolkata),15,6,17,2025-09-02,86.0,Healthy
+81108,11108,West Hub (Mumbai),22,5,11,2025-10-13,1298.0,Healthy
+81109,11109,West Hub (Mumbai),1,5,10,2025-10-16,1479.0,Low Stock
+81110,11110,North Hub (Delhi),4,5,10,2025-10-15,1608.0,Low Stock
+81111,11111,North Hub (Delhi),5,5,10,2025-08-29,1196.0,Low Stock
+81112,11112,North Hub (Delhi),4,5,10,2025-10-20,236.0,Low Stock
+81113,11113,North Hub (Delhi),1,5,10,2025-09-20,88.0,Low Stock
+81114,11114,East Hub (Kolkata),1,5,10,2025-10-17,543.0,Low Stock
+81115,11115,East Hub (Kolkata),3,5,10,2025-11-08,572.0,Low Stock
+81116,11116,North Hub (Delhi),1,5,10,2025-08-05,1399.0,Low Stock
+81117,11117,West Hub (Mumbai),2,5,10,2025-11-17,1410.0,Low Stock
+81118,11118,South Hub (Bengaluru),4,5,12,2025-08-04,1125.0,Low Stock
+81119,11119,South Hub (Bengaluru),13,5,10,2025-11-12,1618.0,Healthy
+81120,11120,North Hub (Delhi),5,5,10,2025-10-15,206.0,Low Stock
+81121,11121,West Hub (Mumbai),2,5,10,2025-09-17,1494.0,Low Stock
+81122,11122,West Hub (Mumbai),1,5,10,2025-08-12,900.0,Low Stock
+81123,11123,North Hub (Delhi),26,5,17,2025-08-16,1446.0,Healthy
+81124,11124,South Hub (Bengaluru),31,5,11,2025-08-23,158.0,Healthy
+81125,11125,North Hub (Delhi),3,5,10,2025-11-06,1126.0,Low Stock
+81126,11126,East Hub (Kolkata),5,5,14,2025-11-30,199.0,Low Stock
+81127,11127,East Hub (Kolkata),8,5,11,2025-12-03,1067.0,Healthy
+81128,11128,West Hub (Mumbai),1,5,10,2025-08-01,1467.0,Low Stock
+81129,11129,South Hub (Bengaluru),4,5,10,2025-08-11,919.0,Low Stock
+81130,11130,North Hub (Delhi),3,5,10,2025-08-26,589.0,Low Stock
+81131,11131,North Hub (Delhi),7,5,10,2025-10-26,1290.0,Healthy
+81132,11132,North Hub (Delhi),1,5,10,2025-11-19,1532.0,Low Stock
+81133,11133,East Hub (Kolkata),1,5,10,2025-08-16,1020.0,Low Stock
+81134,11134,North Hub (Delhi),16,5,10,2025-11-03,979.0,Healthy
+81135,11135,North Hub (Delhi),6,5,10,2025-12-10,450.0,Healthy
+81136,11136,West Hub (Mumbai),9,5,11,2025-10-26,242.0,Healthy
+81137,11137,North Hub (Delhi),27,5,16,2025-10-18,828.0,Healthy
+81138,11138,East Hub (Kolkata),7,5,10,2025-11-07,1571.0,Healthy
+81139,11139,West Hub (Mumbai),4,5,10,2025-09-20,1270.0,Low Stock
+81140,11140,South Hub (Bengaluru),4,5,13,2025-08-11,1199.0,Low Stock
+81141,11141,South Hub (Bengaluru),28,5,12,2025-09-04,494.0,Healthy
+81142,11142,East Hub (Kolkata),7,5,10,2025-11-17,916.0,Healthy
+81143,11143,North Hub (Delhi),14,5,10,2025-12-10,308.0,Healthy
+81144,11144,South Hub (Bengaluru),3,5,10,2025-11-30,1702.0,Low Stock
+81145,11145,South Hub (Bengaluru),6,5,11,2025-11-11,905.0,Healthy
+81146,11146,East Hub (Kolkata),23,5,12,2025-10-11,1108.0,Healthy
+81147,11147,West Hub (Mumbai),11,5,10,2025-09-03,401.0,Healthy
+81148,11148,North Hub (Delhi),10,5,10,2025-10-13,84.0,Healthy
+81149,11149,South Hub (Bengaluru),3,5,10,2025-11-30,465.0,Low Stock
+81150,11150,East Hub (Kolkata),13,5,10,2025-08-14,250.0,Healthy
+81151,11151,East Hub (Kolkata),6,5,11,2025-11-25,1345.0,Healthy
+81152,11152,South Hub (Bengaluru),9,5,11,2025-08-28,938.0,Healthy
+81153,11153,East Hub (Kolkata),4,5,10,2025-08-22,1612.0,Low Stock
+81154,11154,North Hub (Delhi),10,5,10,2025-11-09,202.0,Healthy
+81155,11155,West Hub (Mumbai),10,5,10,2025-09-13,260.0,Healthy
+81156,11156,East Hub (Kolkata),3,5,10,2025-12-13,815.0,Low Stock
+81157,11157,South Hub (Bengaluru),7,5,10,2025-12-10,828.0,Healthy
+81158,11158,East Hub (Kolkata),36,9,26,2025-11-30,1813.0,Healthy
+81159,11159,South Hub (Bengaluru),1,5,10,2025-12-12,524.0,Low Stock
+81160,11160,West Hub (Mumbai),1,5,10,2025-10-05,765.0,Low Stock
+81161,11161,East Hub (Kolkata),43,5,16,2025-09-20,1464.0,Healthy
+81162,11162,North Hub (Delhi),5,5,10,2025-10-30,1096.0,Low Stock
+81163,11163,East Hub (Kolkata),10,5,13,2025-12-12,1260.0,Healthy
+81164,11164,East Hub (Kolkata),19,5,12,2025-12-13,1552.0,Healthy
+81165,11165,South Hub (Bengaluru),18,6,19,2025-11-04,1207.0,Healthy
+81166,11166,North Hub (Delhi),23,5,13,2025-11-21,531.0,Healthy
+81167,11167,East Hub (Kolkata),13,5,10,2025-12-14,1002.0,Healthy
+81168,11168,West Hub (Mumbai),2,5,10,2025-10-10,259.0,Low Stock
+81169,11169,North Hub (Delhi),5,5,10,2025-11-15,829.0,Low Stock
+81170,11170,East Hub (Kolkata),7,5,10,2025-10-05,267.0,Healthy
+81171,11171,West Hub (Mumbai),6,5,10,2025-11-04,1406.0,Healthy
+81172,11172,East Hub (Kolkata),7,5,11,2025-09-01,203.0,Healthy
+81173,11173,South Hub (Bengaluru),1,5,10,2025-09-29,1533.0,Low Stock
+81174,11174,East Hub (Kolkata),10,5,11,2025-11-03,1202.0,Healthy
+81175,11175,North Hub (Delhi),5,5,10,2025-09-30,1141.0,Low Stock
+81176,11176,South Hub (Bengaluru),1,5,10,2025-10-16,997.0,Low Stock
+81177,11177,South Hub (Bengaluru),32,5,10,2025-09-07,971.0,Healthy
+81178,11178,West Hub (Mumbai),2,5,10,2025-08-25,1345.0,Low Stock
+81179,11179,North Hub (Delhi),2,5,10,2025-12-07,1676.0,Low Stock
+81180,11180,North Hub (Delhi),6,5,10,2025-08-24,1006.0,Healthy
+81181,11181,West Hub (Mumbai),17,5,10,2025-09-18,87.0,Healthy
+81182,11182,West Hub (Mumbai),10,5,10,2025-11-25,546.0,Healthy
+81183,11183,East Hub (Kolkata),12,6,17,2025-12-07,1103.0,Healthy
+81184,11184,West Hub (Mumbai),5,5,10,2025-11-15,262.0,Low Stock
+81185,11185,North Hub (Delhi),6,5,10,2025-11-24,591.0,Healthy
+81186,11186,West Hub (Mumbai),8,5,15,2025-08-04,1037.0,Healthy
+81187,11187,East Hub (Kolkata),38,7,21,2025-10-13,1207.0,Healthy
+81188,11188,East Hub (Kolkata),2,5,10,2025-12-02,1215.0,Low Stock
+81189,11189,West Hub (Mumbai),5,5,11,2025-11-07,527.0,Low Stock
+81190,11190,North Hub (Delhi),10,5,10,2025-12-04,737.0,Healthy
+81191,11191,East Hub (Kolkata),5,5,10,2025-10-19,1288.0,Low Stock
+81192,11192,South Hub (Bengaluru),1,5,10,2025-09-23,1576.0,Low Stock
+81193,11193,East Hub (Kolkata),13,5,10,2025-11-13,573.0,Healthy
+81194,11194,South Hub (Bengaluru),3,5,10,2025-10-25,653.0,Low Stock
+81195,11195,South Hub (Bengaluru),3,5,10,2025-10-18,1159.0,Low Stock
+81196,11196,West Hub (Mumbai),0,5,10,2025-10-02,724.0,Out of Stock
+81197,11197,North Hub (Delhi),6,5,10,2025-09-05,825.0,Healthy
+81198,11198,South Hub (Bengaluru),1,5,10,2025-09-07,1560.0,Low Stock
+81199,11199,East Hub (Kolkata),4,5,16,2025-10-17,351.0,Low Stock
+81200,11200,North Hub (Delhi),9,5,10,2025-11-11,1079.0,Healthy
+81201,11201,South Hub (Bengaluru),8,5,10,2025-09-14,677.0,Healthy
+81202,11202,West Hub (Mumbai),5,5,11,2025-08-12,761.0,Low Stock
+81203,11203,East Hub (Kolkata),11,5,10,2025-08-02,1136.0,Healthy
+81204,11204,East Hub (Kolkata),4,5,10,2025-10-23,699.0,Low Stock
+81205,11205,South Hub (Bengaluru),6,5,10,2025-09-11,1684.0,Healthy
+81206,11206,West Hub (Mumbai),15,5,11,2025-08-27,1276.0,Healthy
+81207,11207,South Hub (Bengaluru),7,5,11,2025-11-18,943.0,Healthy
+81208,11208,East Hub (Kolkata),6,5,10,2025-09-02,794.0,Healthy
+81209,11209,East Hub (Kolkata),2,5,12,2025-11-24,760.0,Low Stock
+81210,11210,North Hub (Delhi),8,5,10,2025-10-30,120.0,Healthy
+81211,11211,North Hub (Delhi),4,5,10,2025-09-05,361.0,Low Stock
+81212,11212,East Hub (Kolkata),7,5,13,2025-09-08,1304.0,Healthy
+81213,11213,North Hub (Delhi),8,5,10,2025-11-01,488.0,Healthy
+81214,11214,East Hub (Kolkata),34,5,12,2025-10-07,229.0,Healthy
