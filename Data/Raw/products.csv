@@ -1,0 +1,1215 @@
+product_id,product_name,category,sub_category,brand,cost_price,selling_price,launch_date,is_active
+10001,Samsung Essential Smartphones 32,Electronics,Smartphones,Samsung,33079.0,45445.0,2024-03-26,1
+10002,Apple Smart Tablets 12,Electronics,Tablets,Apple,69053.0,88054.0,2022-02-01,1
+10003,Samsung Max Smartphones 28,Electronics,Smartphones,Samsung,16585.0,19397.0,2022-12-17,1
+10004,Samsung Smart Power 26,Electronics,Power Banks,Samsung,5727.0,7724.0,2022-10-12,1
+10005,Lenovo Classic Tablets 29,Electronics,Tablets,Lenovo,55550.0,72453.0,2024-07-28,1
+10006,Samsung Lite Headphones 90,Electronics,Headphones,Samsung,2359.0,3254.0,2024-05-13,1
+10007,Xiaomi Plus Headphones 98,Electronics,Headphones,Xiaomi,84625.0,100027.0,2025-02-12,1
+10008,Noise Max Smartphones 46,Electronics,Smartphones,Noise,19118.0,22474.0,2022-04-21,1
+10009,Realme Pro Power 94,Electronics,Power Banks,Realme,29506.0,37066.0,2023-06-23,1
+10010,Noise Max Smartphones 71,Electronics,Smartphones,Noise,43577.0,52288.0,2022-02-08,1
+10011,Dell Premium Tablets 74,Electronics,Tablets,Dell,63239.0,73733.0,2022-10-06,1
+10012,Samsung Plus Smartphones 99,Electronics,Smartphones,Samsung,29261.0,35624.0,2023-10-07,1
+10013,OnePlus Max Smartphones 49,Electronics,Smartphones,OnePlus,41614.0,55164.0,2022-02-03,1
+10014,Boat Lite Tablets 48,Electronics,Tablets,Boat,19625.0,24601.0,2022-09-11,1
+10015,Realme Max Tablets 78,Electronics,Tablets,Realme,62315.0,71416.0,2024-04-09,1
+10016,OnePlus Lite Power 60,Electronics,Power Banks,OnePlus,62435.0,73219.0,2023-11-27,1
+10017,Lenovo Plus Tablets 88,Electronics,Tablets,Lenovo,6229.0,8554.0,2022-10-09,1
+10018,OnePlus Pro Smartphones 41,Electronics,Smartphones,OnePlus,87003.0,115903.0,2024-01-22,1
+10019,OnePlus Eco Smartphones 92,Electronics,Smartphones,OnePlus,32077.0,37110.0,2024-10-29,1
+10020,HP Classic Tablets 83,Electronics,Tablets,HP,66677.0,82361.0,2022-01-09,1
+10021,Xiaomi Plus Headphones 96,Electronics,Headphones,Xiaomi,12289.0,15347.0,2024-10-25,1
+10022,Dell Classic Headphones 75,Electronics,Headphones,Dell,3598.0,4899.0,2024-06-09,1
+10023,Xiaomi Smart Laptops 64,Electronics,Laptops,Xiaomi,24495.0,31647.0,2023-03-11,1
+10024,Apple Lite Smartphones 81,Electronics,Smartphones,Apple,30243.0,37956.0,2022-07-18,1
+10025,Noise Eco Tablets 9,Electronics,Tablets,Noise,56101.0,65968.0,2025-05-06,1
+10026,HP Smart Power 33,Electronics,Power Banks,HP,87976.0,116374.0,2023-03-06,0
+10027,Apple Smart Smartphones 97,Electronics,Smartphones,Apple,83105.0,112788.0,2022-04-29,1
+10028,Boat Max Tablets 38,Electronics,Tablets,Boat,52791.0,72070.0,2022-05-04,1
+10029,Samsung Essential Smart 65,Electronics,Smart Watches,Samsung,9630.0,11348.0,2024-12-17,1
+10030,Apple Essential Power 82,Electronics,Power Banks,Apple,5126.0,6191.0,2024-02-10,1
+10031,Xiaomi Premium Laptops 98,Electronics,Laptops,Xiaomi,39428.0,47130.0,2024-10-26,1
+10032,Samsung Eco Power 42,Electronics,Power Banks,Samsung,81951.0,99586.0,2024-07-20,1
+10033,Boat Essential Smartphones 31,Electronics,Smartphones,Boat,27195.0,34287.0,2023-11-16,1
+10034,Apple Max Power 94,Electronics,Power Banks,Apple,13228.0,17598.0,2025-05-26,1
+10035,Lenovo Lite Smartphones 17,Electronics,Smartphones,Lenovo,6994.0,9686.0,2023-04-29,1
+10036,Xiaomi Essential Power 68,Electronics,Power Banks,Xiaomi,78758.0,92852.0,2023-12-06,1
+10037,OnePlus Smart Smart 97,Electronics,Smart Watches,OnePlus,1093.0,1458.0,2024-11-24,1
+10038,Realme Classic Laptops 86,Electronics,Laptops,Realme,64929.0,85057.0,2024-02-29,1
+10039,Lenovo Ultra Smart 16,Electronics,Smart Watches,Lenovo,80508.0,92735.0,2025-01-04,1
+10040,Boat Pro Smartphones 76,Electronics,Smartphones,Boat,37499.0,43529.0,2024-01-07,1
+10041,OnePlus Pro Power 10,Electronics,Power Banks,OnePlus,80900.0,103682.0,2024-06-18,1
+10042,OnePlus Max Smartphones 5,Electronics,Smartphones,OnePlus,35005.0,40243.0,2022-02-28,1
+10043,Lenovo Plus Smartphones 36,Electronics,Smartphones,Lenovo,31354.0,37869.0,2022-10-18,1
+10044,Lenovo Lite Laptops 93,Electronics,Laptops,Lenovo,68283.0,87769.0,2023-01-05,0
+10045,Dell Ultra Power 32,Electronics,Power Banks,Dell,85719.0,106556.0,2022-04-12,1
+10046,OnePlus Max Smart 13,Electronics,Smart Watches,OnePlus,11531.0,15056.0,2022-10-25,1
+10047,Noise Classic Headphones 60,Electronics,Headphones,Noise,72292.0,91486.0,2022-05-09,1
+10048,Apple Pro Smartphones 52,Electronics,Smartphones,Apple,74251.0,92699.0,2022-12-21,1
+10049,OnePlus Plus Smartphones 25,Electronics,Smartphones,OnePlus,51220.0,63110.0,2024-03-22,1
+10050,Noise Lite Laptops 36,Electronics,Laptops,Noise,3304.0,3830.0,2023-04-11,1
+10051,HP Smart Smartphones 13,Electronics,Smartphones,HP,3538.0,4546.0,2023-04-18,1
+10052,Samsung Max Power 97,Electronics,Power Banks,Samsung,30564.0,38271.0,2022-09-25,1
+10053,Noise Ultra Laptops 62,Electronics,Laptops,Noise,91557.0,108982.0,2022-12-07,1
+10054,Samsung Lite Smart 49,Electronics,Smart Watches,Samsung,37742.0,49718.0,2025-04-10,1
+10055,Realme Ultra Smart 37,Electronics,Smart Watches,Realme,24358.0,28073.0,2024-04-06,1
+10056,Lenovo Ultra Tablets 20,Electronics,Tablets,Lenovo,30186.0,35338.0,2024-02-17,1
+10057,Samsung Eco Laptops 95,Electronics,Laptops,Samsung,83793.0,111620.0,2022-08-07,1
+10058,Boat Pro Tablets 7,Electronics,Tablets,Boat,56507.0,76302.0,2024-07-19,1
+10059,Lenovo Lite Power 8,Electronics,Power Banks,Lenovo,82123.0,96598.0,2022-07-28,0
+10060,Xiaomi Max Smartphones 77,Electronics,Smartphones,Xiaomi,85080.0,107193.0,2023-04-30,1
+10061,Noise Max Laptops 73,Electronics,Laptops,Noise,71487.0,97047.0,2025-06-16,1
+10062,Samsung Eco Power 11,Electronics,Power Banks,Samsung,33380.0,38706.0,2024-03-27,1
+10063,Dell Smart Power 41,Electronics,Power Banks,Dell,22702.0,27970.0,2023-12-12,0
+10064,Boat Plus Laptops 34,Electronics,Laptops,Boat,72972.0,98307.0,2024-05-23,1
+10065,Realme Ultra Tablets 41,Electronics,Tablets,Realme,1300.0,1629.0,2024-12-11,1
+10066,Samsung Ultra Smartphones 80,Electronics,Smartphones,Samsung,42692.0,50555.0,2024-09-17,0
+10067,Apple Smart Smartphones 28,Electronics,Smartphones,Apple,12462.0,15088.0,2022-10-20,1
+10068,Boat Max Laptops 32,Electronics,Laptops,Boat,93758.0,113195.0,2022-02-10,1
+10069,HP Smart Laptops 91,Electronics,Laptops,HP,48077.0,62640.0,2023-02-07,1
+10070,Lenovo Pro Tablets 86,Electronics,Tablets,Lenovo,31984.0,44145.0,2022-12-08,1
+10071,Apple Lite Headphones 34,Electronics,Headphones,Apple,97007.0,115524.0,2022-09-27,1
+10072,Lenovo Lite Smartphones 35,Electronics,Smartphones,Lenovo,49971.0,60072.0,2025-04-18,1
+10073,Boat Plus Laptops 88,Electronics,Laptops,Boat,30378.0,34753.0,2025-01-23,1
+10074,Lenovo Ultra Headphones 33,Electronics,Headphones,Lenovo,58737.0,73460.0,2023-02-06,1
+10075,Apple Classic Smartphones 36,Electronics,Smartphones,Apple,5794.0,6936.0,2024-04-16,1
+10076,Xiaomi Essential Headphones 21,Electronics,Headphones,Xiaomi,91797.0,109065.0,2023-05-20,1
+10077,Noise Smart Power 2,Electronics,Power Banks,Noise,14487.0,18071.0,2025-03-12,1
+10078,Xiaomi Smart Tablets 5,Electronics,Tablets,Xiaomi,99514.0,118290.0,2023-08-09,1
+10079,Lenovo Lite Power 56,Electronics,Power Banks,Lenovo,61348.0,80919.0,2022-12-04,1
+10080,Boat Pro Headphones 46,Electronics,Headphones,Boat,22237.0,29126.0,2022-11-11,1
+10081,Apple Premium Laptops 72,Electronics,Laptops,Apple,34767.0,44640.0,2023-12-18,1
+10082,Dell Lite Smart 31,Electronics,Smart Watches,Dell,60617.0,76317.0,2022-12-02,1
+10083,Noise Pro Laptops 23,Electronics,Laptops,Noise,8630.0,11563.0,2024-01-16,1
+10084,Noise Plus Headphones 35,Electronics,Headphones,Noise,33188.0,39037.0,2025-02-19,1
+10085,Apple Classic Tablets 5,Electronics,Tablets,Apple,4446.0,5660.0,2023-05-25,1
+10086,OnePlus Ultra Laptops 45,Electronics,Laptops,OnePlus,71562.0,81566.0,2022-10-07,1
+10087,OnePlus Pro Laptops 85,Electronics,Laptops,OnePlus,52179.0,61841.0,2025-06-26,1
+10088,Realme Max Headphones 99,Electronics,Headphones,Realme,66213.0,77705.0,2023-10-13,1
+10089,Lenovo Classic Tablets 87,Electronics,Tablets,Lenovo,68035.0,83160.0,2022-04-27,0
+10090,Boat Pro Power 15,Electronics,Power Banks,Boat,96489.0,112458.0,2022-03-02,1
+10091,Xiaomi Eco Headphones 34,Electronics,Headphones,Xiaomi,35728.0,41455.0,2022-05-20,1
+10092,Noise Premium Power 94,Electronics,Power Banks,Noise,82115.0,111023.0,2024-03-11,1
+10093,Dell Smart Smart 15,Electronics,Smart Watches,Dell,24430.0,31547.0,2024-10-07,1
+10094,OnePlus Essential Power 6,Electronics,Power Banks,OnePlus,77703.0,98213.0,2023-06-23,1
+10095,Lenovo Smart Smartphones 88,Electronics,Smartphones,Lenovo,53788.0,63934.0,2022-03-23,1
+10096,OnePlus Premium Tablets 56,Electronics,Tablets,OnePlus,8762.0,11898.0,2023-05-02,1
+10097,Boat Eco Tablets 41,Electronics,Tablets,Boat,84201.0,108130.0,2025-06-25,1
+10098,Realme Smart Smartphones 40,Electronics,Smartphones,Realme,33964.0,41212.0,2023-11-07,1
+10099,Noise Essential Headphones 71,Electronics,Headphones,Noise,64318.0,87334.0,2025-05-24,1
+10100,Noise Lite Smart 79,Electronics,Smart Watches,Noise,80462.0,106541.0,2025-01-03,1
+10101,Lenovo Pro Smart 39,Electronics,Smart Watches,Lenovo,67009.0,77330.0,2022-01-15,1
+10102,Dell Eco Smart 84,Electronics,Smart Watches,Dell,14773.0,20066.0,2024-07-08,1
+10103,HP Plus Smart 66,Electronics,Smart Watches,HP,64208.0,73086.0,2024-05-19,1
+10104,Xiaomi Max Tablets 37,Electronics,Tablets,Xiaomi,9979.0,12895.0,2023-11-17,1
+10105,Dell Premium Tablets 12,Electronics,Tablets,Dell,1199.0,1403.0,2022-12-07,1
+10106,Realme Plus Laptops 26,Electronics,Laptops,Realme,50934.0,66209.0,2024-03-28,1
+10107,OnePlus Ultra Smartphones 79,Electronics,Smartphones,OnePlus,66275.0,78514.0,2022-05-23,1
+10108,HP Classic Smartphones 81,Electronics,Smartphones,HP,72156.0,85692.0,2023-07-09,1
+10109,Noise Ultra Tablets 52,Electronics,Tablets,Noise,30109.0,39588.0,2023-08-02,1
+10110,Samsung Max Tablets 55,Electronics,Tablets,Samsung,58217.0,78236.0,2025-05-02,1
+10111,Lenovo Ultra Tablets 7,Electronics,Tablets,Lenovo,62484.0,79187.0,2025-01-22,1
+10112,HP Lite Smartphones 60,Electronics,Smartphones,HP,9826.0,11966.0,2022-12-03,1
+10113,Dell Premium Power 97,Electronics,Power Banks,Dell,27257.0,32412.0,2023-10-01,1
+10114,Lenovo Classic Power 71,Electronics,Power Banks,Lenovo,95424.0,116783.0,2022-08-16,1
+10115,HP Ultra Laptops 34,Electronics,Laptops,HP,83458.0,107132.0,2025-03-10,1
+10116,Realme Smart Tablets 63,Electronics,Tablets,Realme,76393.0,95542.0,2025-01-15,1
+10117,HP Max Headphones 92,Electronics,Headphones,HP,55737.0,69567.0,2023-01-16,1
+10118,Boat Premium Headphones 70,Electronics,Headphones,Boat,18402.0,24073.0,2024-03-26,1
+10119,OnePlus Classic Laptops 89,Electronics,Laptops,OnePlus,30023.0,34268.0,2024-02-17,1
+10120,Apple Classic Laptops 53,Electronics,Laptops,Apple,66208.0,77740.0,2022-07-15,1
+10121,Noise Pro Smart 27,Electronics,Smart Watches,Noise,82122.0,112903.0,2024-08-30,1
+10122,Dell Pro Smart 98,Electronics,Smart Watches,Dell,90164.0,109852.0,2023-11-20,1
+10123,Samsung Premium Smart 39,Electronics,Smart Watches,Samsung,1933.0,2642.0,2024-09-20,1
+10124,Lenovo Smart Smart 78,Electronics,Smart Watches,Lenovo,37601.0,51840.0,2023-11-08,1
+10125,OnePlus Essential Smart 56,Electronics,Smart Watches,OnePlus,85998.0,115664.0,2022-01-01,1
+10126,Boat Classic Smart 93,Electronics,Smart Watches,Boat,29378.0,35898.0,2023-02-18,1
+10127,Xiaomi Eco Smart 69,Electronics,Smart Watches,Xiaomi,84799.0,102255.0,2022-01-25,1
+10128,Dell Eco Smart 85,Electronics,Smart Watches,Dell,16612.0,21004.0,2025-03-31,1
+10129,Noise Lite Tablets 60,Electronics,Tablets,Noise,86387.0,112390.0,2025-01-26,1
+10130,Noise Premium Headphones 28,Electronics,Headphones,Noise,59432.0,68751.0,2024-11-27,1
+10131,Noise Essential Headphones 97,Electronics,Headphones,Noise,53476.0,74109.0,2023-01-28,0
+10132,Realme Max Smart 61,Electronics,Smart Watches,Realme,13947.0,17498.0,2022-03-15,1
+10133,Samsung Premium Power 29,Electronics,Power Banks,Samsung,80247.0,105383.0,2025-01-25,1
+10134,Samsung Pro Tablets 32,Electronics,Tablets,Samsung,64390.0,83884.0,2025-04-23,1
+10135,Dell Lite Smartphones 31,Electronics,Smartphones,Dell,36362.0,43651.0,2022-04-20,1
+10136,Apple Eco Tablets 28,Electronics,Tablets,Apple,72994.0,97276.0,2023-09-13,1
+10137,Boat Lite Headphones 78,Electronics,Headphones,Boat,76437.0,104155.0,2022-03-30,1
+10138,Apple Lite Tablets 40,Electronics,Tablets,Apple,49387.0,61752.0,2024-08-28,1
+10139,Realme Eco Smartphones 87,Electronics,Smartphones,Realme,74463.0,95957.0,2024-09-04,1
+10140,Noise Plus Smart 10,Electronics,Smart Watches,Noise,63581.0,84474.0,2022-06-13,1
+10141,OnePlus Max Tablets 90,Electronics,Tablets,OnePlus,88282.0,106889.0,2023-08-30,1
+10142,Dell Max Tablets 73,Electronics,Tablets,Dell,39415.0,45569.0,2023-12-03,1
+10143,Lenovo Classic Headphones 85,Electronics,Headphones,Lenovo,60962.0,69731.0,2022-12-05,1
+10144,Boat Pro Power 54,Electronics,Power Banks,Boat,44655.0,56299.0,2025-01-18,1
+10145,Noise Premium Smartphones 82,Electronics,Smartphones,Noise,27457.0,34956.0,2023-06-24,1
+10146,Xiaomi Classic Smart 23,Electronics,Smart Watches,Xiaomi,3877.0,4436.0,2022-09-28,1
+10147,Realme Eco Tablets 69,Electronics,Tablets,Realme,81295.0,98854.0,2023-11-20,1
+10148,Noise Eco Smart 35,Electronics,Smart Watches,Noise,12700.0,15946.0,2024-07-20,1
+10149,Apple Essential Laptops 58,Electronics,Laptops,Apple,78276.0,92583.0,2022-09-14,1
+10150,Dell Eco Smart 86,Electronics,Smart Watches,Dell,65018.0,75049.0,2023-02-02,1
+10151,HP Premium Smartphones 24,Electronics,Smartphones,HP,5533.0,6960.0,2025-06-23,1
+10152,Realme Premium Headphones 36,Electronics,Headphones,Realme,50761.0,65244.0,2024-04-09,1
+10153,Realme Smart Tablets 2,Electronics,Tablets,Realme,63229.0,87350.0,2023-07-14,1
+10154,Apple Plus Laptops 93,Electronics,Laptops,Apple,51640.0,62343.0,2023-10-23,1
+10155,OnePlus Ultra Power 83,Electronics,Power Banks,OnePlus,79974.0,95586.0,2022-06-04,1
+10156,Samsung Max Smart 38,Electronics,Smart Watches,Samsung,46083.0,53125.0,2022-10-14,1
+10157,OnePlus Essential Tablets 85,Electronics,Tablets,OnePlus,2775.0,3822.0,2023-03-08,1
+10158,Lenovo Smart Smart 45,Electronics,Smart Watches,Lenovo,77210.0,100449.0,2024-01-21,1
+10159,Lenovo Premium Tablets 46,Electronics,Tablets,Lenovo,42228.0,49547.0,2022-10-21,1
+10160,Realme Essential Headphones 30,Electronics,Headphones,Realme,16335.0,19447.0,2022-10-08,1
+10161,Boat Max Laptops 96,Electronics,Laptops,Boat,50739.0,66268.0,2022-04-01,1
+10162,Xiaomi Plus Tablets 28,Electronics,Tablets,Xiaomi,66396.0,79496.0,2024-03-16,1
+10163,Dell Smart Headphones 77,Electronics,Headphones,Dell,87333.0,114620.0,2022-10-20,1
+10164,OnePlus Essential Smartphones 30,Electronics,Smartphones,OnePlus,52308.0,66879.0,2025-03-01,1
+10165,Samsung Smart Headphones 17,Electronics,Headphones,Samsung,42704.0,50816.0,2025-01-01,1
+10166,Lenovo Essential Smartphones 90,Electronics,Smartphones,Lenovo,32802.0,43232.0,2022-04-01,0
+10167,HP Max Tablets 2,Electronics,Tablets,HP,2167.0,2516.0,2022-10-31,1
+10168,HP Ultra Smart 44,Electronics,Smart Watches,HP,5489.0,6284.0,2024-05-03,1
+10169,Realme Ultra Smartphones 15,Electronics,Smartphones,Realme,78868.0,102771.0,2022-10-01,1
+10170,HP Max Smart 74,Electronics,Smart Watches,HP,49546.0,57322.0,2022-06-18,1
+10171,Xiaomi Lite Smartphones 73,Electronics,Smartphones,Xiaomi,47773.0,59401.0,2025-04-08,0
+10172,OnePlus Max Smartphones 72,Electronics,Smartphones,OnePlus,17384.0,21446.0,2023-12-30,1
+10173,Dell Eco Power 29,Electronics,Power Banks,Dell,37746.0,48302.0,2023-08-27,1
+10174,HP Ultra Smart 39,Electronics,Smart Watches,HP,66768.0,76503.0,2024-09-28,1
+10175,Realme Eco Smart 80,Electronics,Smart Watches,Realme,35448.0,45454.0,2024-10-27,1
+10176,Apple Plus Tablets 81,Electronics,Tablets,Apple,45153.0,60774.0,2022-08-31,1
+10177,Apple Lite Tablets 31,Electronics,Tablets,Apple,67730.0,79316.0,2022-05-04,1
+10178,Xiaomi Pro Smartphones 53,Electronics,Smartphones,Xiaomi,7160.0,9212.0,2023-07-05,1
+10179,HP Essential Power 5,Electronics,Power Banks,HP,3114.0,3960.0,2023-06-25,1
+10180,Realme Ultra Tablets 10,Electronics,Tablets,Realme,88937.0,112875.0,2023-08-19,1
+10181,Dell Plus Headphones 55,Electronics,Headphones,Dell,36577.0,47070.0,2024-07-19,1
+10182,Xiaomi Essential Laptops 19,Electronics,Laptops,Xiaomi,43935.0,55424.0,2024-05-09,1
+10183,Realme Eco Laptops 96,Electronics,Laptops,Realme,92478.0,113023.0,2025-06-09,1
+10184,HP Max Headphones 60,Electronics,Headphones,HP,84816.0,115374.0,2022-05-06,1
+10185,Noise Essential Tablets 65,Electronics,Tablets,Noise,20974.0,24138.0,2023-05-29,1
+10186,Apple Eco Smart 6,Electronics,Smart Watches,Apple,11238.0,12813.0,2023-03-09,1
+10187,Boat Eco Tablets 33,Electronics,Tablets,Boat,9293.0,12058.0,2025-01-04,1
+10188,Dell Eco Laptops 3,Electronics,Laptops,Dell,7698.0,9286.0,2022-11-14,0
+10189,Realme Eco Tablets 6,Electronics,Tablets,Realme,88950.0,101509.0,2022-08-31,1
+10190,HP Smart Laptops 84,Electronics,Laptops,HP,81725.0,97885.0,2023-07-27,1
+10191,Xiaomi Eco Headphones 56,Electronics,Headphones,Xiaomi,11439.0,14885.0,2023-06-23,1
+10192,Apple Ultra Smart 45,Electronics,Smart Watches,Apple,56040.0,75770.0,2022-12-22,1
+10193,Apple Lite Headphones 43,Electronics,Headphones,Apple,66443.0,88420.0,2022-11-15,1
+10194,Realme Classic Smart 98,Electronics,Smart Watches,Realme,29312.0,34419.0,2025-03-24,1
+10195,Apple Premium Smart 33,Electronics,Smart Watches,Apple,67787.0,90273.0,2023-07-20,1
+10196,Lenovo Pro Smart 85,Electronics,Smart Watches,Lenovo,96756.0,118868.0,2025-01-04,1
+10197,Noise Pro Smart 25,Electronics,Smart Watches,Noise,34119.0,45145.0,2023-12-04,1
+10198,HP Ultra Power 98,Electronics,Power Banks,HP,30284.0,41424.0,2022-03-06,1
+10199,Lenovo Lite Headphones 37,Electronics,Headphones,Lenovo,83670.0,103123.0,2025-06-29,1
+10200,HP Max Tablets 4,Electronics,Tablets,HP,68565.0,90304.0,2024-12-02,0
+10201,OnePlus Lite Power 40,Electronics,Power Banks,OnePlus,9630.0,13092.0,2025-05-21,1
+10202,Noise Max Power 29,Electronics,Power Banks,Noise,45633.0,61026.0,2025-03-28,0
+10203,HP Max Smartphones 83,Electronics,Smartphones,HP,28695.0,38950.0,2024-12-18,1
+10204,Realme Smart Smart 91,Electronics,Smart Watches,Realme,41448.0,47193.0,2022-08-01,1
+10205,HP Plus Smart 59,Electronics,Smart Watches,HP,94087.0,108722.0,2023-09-12,1
+10206,OnePlus Eco Smart 66,Electronics,Smart Watches,OnePlus,28291.0,38862.0,2022-09-30,1
+10207,Apple Essential Laptops 99,Electronics,Laptops,Apple,89949.0,114112.0,2023-05-27,1
+10208,Boat Smart Smart 35,Electronics,Smart Watches,Boat,61520.0,76115.0,2022-03-16,1
+10209,Realme Eco Headphones 75,Electronics,Headphones,Realme,29581.0,35751.0,2023-04-29,0
+10210,Xiaomi Ultra Smart 69,Electronics,Smart Watches,Xiaomi,61502.0,80964.0,2025-06-11,1
+10211,H&M Classic Ethnic 59,Fashion,Ethnic Wear,H&M,3536.0,7186.0,2022-12-05,0
+10212,Puma Eco Women 50,Fashion,Women Clothing,Puma,602.0,1092.0,2024-09-27,1
+10213,Allen Solly Premium Accessories 96,Fashion,Accessories,Allen Solly,432.0,800.0,2023-08-04,1
+10214,Biba Lite Accessories 64,Fashion,Accessories,Biba,1956.0,4140.0,2023-06-24,0
+10215,H&M Eco Women 43,Fashion,Women Clothing,H&M,2100.0,3352.0,2025-05-06,1
+10216,Peter England Smart Accessories 59,Fashion,Accessories,Peter England,768.0,1543.0,2025-06-24,1
+10217,Biba Lite Women 10,Fashion,Women Clothing,Biba,3575.0,5677.0,2023-12-11,1
+10218,Nike Eco Footwear 89,Fashion,Footwear,Nike,526.0,1031.0,2024-07-05,1
+10219,Nike Smart Men 49,Fashion,Men Clothing,Nike,453.0,932.0,2022-07-17,0
+10220,W Smart Kids 5,Fashion,Kids Wear,W,4083.0,6443.0,2023-01-14,1
+10221,Adidas Plus Women 96,Fashion,Women Clothing,Adidas,469.0,1037.0,2025-05-21,1
+10222,Peter England Ultra Men 22,Fashion,Men Clothing,Peter England,2047.0,3555.0,2024-01-10,1
+10223,Allen Solly Premium Men 8,Fashion,Men Clothing,Allen Solly,3394.0,7370.0,2023-11-23,1
+10224,Biba Lite Footwear 32,Fashion,Footwear,Biba,4433.0,8877.0,2024-08-12,1
+10225,Levi's Lite Ethnic 23,Fashion,Ethnic Wear,Levi's,2262.0,3572.0,2022-03-14,1
+10226,Zara Plus Accessories 64,Fashion,Accessories,Zara,3801.0,7060.0,2024-01-16,1
+10227,Puma Ultra Women 82,Fashion,Women Clothing,Puma,1870.0,3990.0,2023-10-04,1
+10228,Allen Solly Ultra Footwear 37,Fashion,Footwear,Allen Solly,698.0,1266.0,2024-12-24,1
+10229,Peter England Ultra Women 45,Fashion,Women Clothing,Peter England,221.0,398.0,2022-07-20,0
+10230,Biba Essential Footwear 59,Fashion,Footwear,Biba,494.0,789.0,2025-05-10,1
+10231,Biba Ultra Women 14,Fashion,Women Clothing,Biba,687.0,1321.0,2022-04-13,1
+10232,Nike Eco Ethnic 38,Fashion,Ethnic Wear,Nike,3621.0,6790.0,2022-08-26,0
+10233,Allen Solly Classic Footwear 36,Fashion,Footwear,Allen Solly,4985.0,8670.0,2024-01-30,1
+10234,Allen Solly Eco Kids 96,Fashion,Kids Wear,Allen Solly,1326.0,2785.0,2024-05-11,1
+10235,Puma Eco Footwear 46,Fashion,Footwear,Puma,1026.0,2244.0,2022-10-28,1
+10236,Zara Essential Women 87,Fashion,Women Clothing,Zara,185.0,405.0,2022-06-02,1
+10237,Levi's Max Kids 81,Fashion,Kids Wear,Levi's,318.0,674.0,2025-02-10,1
+10238,W Pro Footwear 75,Fashion,Footwear,W,2207.0,4890.0,2022-11-11,1
+10239,Peter England Essential Women 42,Fashion,Women Clothing,Peter England,507.0,941.0,2024-01-29,1
+10240,Puma Lite Women 70,Fashion,Women Clothing,Puma,4762.0,8732.0,2024-03-01,1
+10241,H&M Smart Footwear 35,Fashion,Footwear,H&M,2950.0,5775.0,2023-06-19,1
+10242,W Essential Footwear 96,Fashion,Footwear,W,2231.0,4254.0,2024-01-15,1
+10243,W Max Men 19,Fashion,Men Clothing,W,2529.0,5383.0,2023-10-30,1
+10244,Biba Smart Women 47,Fashion,Women Clothing,Biba,412.0,694.0,2025-04-07,1
+10245,Allen Solly Essential Accessories 69,Fashion,Accessories,Allen Solly,4044.0,8568.0,2022-09-18,1
+10246,Adidas Eco Footwear 49,Fashion,Footwear,Adidas,2242.0,4263.0,2024-07-02,1
+10247,Peter England Plus Footwear 61,Fashion,Footwear,Peter England,1661.0,2712.0,2022-11-01,1
+10248,Nike Eco Ethnic 29,Fashion,Ethnic Wear,Nike,2510.0,4333.0,2023-05-21,1
+10249,W Essential Kids 84,Fashion,Kids Wear,W,3411.0,5377.0,2024-05-07,1
+10250,Allen Solly Pro Women 39,Fashion,Women Clothing,Allen Solly,3973.0,8776.0,2023-01-18,0
+10251,Peter England Plus Men 69,Fashion,Men Clothing,Peter England,3459.0,6373.0,2023-02-08,1
+10252,Nike Smart Accessories 54,Fashion,Accessories,Nike,1458.0,2992.0,2024-08-17,1
+10253,Levi's Classic Kids 84,Fashion,Kids Wear,Levi's,3863.0,6256.0,2022-04-03,1
+10254,Zara Classic Accessories 36,Fashion,Accessories,Zara,3993.0,8224.0,2023-08-08,1
+10255,Puma Ultra Footwear 57,Fashion,Footwear,Puma,4323.0,8562.0,2025-06-28,0
+10256,Peter England Premium Footwear 70,Fashion,Footwear,Peter England,3192.0,5636.0,2025-06-25,1
+10257,Nike Pro Kids 51,Fashion,Kids Wear,Nike,4012.0,8414.0,2022-04-04,1
+10258,W Max Men 85,Fashion,Men Clothing,W,446.0,692.0,2022-09-29,1
+10259,Zara Pro Kids 7,Fashion,Kids Wear,Zara,1744.0,3574.0,2022-12-05,1
+10260,Levi's Eco Women 27,Fashion,Women Clothing,Levi's,5510.0,8888.0,2025-04-05,1
+10261,Puma Eco Ethnic 28,Fashion,Ethnic Wear,Puma,3138.0,5468.0,2025-01-28,1
+10262,Nike Lite Women 77,Fashion,Women Clothing,Nike,4208.0,8737.0,2025-01-26,1
+10263,Levi's Smart Women 33,Fashion,Women Clothing,Levi's,4223.0,7592.0,2023-04-17,1
+10264,Allen Solly Lite Men 2,Fashion,Men Clothing,Allen Solly,2327.0,3908.0,2022-07-21,1
+10265,Zara Premium Women 3,Fashion,Women Clothing,Zara,376.0,789.0,2024-11-29,1
+10266,Levi's Classic Men 68,Fashion,Men Clothing,Levi's,3317.0,7371.0,2024-06-16,1
+10267,W Ultra Men 47,Fashion,Men Clothing,W,4834.0,8970.0,2024-02-20,1
+10268,W Smart Men 29,Fashion,Men Clothing,W,3222.0,6989.0,2025-06-13,0
+10269,H&M Essential Men 59,Fashion,Men Clothing,H&M,4619.0,7691.0,2024-04-14,1
+10270,Allen Solly Ultra Men 52,Fashion,Men Clothing,Allen Solly,2633.0,4219.0,2022-01-10,1
+10271,W Ultra Men 10,Fashion,Men Clothing,W,4547.0,8599.0,2024-11-08,1
+10272,Zara Lite Footwear 9,Fashion,Footwear,Zara,1180.0,2288.0,2023-01-18,1
+10273,Zara Smart Ethnic 92,Fashion,Ethnic Wear,Zara,3283.0,5677.0,2024-04-26,1
+10274,H&M Essential Ethnic 59,Fashion,Ethnic Wear,H&M,664.0,1287.0,2025-04-13,1
+10275,Peter England Max Accessories 84,Fashion,Accessories,Peter England,2391.0,4826.0,2022-06-21,1
+10276,Puma Classic Ethnic 58,Fashion,Ethnic Wear,Puma,2313.0,4824.0,2022-05-28,1
+10277,Nike Ultra Accessories 52,Fashion,Accessories,Nike,2743.0,5101.0,2022-05-17,1
+10278,Nike Classic Men 41,Fashion,Men Clothing,Nike,4512.0,7926.0,2023-12-07,1
+10279,Levi's Ultra Footwear 9,Fashion,Footwear,Levi's,944.0,1465.0,2022-12-14,1
+10280,Peter England Classic Men 13,Fashion,Men Clothing,Peter England,3613.0,6869.0,2024-02-11,1
+10281,Levi's Smart Footwear 8,Fashion,Footwear,Levi's,3902.0,6424.0,2024-07-04,1
+10282,H&M Premium Ethnic 86,Fashion,Ethnic Wear,H&M,961.0,1485.0,2022-09-17,1
+10283,Biba Pro Footwear 37,Fashion,Footwear,Biba,1782.0,3349.0,2024-03-20,1
+10284,Peter England Eco Footwear 65,Fashion,Footwear,Peter England,2088.0,3712.0,2022-12-03,1
+10285,W Plus Kids 14,Fashion,Kids Wear,W,4739.0,8165.0,2023-09-16,1
+10286,Nike Max Ethnic 98,Fashion,Ethnic Wear,Nike,2353.0,4771.0,2025-03-01,1
+10287,Biba Smart Women 99,Fashion,Women Clothing,Biba,1970.0,3749.0,2024-12-15,1
+10288,H&M Pro Ethnic 78,Fashion,Ethnic Wear,H&M,3590.0,7802.0,2022-04-28,1
+10289,Adidas Pro Kids 24,Fashion,Kids Wear,Adidas,734.0,1579.0,2023-06-25,1
+10290,Nike Premium Footwear 1,Fashion,Footwear,Nike,2740.0,4580.0,2022-12-20,1
+10291,Zara Classic Women 9,Fashion,Women Clothing,Zara,1949.0,4293.0,2022-01-05,1
+10292,Allen Solly Max Kids 96,Fashion,Kids Wear,Allen Solly,2679.0,4585.0,2024-09-10,1
+10293,Biba Ultra Accessories 44,Fashion,Accessories,Biba,3497.0,5810.0,2024-03-23,1
+10294,Nike Eco Footwear 77,Fashion,Footwear,Nike,599.0,959.0,2022-12-01,1
+10295,Levi's Lite Men 97,Fashion,Men Clothing,Levi's,876.0,1413.0,2024-08-03,1
+10296,Peter England Essential Kids 57,Fashion,Kids Wear,Peter England,786.0,1507.0,2023-12-05,1
+10297,Zara Ultra Accessories 54,Fashion,Accessories,Zara,1093.0,1881.0,2023-06-30,1
+10298,Peter England Premium Ethnic 56,Fashion,Ethnic Wear,Peter England,4498.0,8101.0,2022-01-13,1
+10299,Zara Ultra Kids 68,Fashion,Kids Wear,Zara,3759.0,6107.0,2022-04-07,1
+10300,Puma Classic Men 77,Fashion,Men Clothing,Puma,1266.0,1972.0,2025-01-31,1
+10301,Adidas Plus Women 99,Fashion,Women Clothing,Adidas,1051.0,1769.0,2025-02-27,1
+10302,Adidas Premium Footwear 16,Fashion,Footwear,Adidas,1163.0,1839.0,2023-11-28,1
+10303,Biba Lite Kids 17,Fashion,Kids Wear,Biba,753.0,1349.0,2024-11-30,1
+10304,Puma Smart Kids 72,Fashion,Kids Wear,Puma,1209.0,2094.0,2024-01-14,1
+10305,Peter England Classic Footwear 95,Fashion,Footwear,Peter England,2395.0,4679.0,2022-07-08,1
+10306,W Max Men 41,Fashion,Men Clothing,W,314.0,641.0,2022-06-12,1
+10307,Biba Classic Ethnic 38,Fashion,Ethnic Wear,Biba,3651.0,5762.0,2023-01-29,1
+10308,Nike Lite Men 80,Fashion,Men Clothing,Nike,3680.0,7899.0,2025-02-21,1
+10309,Nike Max Kids 56,Fashion,Kids Wear,Nike,494.0,830.0,2024-10-12,1
+10310,Biba Eco Women 52,Fashion,Women Clothing,Biba,3659.0,7313.0,2025-01-03,1
+10311,Adidas Premium Accessories 29,Fashion,Accessories,Adidas,1158.0,1904.0,2025-02-21,1
+10312,Peter England Smart Women 82,Fashion,Women Clothing,Peter England,1948.0,3522.0,2022-09-26,1
+10313,Puma Premium Ethnic 45,Fashion,Ethnic Wear,Puma,3272.0,5678.0,2022-11-15,1
+10314,Levi's Plus Kids 14,Fashion,Kids Wear,Levi's,2164.0,4323.0,2022-05-12,1
+10315,Levi's Eco Women 20,Fashion,Women Clothing,Levi's,370.0,618.0,2024-09-22,1
+10316,Peter England Lite Kids 99,Fashion,Kids Wear,Peter England,3064.0,6505.0,2025-02-02,1
+10317,Zara Eco Accessories 58,Fashion,Accessories,Zara,2583.0,4751.0,2023-06-03,1
+10318,Zara Premium Ethnic 81,Fashion,Ethnic Wear,Zara,690.0,1231.0,2024-03-02,1
+10319,Peter England Ultra Accessories 57,Fashion,Accessories,Peter England,2967.0,4933.0,2022-07-17,1
+10320,Zara Pro Footwear 46,Fashion,Footwear,Zara,1517.0,2641.0,2025-04-01,1
+10321,W Ultra Footwear 5,Fashion,Footwear,W,278.0,474.0,2025-01-08,1
+10322,Peter England Max Footwear 79,Fashion,Footwear,Peter England,1250.0,2139.0,2025-05-30,1
+10323,W Eco Accessories 71,Fashion,Accessories,W,633.0,1341.0,2024-10-31,0
+10324,Allen Solly Ultra Kids 74,Fashion,Kids Wear,Allen Solly,2809.0,5463.0,2025-01-29,1
+10325,Zara Ultra Footwear 65,Fashion,Footwear,Zara,3943.0,7165.0,2022-02-01,1
+10326,W Max Men 44,Fashion,Men Clothing,W,572.0,1055.0,2024-07-28,0
+10327,H&M Lite Men 6,Fashion,Men Clothing,H&M,2707.0,5405.0,2023-02-28,1
+10328,W Smart Accessories 67,Fashion,Accessories,W,2532.0,4054.0,2025-04-02,1
+10329,Nike Essential Footwear 50,Fashion,Footwear,Nike,1598.0,2768.0,2024-10-20,1
+10330,Zara Pro Footwear 81,Fashion,Footwear,Zara,3171.0,5918.0,2025-01-07,1
+10331,Nike Max Men 72,Fashion,Men Clothing,Nike,1538.0,3397.0,2024-10-31,1
+10332,Adidas Eco Footwear 20,Fashion,Footwear,Adidas,3356.0,5569.0,2022-12-07,1
+10333,Levi's Premium Ethnic 40,Fashion,Ethnic Wear,Levi's,734.0,1185.0,2024-10-01,0
+10334,Biba Lite Kids 77,Fashion,Kids Wear,Biba,1507.0,2439.0,2022-05-18,1
+10335,Adidas Smart Men 49,Fashion,Men Clothing,Adidas,1140.0,1922.0,2025-01-17,1
+10336,Levi's Smart Footwear 12,Fashion,Footwear,Levi's,850.0,1807.0,2024-12-31,1
+10337,H&M Premium Accessories 3,Fashion,Accessories,H&M,543.0,997.0,2022-10-11,1
+10338,Puma Premium Women 99,Fashion,Women Clothing,Puma,1755.0,3869.0,2024-11-07,1
+10339,Levi's Lite Women 10,Fashion,Women Clothing,Levi's,727.0,1274.0,2023-08-11,1
+10340,H&M Smart Men 95,Fashion,Men Clothing,H&M,4165.0,8733.0,2023-01-25,1
+10341,Nike Eco Men 17,Fashion,Men Clothing,Nike,4433.0,7408.0,2024-10-11,1
+10342,Levi's Lite Women 89,Fashion,Women Clothing,Levi's,922.0,1786.0,2022-10-18,1
+10343,W Pro Women 53,Fashion,Women Clothing,W,4517.0,8385.0,2022-01-31,1
+10344,Puma Ultra Kids 79,Fashion,Kids Wear,Puma,3132.0,5272.0,2022-09-04,1
+10345,W Plus Kids 69,Fashion,Kids Wear,W,4284.0,6994.0,2023-02-23,1
+10346,Puma Premium Accessories 87,Fashion,Accessories,Puma,1760.0,3115.0,2025-01-07,0
+10347,W Essential Accessories 49,Fashion,Accessories,W,2836.0,4715.0,2025-05-18,1
+10348,Levi's Plus Accessories 78,Fashion,Accessories,Levi's,685.0,1298.0,2022-12-23,1
+10349,Allen Solly Ultra Footwear 48,Fashion,Footwear,Allen Solly,1500.0,2810.0,2024-03-29,1
+10350,H&M Max Men 37,Fashion,Men Clothing,H&M,909.0,1642.0,2023-05-25,1
+10351,Adidas Ultra Women 66,Fashion,Women Clothing,Adidas,3155.0,4933.0,2025-06-05,1
+10352,Peter England Plus Accessories 58,Fashion,Accessories,Peter England,2011.0,3227.0,2023-11-16,1
+10353,Biba Pro Men 51,Fashion,Men Clothing,Biba,384.0,850.0,2025-04-13,1
+10354,Biba Max Women 48,Fashion,Women Clothing,Biba,1514.0,3103.0,2022-05-28,1
+10355,Peter England Premium Footwear 19,Fashion,Footwear,Peter England,1291.0,2514.0,2025-05-23,1
+10356,W Lite Footwear 98,Fashion,Footwear,W,3670.0,6913.0,2022-08-16,1
+10357,Zara Pro Accessories 11,Fashion,Accessories,Zara,2499.0,4402.0,2025-05-13,1
+10358,Levi's Smart Women 94,Fashion,Women Clothing,Levi's,1547.0,3334.0,2022-12-05,1
+10359,Peter England Essential Accessories 31,Fashion,Accessories,Peter England,3439.0,7525.0,2022-05-19,1
+10360,Puma Classic Men 82,Fashion,Men Clothing,Puma,695.0,1380.0,2023-07-09,1
+10361,Peter England Max Accessories 64,Fashion,Accessories,Peter England,5194.0,8463.0,2024-07-18,1
+10362,H&M Eco Men 31,Fashion,Men Clothing,H&M,441.0,878.0,2023-02-05,1
+10363,Biba Pro Footwear 79,Fashion,Footwear,Biba,2551.0,5297.0,2024-02-13,1
+10364,Biba Lite Ethnic 86,Fashion,Ethnic Wear,Biba,744.0,1515.0,2023-10-15,1
+10365,Nike Max Ethnic 68,Fashion,Ethnic Wear,Nike,1267.0,2053.0,2023-05-07,1
+10366,H&M Pro Ethnic 50,Fashion,Ethnic Wear,H&M,842.0,1728.0,2024-01-06,1
+10367,Biba Premium Men 33,Fashion,Men Clothing,Biba,3319.0,6086.0,2022-11-22,1
+10368,Peter England Premium Footwear 31,Fashion,Footwear,Peter England,1623.0,3421.0,2024-06-23,1
+10369,Peter England Eco Kids 95,Fashion,Kids Wear,Peter England,1807.0,3713.0,2022-01-03,1
+10370,Allen Solly Premium Women 70,Fashion,Women Clothing,Allen Solly,2367.0,4119.0,2025-03-27,1
+10371,Levi's Ultra Kids 90,Fashion,Kids Wear,Levi's,2550.0,4324.0,2023-11-19,1
+10372,Levi's Max Women 92,Fashion,Women Clothing,Levi's,3738.0,6803.0,2024-07-06,1
+10373,Allen Solly Essential Accessories 26,Fashion,Accessories,Allen Solly,1090.0,2319.0,2024-08-04,1
+10374,Allen Solly Premium Women 40,Fashion,Women Clothing,Allen Solly,1970.0,3639.0,2024-05-05,1
+10375,W Essential Ethnic 5,Fashion,Ethnic Wear,W,4298.0,8185.0,2023-04-10,1
+10376,Adidas Premium Women 7,Fashion,Women Clothing,Adidas,608.0,1316.0,2022-03-31,1
+10377,Adidas Max Footwear 48,Fashion,Footwear,Adidas,3358.0,5760.0,2024-04-27,1
+10378,W Classic Accessories 44,Fashion,Accessories,W,742.0,1511.0,2023-02-26,0
+10379,W Premium Accessories 67,Fashion,Accessories,W,3094.0,5694.0,2023-02-05,1
+10380,Biba Max Men 56,Fashion,Men Clothing,Biba,3976.0,8076.0,2024-12-18,1
+10381,H&M Essential Women 42,Fashion,Women Clothing,H&M,951.0,1619.0,2024-07-07,1
+10382,Adidas Essential Footwear 58,Fashion,Footwear,Adidas,1233.0,2461.0,2023-01-19,1
+10383,Levi's Ultra Accessories 45,Fashion,Accessories,Levi's,317.0,591.0,2023-01-30,1
+10384,Nike Eco Kids 56,Fashion,Kids Wear,Nike,3290.0,6932.0,2023-06-06,1
+10385,Peter England Classic Men 47,Fashion,Men Clothing,Peter England,1591.0,3275.0,2023-05-29,1
+10386,Levi's Pro Kids 19,Fashion,Kids Wear,Levi's,606.0,1261.0,2023-01-13,1
+10387,W Pro Kids 17,Fashion,Kids Wear,W,803.0,1408.0,2022-06-12,1
+10388,Nike Premium Kids 50,Fashion,Kids Wear,Nike,4486.0,7235.0,2023-06-21,0
+10389,Zara Lite Men 87,Fashion,Men Clothing,Zara,1159.0,2293.0,2025-04-14,1
+10390,Nike Ultra Footwear 98,Fashion,Footwear,Nike,3424.0,6563.0,2024-05-14,1
+10391,H&M Premium Women 51,Fashion,Women Clothing,H&M,3431.0,6336.0,2025-02-25,1
+10392,Puma Max Footwear 4,Fashion,Footwear,Puma,1446.0,2490.0,2024-02-25,1
+10393,H&M Classic Accessories 72,Fashion,Accessories,H&M,880.0,1879.0,2023-01-20,1
+10394,W Plus Footwear 79,Fashion,Footwear,W,3063.0,5375.0,2023-12-01,1
+10395,Puma Max Accessories 18,Fashion,Accessories,Puma,1989.0,4318.0,2022-01-01,1
+10396,Levi's Ultra Accessories 12,Fashion,Accessories,Levi's,870.0,1633.0,2023-01-02,1
+10397,Nike Max Footwear 71,Fashion,Footwear,Nike,2480.0,4700.0,2023-07-03,1
+10398,Levi's Lite Footwear 47,Fashion,Footwear,Levi's,217.0,457.0,2024-01-11,1
+10399,Puma Lite Men 31,Fashion,Men Clothing,Puma,4515.0,8408.0,2024-04-15,1
+10400,Nike Smart Men 74,Fashion,Men Clothing,Nike,2961.0,6360.0,2023-08-17,1
+10401,Levi's Eco Ethnic 12,Fashion,Ethnic Wear,Levi's,3997.0,6452.0,2023-07-19,1
+10402,W Smart Accessories 53,Fashion,Accessories,W,2809.0,5313.0,2022-09-30,1
+10403,Peter England Lite Ethnic 41,Fashion,Ethnic Wear,Peter England,2005.0,3989.0,2023-08-27,1
+10404,W Smart Accessories 45,Fashion,Accessories,W,3918.0,8428.0,2025-02-23,1
+10405,Zara Lite Ethnic 99,Fashion,Ethnic Wear,Zara,2648.0,4221.0,2024-10-12,0
+10406,H&M Pro Accessories 16,Fashion,Accessories,H&M,4276.0,8867.0,2022-08-05,1
+10407,Levi's Lite Footwear 42,Fashion,Footwear,Levi's,645.0,1384.0,2022-04-19,0
+10408,Nike Smart Women 37,Fashion,Women Clothing,Nike,4297.0,7867.0,2023-10-20,1
+10409,Puma Smart Footwear 36,Fashion,Footwear,Puma,3104.0,5443.0,2024-03-18,1
+10410,Zara Smart Footwear 12,Fashion,Footwear,Zara,452.0,775.0,2023-03-04,1
+10411,Philips Lite Bedding 85,Home & Kitchen,Bedding,Philips,27092.0,36168.0,2024-11-10,1
+10412,Ikea Eco Bedding 6,Home & Kitchen,Bedding,Ikea,10149.0,15140.0,2024-08-16,1
+10413,Hawkins Pro Cookware 83,Home & Kitchen,Cookware,Hawkins,13740.0,24275.0,2024-05-08,1
+10414,Bajaj Eco Storage 54,Home & Kitchen,Storage,Bajaj,10696.0,15716.0,2022-10-14,1
+10415,Urban Ladder Smart Cookware 38,Home & Kitchen,Cookware,Urban Ladder,21924.0,33240.0,2022-09-12,1
+10416,Urban Ladder Plus Storage 88,Home & Kitchen,Storage,Urban Ladder,6768.0,10262.0,2022-02-01,1
+10417,Hawkins Pro Appliances 21,Home & Kitchen,Appliances,Hawkins,4653.0,6510.0,2022-11-09,1
+10418,Urban Ladder Plus Appliances 44,Home & Kitchen,Appliances,Urban Ladder,15007.0,22526.0,2023-08-30,1
+10419,Ikea Premium Storage 52,Home & Kitchen,Storage,Ikea,27904.0,41185.0,2024-12-20,1
+10420,Hawkins Premium Storage 31,Home & Kitchen,Storage,Hawkins,16343.0,26210.0,2022-04-03,1
+10421,Urban Ladder Plus Storage 19,Home & Kitchen,Storage,Urban Ladder,485.0,786.0,2023-06-13,1
+10422,Home Centre Eco Storage 54,Home & Kitchen,Storage,Home Centre,4560.0,8175.0,2024-03-14,1
+10423,Ikea Eco Home 93,Home & Kitchen,Home Decor,Ikea,4575.0,6859.0,2022-09-06,1
+10424,Urban Ladder Smart Home 60,Home & Kitchen,Home Decor,Urban Ladder,2215.0,4023.0,2024-06-07,1
+10425,Urban Ladder Pro Storage 12,Home & Kitchen,Storage,Urban Ladder,14321.0,22698.0,2023-09-23,0
+10426,Urban Ladder Plus Bedding 28,Home & Kitchen,Bedding,Urban Ladder,1922.0,3204.0,2022-11-08,1
+10427,Prestige Essential Cookware 64,Home & Kitchen,Cookware,Prestige,5477.0,9603.0,2024-04-17,1
+10428,Urban Ladder Essential Furniture 69,Home & Kitchen,Furniture,Urban Ladder,6684.0,9389.0,2022-01-08,1
+10429,Home Centre Lite Cookware 34,Home & Kitchen,Cookware,Home Centre,1204.0,1836.0,2024-08-16,1
+10430,Ikea Pro Appliances 52,Home & Kitchen,Appliances,Ikea,18793.0,25504.0,2024-09-09,1
+10431,Bajaj Premium Bedding 71,Home & Kitchen,Bedding,Bajaj,23039.0,34943.0,2022-05-17,1
+10432,Urban Ladder Smart Appliances 36,Home & Kitchen,Appliances,Urban Ladder,15680.0,23692.0,2023-06-27,1
+10433,Hawkins Lite Bedding 13,Home & Kitchen,Bedding,Hawkins,11584.0,18154.0,2022-08-13,1
+10434,Ikea Lite Storage 26,Home & Kitchen,Storage,Ikea,5105.0,7154.0,2025-05-07,1
+10435,Prestige Pro Appliances 5,Home & Kitchen,Appliances,Prestige,21763.0,38808.0,2023-10-23,1
+10436,Urban Ladder Smart Storage 59,Home & Kitchen,Storage,Urban Ladder,11777.0,16924.0,2022-03-06,1
+10437,Philips Premium Bedding 79,Home & Kitchen,Bedding,Philips,19413.0,29051.0,2022-11-14,1
+10438,Godrej Eco Appliances 44,Home & Kitchen,Appliances,Godrej,960.0,1336.0,2024-12-18,1
+10439,Urban Ladder Eco Bedding 39,Home & Kitchen,Bedding,Urban Ladder,19953.0,32275.0,2023-08-06,1
+10440,Ikea Premium Cookware 87,Home & Kitchen,Cookware,Ikea,997.0,1413.0,2024-10-19,1
+10441,Godrej Pro Appliances 77,Home & Kitchen,Appliances,Godrej,6495.0,10551.0,2024-05-01,1
+10442,Bajaj Pro Furniture 75,Home & Kitchen,Furniture,Bajaj,789.0,1082.0,2025-06-14,1
+10443,Home Centre Lite Bedding 88,Home & Kitchen,Bedding,Home Centre,25740.0,36036.0,2024-01-30,1
+10444,Hawkins Plus Bedding 3,Home & Kitchen,Bedding,Hawkins,20680.0,29443.0,2025-04-27,1
+10445,Philips Classic Appliances 89,Home & Kitchen,Appliances,Philips,3264.0,4654.0,2025-02-11,1
+10446,Urban Ladder Pro Bedding 91,Home & Kitchen,Bedding,Urban Ladder,18846.0,32557.0,2024-02-21,1
+10447,Ikea Ultra Home 68,Home & Kitchen,Home Decor,Ikea,25075.0,37394.0,2024-07-06,1
+10448,Urban Ladder Smart Home 44,Home & Kitchen,Home Decor,Urban Ladder,21362.0,30130.0,2023-10-07,1
+10449,Godrej Eco Furniture 62,Home & Kitchen,Furniture,Godrej,7609.0,13332.0,2024-11-25,1
+10450,Godrej Smart Home 39,Home & Kitchen,Home Decor,Godrej,572.0,781.0,2023-12-01,1
+10451,Godrej Plus Storage 89,Home & Kitchen,Storage,Godrej,7084.0,9513.0,2025-02-18,1
+10452,Urban Ladder Premium Storage 72,Home & Kitchen,Storage,Urban Ladder,5274.0,8327.0,2024-08-06,0
+10453,Godrej Essential Furniture 16,Home & Kitchen,Furniture,Godrej,10903.0,19079.0,2023-08-29,1
+10454,Home Centre Classic Bedding 45,Home & Kitchen,Bedding,Home Centre,25099.0,36821.0,2022-11-27,0
+10455,Godrej Pro Home 37,Home & Kitchen,Home Decor,Godrej,7968.0,11821.0,2022-11-12,0
+10456,Ikea Ultra Cookware 84,Home & Kitchen,Cookware,Ikea,18555.0,26645.0,2024-03-24,1
+10457,Bajaj Plus Appliances 69,Home & Kitchen,Appliances,Bajaj,18815.0,28161.0,2024-09-04,1
+10458,Godrej Lite Bedding 14,Home & Kitchen,Bedding,Godrej,16524.0,24931.0,2023-10-28,1
+10459,Bajaj Plus Bedding 7,Home & Kitchen,Bedding,Bajaj,7503.0,13391.0,2024-03-10,1
+10460,Bajaj Plus Bedding 7,Home & Kitchen,Bedding,Bajaj,24843.0,34409.0,2022-12-17,1
+10461,Urban Ladder Max Storage 88,Home & Kitchen,Storage,Urban Ladder,25518.0,39107.0,2022-04-09,1
+10462,Philips Classic Cookware 84,Home & Kitchen,Cookware,Philips,23764.0,40276.0,2022-12-31,0
+10463,Urban Ladder Plus Appliances 97,Home & Kitchen,Appliances,Urban Ladder,14350.0,19249.0,2022-12-13,0
+10464,Godrej Pro Storage 99,Home & Kitchen,Storage,Godrej,7852.0,12236.0,2023-02-12,1
+10465,Bajaj Smart Bedding 95,Home & Kitchen,Bedding,Bajaj,19960.0,28579.0,2023-11-21,1
+10466,Philips Classic Cookware 23,Home & Kitchen,Cookware,Philips,3756.0,6442.0,2022-06-26,0
+10467,Home Centre Ultra Cookware 24,Home & Kitchen,Cookware,Home Centre,28568.0,44301.0,2022-10-23,0
+10468,Prestige Pro Storage 39,Home & Kitchen,Storage,Prestige,5488.0,7890.0,2024-06-04,1
+10469,Ikea Essential Cookware 59,Home & Kitchen,Cookware,Ikea,580.0,1023.0,2024-06-20,0
+10470,Urban Ladder Lite Bedding 65,Home & Kitchen,Bedding,Urban Ladder,3474.0,5474.0,2022-03-23,1
+10471,Hawkins Premium Home 21,Home & Kitchen,Home Decor,Hawkins,7975.0,12477.0,2023-06-05,1
+10472,Godrej Lite Furniture 2,Home & Kitchen,Furniture,Godrej,17161.0,29383.0,2023-11-24,1
+10473,Bajaj Lite Storage 79,Home & Kitchen,Storage,Bajaj,7064.0,9447.0,2023-06-15,1
+10474,Home Centre Smart Appliances 42,Home & Kitchen,Appliances,Home Centre,3609.0,6332.0,2022-09-21,1
+10475,Hawkins Lite Furniture 18,Home & Kitchen,Furniture,Hawkins,24811.0,39350.0,2023-06-21,1
+10476,Prestige Essential Home 50,Home & Kitchen,Home Decor,Prestige,16722.0,27103.0,2025-02-28,1
+10477,Ikea Essential Storage 75,Home & Kitchen,Storage,Ikea,4569.0,8056.0,2024-01-16,1
+10478,Godrej Premium Cookware 89,Home & Kitchen,Cookware,Godrej,12767.0,18960.0,2024-06-06,1
+10479,Hawkins Ultra Furniture 40,Home & Kitchen,Furniture,Hawkins,17365.0,23447.0,2024-12-29,1
+10480,Godrej Max Furniture 82,Home & Kitchen,Furniture,Godrej,4608.0,7649.0,2024-09-03,1
+10481,Ikea Eco Storage 29,Home & Kitchen,Storage,Ikea,2460.0,3908.0,2023-05-01,1
+10482,Urban Ladder Lite Home 59,Home & Kitchen,Home Decor,Urban Ladder,7522.0,11191.0,2022-01-08,1
+10483,Ikea Classic Bedding 90,Home & Kitchen,Bedding,Ikea,8916.0,13133.0,2023-03-25,1
+10484,Bajaj Plus Appliances 88,Home & Kitchen,Appliances,Bajaj,22384.0,32413.0,2024-08-19,1
+10485,Urban Ladder Smart Cookware 91,Home & Kitchen,Cookware,Urban Ladder,16746.0,25574.0,2024-12-24,1
+10486,Hawkins Pro Bedding 71,Home & Kitchen,Bedding,Hawkins,16841.0,29932.0,2025-05-01,1
+10487,Philips Lite Home 42,Home & Kitchen,Home Decor,Philips,23345.0,33019.0,2023-06-19,1
+10488,Hawkins Plus Appliances 92,Home & Kitchen,Appliances,Hawkins,1113.0,1596.0,2024-08-11,1
+10489,Urban Ladder Pro Cookware 59,Home & Kitchen,Cookware,Urban Ladder,19868.0,26859.0,2023-11-28,1
+10490,Urban Ladder Eco Appliances 8,Home & Kitchen,Appliances,Urban Ladder,14149.0,22437.0,2024-02-09,1
+10491,Godrej Pro Furniture 51,Home & Kitchen,Furniture,Godrej,9040.0,15173.0,2022-10-09,1
+10492,Bajaj Eco Cookware 10,Home & Kitchen,Cookware,Bajaj,3656.0,4975.0,2022-10-07,1
+10493,Hawkins Smart Storage 8,Home & Kitchen,Storage,Hawkins,21365.0,32823.0,2023-07-11,0
+10494,Urban Ladder Pro Cookware 37,Home & Kitchen,Cookware,Urban Ladder,20581.0,31040.0,2022-02-07,1
+10495,Home Centre Premium Home 49,Home & Kitchen,Home Decor,Home Centre,6587.0,11238.0,2023-03-05,1
+10496,Home Centre Max Appliances 88,Home & Kitchen,Appliances,Home Centre,22007.0,36014.0,2024-05-16,0
+10497,Philips Premium Bedding 16,Home & Kitchen,Bedding,Philips,7831.0,12391.0,2023-05-31,1
+10498,Home Centre Smart Bedding 17,Home & Kitchen,Bedding,Home Centre,11978.0,16371.0,2022-07-30,1
+10499,Prestige Pro Home 39,Home & Kitchen,Home Decor,Prestige,29842.0,41296.0,2023-08-20,1
+10500,Home Centre Smart Furniture 49,Home & Kitchen,Furniture,Home Centre,28263.0,42771.0,2022-06-12,1
+10501,Urban Ladder Premium Home 20,Home & Kitchen,Home Decor,Urban Ladder,5449.0,8493.0,2024-03-04,1
+10502,Hawkins Pro Furniture 85,Home & Kitchen,Furniture,Hawkins,23725.0,39308.0,2022-02-04,1
+10503,Bajaj Plus Cookware 9,Home & Kitchen,Cookware,Bajaj,22463.0,36334.0,2023-05-18,1
+10504,Urban Ladder Eco Cookware 87,Home & Kitchen,Cookware,Urban Ladder,18109.0,31214.0,2023-12-22,1
+10505,Bajaj Pro Cookware 52,Home & Kitchen,Cookware,Bajaj,7424.0,11384.0,2022-02-04,1
+10506,Bajaj Pro Bedding 18,Home & Kitchen,Bedding,Bajaj,5585.0,10109.0,2024-03-31,1
+10507,Bajaj Eco Storage 41,Home & Kitchen,Storage,Bajaj,31535.0,42494.0,2022-06-23,1
+10508,Ikea Plus Furniture 39,Home & Kitchen,Furniture,Ikea,17971.0,31809.0,2023-08-13,1
+10509,Bajaj Classic Furniture 39,Home & Kitchen,Furniture,Bajaj,5275.0,8289.0,2022-03-06,1
+10510,Philips Classic Bedding 72,Home & Kitchen,Bedding,Philips,30631.0,41214.0,2023-04-29,1
+10511,Home Centre Smart Storage 41,Home & Kitchen,Storage,Home Centre,21713.0,31444.0,2022-09-28,1
+10512,Philips Essential Appliances 49,Home & Kitchen,Appliances,Philips,23128.0,41613.0,2023-02-22,1
+10513,Urban Ladder Plus Bedding 29,Home & Kitchen,Bedding,Urban Ladder,27846.0,42503.0,2024-08-29,1
+10514,Philips Ultra Furniture 8,Home & Kitchen,Furniture,Philips,22557.0,38819.0,2023-04-29,1
+10515,Philips Classic Appliances 32,Home & Kitchen,Appliances,Philips,8468.0,14495.0,2024-08-17,1
+10516,Hawkins Ultra Storage 48,Home & Kitchen,Storage,Hawkins,1171.0,1857.0,2024-11-27,1
+10517,Bajaj Pro Furniture 35,Home & Kitchen,Furniture,Bajaj,7625.0,10504.0,2022-11-18,1
+10518,Prestige Max Bedding 25,Home & Kitchen,Bedding,Prestige,2227.0,3647.0,2022-04-15,1
+10519,Bajaj Ultra Bedding 27,Home & Kitchen,Bedding,Bajaj,9333.0,15426.0,2022-01-25,1
+10520,Godrej Pro Storage 28,Home & Kitchen,Storage,Godrej,2148.0,3127.0,2023-11-20,0
+10521,Hawkins Ultra Furniture 32,Home & Kitchen,Furniture,Hawkins,14423.0,24369.0,2025-06-29,1
+10522,Bajaj Classic Furniture 31,Home & Kitchen,Furniture,Bajaj,9047.0,14479.0,2023-03-23,1
+10523,Home Centre Ultra Storage 69,Home & Kitchen,Storage,Home Centre,25005.0,39892.0,2024-04-09,1
+10524,Godrej Premium Storage 66,Home & Kitchen,Storage,Godrej,7925.0,10636.0,2024-09-23,1
+10525,Hawkins Ultra Appliances 98,Home & Kitchen,Appliances,Hawkins,29218.0,39180.0,2024-04-11,1
+10526,Ikea Premium Home 53,Home & Kitchen,Home Decor,Ikea,25374.0,39387.0,2024-08-20,1
+10527,Philips Pro Home 34,Home & Kitchen,Home Decor,Philips,24950.0,42270.0,2025-04-26,1
+10528,Home Centre Essential Bedding 20,Home & Kitchen,Bedding,Home Centre,30530.0,44907.0,2022-09-12,1
+10529,Home Centre Eco Home 32,Home & Kitchen,Home Decor,Home Centre,23149.0,34570.0,2022-01-27,1
+10530,Ikea Essential Furniture 98,Home & Kitchen,Furniture,Ikea,13550.0,21698.0,2022-07-14,1
+10531,Urban Ladder Ultra Furniture 22,Home & Kitchen,Furniture,Urban Ladder,21763.0,39341.0,2022-06-11,1
+10532,Philips Lite Storage 93,Home & Kitchen,Storage,Philips,23071.0,34618.0,2024-05-04,1
+10533,Prestige Smart Home 5,Home & Kitchen,Home Decor,Prestige,11493.0,19076.0,2023-12-21,1
+10534,Prestige Pro Cookware 53,Home & Kitchen,Cookware,Prestige,7931.0,10896.0,2022-10-06,1
+10535,Bajaj Max Furniture 91,Home & Kitchen,Furniture,Bajaj,11140.0,16086.0,2024-06-11,1
+10536,Urban Ladder Premium Home 8,Home & Kitchen,Home Decor,Urban Ladder,9476.0,13474.0,2024-09-05,1
+10537,Urban Ladder Ultra Furniture 3,Home & Kitchen,Furniture,Urban Ladder,1556.0,2085.0,2022-08-03,1
+10538,Home Centre Pro Bedding 3,Home & Kitchen,Bedding,Home Centre,29535.0,44450.0,2024-02-14,1
+10539,Godrej Pro Storage 65,Home & Kitchen,Storage,Godrej,10695.0,17417.0,2024-08-12,1
+10540,Home Centre Lite Furniture 14,Home & Kitchen,Furniture,Home Centre,5587.0,9977.0,2022-05-27,1
+10541,Philips Plus Bedding 25,Home & Kitchen,Bedding,Philips,25937.0,35428.0,2024-11-11,1
+10542,Ikea Essential Storage 51,Home & Kitchen,Storage,Ikea,10856.0,18907.0,2025-05-15,1
+10543,Urban Ladder Eco Appliances 32,Home & Kitchen,Appliances,Urban Ladder,27918.0,42524.0,2022-05-18,0
+10544,Godrej Max Home 84,Home & Kitchen,Home Decor,Godrej,19835.0,27680.0,2022-02-02,0
+10545,Prestige Max Furniture 52,Home & Kitchen,Furniture,Prestige,31386.0,44604.0,2023-02-03,1
+10546,Urban Ladder Pro Bedding 82,Home & Kitchen,Bedding,Urban Ladder,26312.0,42434.0,2024-05-14,1
+10547,Hawkins Ultra Home 56,Home & Kitchen,Home Decor,Hawkins,17757.0,27426.0,2025-05-07,1
+10548,Hawkins Smart Storage 6,Home & Kitchen,Storage,Hawkins,7528.0,10533.0,2023-05-22,1
+10549,Urban Ladder Essential Furniture 6,Home & Kitchen,Furniture,Urban Ladder,7182.0,10077.0,2024-07-01,1
+10550,Godrej Smart Furniture 73,Home & Kitchen,Furniture,Godrej,23884.0,35125.0,2022-04-07,1
+10551,Ikea Pro Home 27,Home & Kitchen,Home Decor,Ikea,1552.0,2790.0,2024-05-31,1
+10552,Home Centre Max Furniture 39,Home & Kitchen,Furniture,Home Centre,22461.0,39793.0,2024-03-11,1
+10553,Home Centre Smart Home 43,Home & Kitchen,Home Decor,Home Centre,32022.0,44772.0,2022-05-11,1
+10554,Philips Max Furniture 65,Home & Kitchen,Furniture,Philips,10741.0,17951.0,2024-09-12,1
+10555,Prestige Max Storage 56,Home & Kitchen,Storage,Prestige,22570.0,31381.0,2024-12-20,1
+10556,Ikea Eco Cookware 99,Home & Kitchen,Cookware,Ikea,25912.0,36749.0,2024-02-06,1
+10557,Home Centre Premium Bedding 4,Home & Kitchen,Bedding,Home Centre,6571.0,10226.0,2022-06-04,1
+10558,Urban Ladder Plus Appliances 46,Home & Kitchen,Appliances,Urban Ladder,16967.0,26763.0,2025-06-09,1
+10559,Home Centre Lite Appliances 88,Home & Kitchen,Appliances,Home Centre,2469.0,4298.0,2024-09-25,1
+10560,Hawkins Eco Appliances 38,Home & Kitchen,Appliances,Hawkins,8760.0,12098.0,2023-03-20,1
+10561,Hawkins Max Furniture 35,Home & Kitchen,Furniture,Hawkins,22364.0,40016.0,2023-07-01,1
+10562,Philips Classic Furniture 41,Home & Kitchen,Furniture,Philips,22832.0,38823.0,2023-04-18,1
+10563,Prestige Essential Cookware 57,Home & Kitchen,Cookware,Prestige,18909.0,29554.0,2023-10-08,1
+10564,Hawkins Lite Storage 12,Home & Kitchen,Storage,Hawkins,2737.0,4096.0,2023-03-12,1
+10565,Home Centre Max Appliances 4,Home & Kitchen,Appliances,Home Centre,11794.0,16896.0,2024-12-20,1
+10566,Hawkins Eco Bedding 77,Home & Kitchen,Bedding,Hawkins,21223.0,32609.0,2024-11-15,1
+10567,Prestige Essential Appliances 53,Home & Kitchen,Appliances,Prestige,2704.0,3830.0,2022-05-15,1
+10568,Bajaj Eco Cookware 67,Home & Kitchen,Cookware,Bajaj,22638.0,30810.0,2025-05-10,1
+10569,Philips Lite Appliances 35,Home & Kitchen,Appliances,Philips,24954.0,38334.0,2024-03-22,1
+10570,Philips Max Appliances 22,Home & Kitchen,Appliances,Philips,13723.0,21730.0,2024-11-23,1
+10571,Godrej Ultra Appliances 10,Home & Kitchen,Appliances,Godrej,25276.0,37146.0,2024-06-21,1
+10572,Urban Ladder Eco Home 79,Home & Kitchen,Home Decor,Urban Ladder,19472.0,30575.0,2023-07-10,1
+10573,Philips Essential Cookware 1,Home & Kitchen,Cookware,Philips,6984.0,12162.0,2024-07-25,0
+10574,Home Centre Premium Storage 57,Home & Kitchen,Storage,Home Centre,22212.0,35924.0,2025-05-16,1
+10575,Philips Essential Furniture 42,Home & Kitchen,Furniture,Philips,22085.0,38306.0,2022-12-11,1
+10576,Bajaj Ultra Furniture 41,Home & Kitchen,Furniture,Bajaj,18605.0,31934.0,2024-10-28,1
+10577,Ikea Essential Appliances 95,Home & Kitchen,Appliances,Ikea,19307.0,31446.0,2023-11-18,1
+10578,Bajaj Premium Appliances 49,Home & Kitchen,Appliances,Bajaj,16733.0,27913.0,2023-09-09,1
+10579,Ikea Max Appliances 73,Home & Kitchen,Appliances,Ikea,4192.0,7305.0,2023-07-10,1
+10580,Philips Smart Bedding 4,Home & Kitchen,Bedding,Philips,29214.0,39258.0,2024-07-21,0
+10581,Bajaj Ultra Appliances 38,Home & Kitchen,Appliances,Bajaj,26938.0,37196.0,2022-12-09,1
+10582,Home Centre Ultra Cookware 18,Home & Kitchen,Cookware,Home Centre,9148.0,15213.0,2024-12-22,1
+10583,Godrej Lite Home 92,Home & Kitchen,Home Decor,Godrej,4340.0,7401.0,2024-11-26,1
+10584,Hawkins Ultra Appliances 77,Home & Kitchen,Appliances,Hawkins,24305.0,37479.0,2022-04-21,1
+10585,Home Centre Smart Appliances 5,Home & Kitchen,Appliances,Home Centre,336.0,485.0,2025-01-29,1
+10586,Hawkins Max Storage 99,Home & Kitchen,Storage,Hawkins,15416.0,27838.0,2022-11-08,1
+10587,Ikea Lite Furniture 83,Home & Kitchen,Furniture,Ikea,19898.0,28505.0,2023-08-16,1
+10588,Home Centre Premium Bedding 56,Home & Kitchen,Bedding,Home Centre,18363.0,28603.0,2024-02-18,1
+10589,Godrej Plus Cookware 66,Home & Kitchen,Cookware,Godrej,25601.0,35137.0,2023-04-29,1
+10590,Bajaj Ultra Bedding 48,Home & Kitchen,Bedding,Bajaj,22008.0,34294.0,2022-02-06,1
+10591,Philips Premium Furniture 4,Home & Kitchen,Furniture,Philips,29543.0,43342.0,2024-12-21,1
+10592,Home Centre Max Storage 15,Home & Kitchen,Storage,Home Centre,16086.0,28541.0,2022-08-21,1
+10593,Philips Premium Furniture 40,Home & Kitchen,Furniture,Philips,2696.0,4792.0,2022-09-28,1
+10594,Urban Ladder Premium Home 61,Home & Kitchen,Home Decor,Urban Ladder,22842.0,31017.0,2024-10-15,1
+10595,Urban Ladder Premium Furniture 9,Home & Kitchen,Furniture,Urban Ladder,8324.0,13682.0,2023-03-11,1
+10596,Hawkins Pro Furniture 44,Home & Kitchen,Furniture,Hawkins,2038.0,3216.0,2025-01-28,1
+10597,Philips Plus Furniture 67,Home & Kitchen,Furniture,Philips,9822.0,15695.0,2024-06-13,1
+10598,Ikea Smart Home 55,Home & Kitchen,Home Decor,Ikea,1294.0,2248.0,2022-12-19,0
+10599,Home Centre Lite Home 24,Home & Kitchen,Home Decor,Home Centre,24369.0,43812.0,2022-01-13,1
+10600,Home Centre Pro Appliances 95,Home & Kitchen,Appliances,Home Centre,24459.0,33784.0,2025-04-24,1
+10601,Urban Ladder Eco Home 55,Home & Kitchen,Home Decor,Urban Ladder,25459.0,34170.0,2022-04-20,1
+10602,Bajaj Plus Furniture 36,Home & Kitchen,Furniture,Bajaj,815.0,1190.0,2024-07-07,1
+10603,Hawkins Smart Cookware 24,Home & Kitchen,Cookware,Hawkins,13164.0,22091.0,2023-09-16,1
+10604,Urban Ladder Max Home 34,Home & Kitchen,Home Decor,Urban Ladder,20361.0,30811.0,2024-08-25,1
+10605,Ikea Eco Appliances 50,Home & Kitchen,Appliances,Ikea,6859.0,12458.0,2024-05-31,1
+10606,Mamaearth Premium Skincare 59,Beauty & Personal Care,Skincare,Mamaearth,1115.0,2187.0,2024-04-04,1
+10607,Himalaya Eco Men 76,Beauty & Personal Care,Men Grooming,Himalaya,397.0,901.0,2023-09-19,1
+10608,Mamaearth Max Haircare 31,Beauty & Personal Care,Haircare,Mamaearth,1944.0,3498.0,2024-10-08,1
+10609,Mamaearth Lite Haircare 66,Beauty & Personal Care,Haircare,Mamaearth,233.0,503.0,2022-04-29,1
+10610,Nivea Eco Bath 50,Beauty & Personal Care,Bath & Body,Nivea,1803.0,3306.0,2022-10-10,1
+10611,Nivea Smart Fragrances 22,Beauty & Personal Care,Fragrances,Nivea,2711.0,4758.0,2024-06-01,1
+10612,Nivea Premium Haircare 58,Beauty & Personal Care,Haircare,Nivea,912.0,2217.0,2023-01-26,1
+10613,Lakme Ultra Makeup 18,Beauty & Personal Care,Makeup,Lakme,1018.0,2156.0,2024-01-13,1
+10614,Forest Essentials Classic Fragrances 88,Beauty & Personal Care,Fragrances,Forest Essentials,1116.0,2047.0,2023-08-27,1
+10615,Forest Essentials Ultra Men 22,Beauty & Personal Care,Men Grooming,Forest Essentials,2549.0,4920.0,2023-11-09,1
+10616,Dove Essential Skincare 5,Beauty & Personal Care,Skincare,Dove,2482.0,4480.0,2023-06-27,1
+10617,Himalaya Lite Bath 59,Beauty & Personal Care,Bath & Body,Himalaya,679.0,1143.0,2024-08-09,1
+10618,Maybelline Eco Fragrances 15,Beauty & Personal Care,Fragrances,Maybelline,1733.0,3292.0,2023-02-27,1
+10619,Mamaearth Smart Bath 97,Beauty & Personal Care,Bath & Body,Mamaearth,2190.0,4334.0,2024-06-15,1
+10620,Forest Essentials Smart Men 28,Beauty & Personal Care,Men Grooming,Forest Essentials,2726.0,4843.0,2022-12-12,0
+10621,Dove Essential Skincare 5,Beauty & Personal Care,Skincare,Dove,1937.0,4355.0,2022-11-17,1
+10622,Maybelline Ultra Makeup 16,Beauty & Personal Care,Makeup,Maybelline,1671.0,3877.0,2022-06-03,1
+10623,Dove Eco Haircare 89,Beauty & Personal Care,Haircare,Dove,1817.0,3828.0,2022-09-03,1
+10624,The Body Shop Lite Men 79,Beauty & Personal Care,Men Grooming,The Body Shop,440.0,742.0,2022-06-02,1
+10625,Dove Pro Haircare 73,Beauty & Personal Care,Haircare,Dove,2198.0,4611.0,2023-11-15,1
+10626,Nivea Premium Makeup 91,Beauty & Personal Care,Makeup,Nivea,2016.0,4002.0,2024-08-30,1
+10627,Himalaya Smart Bath 87,Beauty & Personal Care,Bath & Body,Himalaya,388.0,674.0,2022-08-25,1
+10628,The Body Shop Pro Haircare 36,Beauty & Personal Care,Haircare,The Body Shop,1777.0,3458.0,2022-10-04,1
+10629,Nivea Plus Haircare 19,Beauty & Personal Care,Haircare,Nivea,543.0,1082.0,2023-09-10,1
+10630,The Body Shop Ultra Haircare 19,Beauty & Personal Care,Haircare,The Body Shop,200.0,414.0,2024-07-13,1
+10631,The Body Shop Classic Makeup 58,Beauty & Personal Care,Makeup,The Body Shop,624.0,1417.0,2025-05-31,1
+10632,The Body Shop Smart Skincare 96,Beauty & Personal Care,Skincare,The Body Shop,825.0,1620.0,2023-11-01,1
+10633,Forest Essentials Ultra Makeup 42,Beauty & Personal Care,Makeup,Forest Essentials,91.0,156.0,2022-12-28,1
+10634,Maybelline Ultra Men 82,Beauty & Personal Care,Men Grooming,Maybelline,1019.0,2022.0,2022-05-09,1
+10635,Maybelline Smart Makeup 51,Beauty & Personal Care,Makeup,Maybelline,1646.0,3039.0,2022-09-05,1
+10636,Dove Ultra Fragrances 35,Beauty & Personal Care,Fragrances,Dove,1500.0,3504.0,2022-10-18,1
+10637,Mamaearth Smart Makeup 74,Beauty & Personal Care,Makeup,Mamaearth,2321.0,3920.0,2022-08-17,1
+10638,Mamaearth Pro Fragrances 6,Beauty & Personal Care,Fragrances,Mamaearth,1420.0,2453.0,2022-01-19,1
+10639,Lakme Max Fragrances 21,Beauty & Personal Care,Fragrances,Lakme,517.0,1285.0,2023-11-13,1
+10640,The Body Shop Plus Skincare 89,Beauty & Personal Care,Skincare,The Body Shop,399.0,797.0,2022-12-17,1
+10641,Himalaya Lite Men 36,Beauty & Personal Care,Men Grooming,Himalaya,1437.0,3128.0,2025-05-28,1
+10642,Himalaya Max Makeup 48,Beauty & Personal Care,Makeup,Himalaya,1699.0,2841.0,2023-12-08,1
+10643,Nivea Pro Men 51,Beauty & Personal Care,Men Grooming,Nivea,843.0,1699.0,2024-06-08,1
+10644,Dove Classic Men 84,Beauty & Personal Care,Men Grooming,Dove,281.0,530.0,2022-06-11,1
+10645,Lakme Plus Skincare 62,Beauty & Personal Care,Skincare,Lakme,153.0,262.0,2025-01-13,1
+10646,Dove Smart Bath 88,Beauty & Personal Care,Bath & Body,Dove,1172.0,2044.0,2023-09-19,1
+10647,Mamaearth Max Skincare 55,Beauty & Personal Care,Skincare,Mamaearth,1331.0,2880.0,2025-01-18,1
+10648,Maybelline Plus Fragrances 50,Beauty & Personal Care,Fragrances,Maybelline,2252.0,4022.0,2024-01-03,1
+10649,Maybelline Premium Skincare 48,Beauty & Personal Care,Skincare,Maybelline,533.0,920.0,2023-08-22,1
+10650,The Body Shop Lite Haircare 83,Beauty & Personal Care,Haircare,The Body Shop,1476.0,3218.0,2023-07-17,0
+10651,Maybelline Smart Haircare 73,Beauty & Personal Care,Haircare,Maybelline,105.0,254.0,2022-08-24,1
+10652,Nivea Ultra Men 45,Beauty & Personal Care,Men Grooming,Nivea,174.0,354.0,2022-03-07,1
+10653,Nivea Classic Men 79,Beauty & Personal Care,Men Grooming,Nivea,1521.0,3573.0,2025-04-15,1
+10654,Maybelline Max Haircare 18,Beauty & Personal Care,Haircare,Maybelline,1582.0,3598.0,2023-09-02,1
+10655,The Body Shop Premium Bath 55,Beauty & Personal Care,Bath & Body,The Body Shop,770.0,1762.0,2024-11-15,1
+10656,Dove Essential Haircare 83,Beauty & Personal Care,Haircare,Dove,207.0,492.0,2023-05-27,1
+10657,Himalaya Pro Bath 85,Beauty & Personal Care,Bath & Body,Himalaya,1214.0,2782.0,2022-04-05,1
+10658,Dove Classic Haircare 38,Beauty & Personal Care,Haircare,Dove,1091.0,2315.0,2024-03-14,1
+10659,Forest Essentials Classic Haircare 15,Beauty & Personal Care,Haircare,Forest Essentials,1215.0,2678.0,2022-03-10,1
+10660,Maybelline Smart Men 2,Beauty & Personal Care,Men Grooming,Maybelline,293.0,499.0,2022-07-10,0
+10661,Nivea Classic Makeup 73,Beauty & Personal Care,Makeup,Nivea,744.0,1310.0,2023-12-20,1
+10662,Nivea Ultra Bath 99,Beauty & Personal Care,Bath & Body,Nivea,2431.0,4371.0,2023-01-23,1
+10663,Maybelline Pro Bath 34,Beauty & Personal Care,Bath & Body,Maybelline,2600.0,4881.0,2025-06-22,1
+10664,The Body Shop Smart Skincare 37,Beauty & Personal Care,Skincare,The Body Shop,438.0,991.0,2022-06-01,1
+10665,The Body Shop Classic Bath 90,Beauty & Personal Care,Bath & Body,The Body Shop,1665.0,3327.0,2024-09-02,1
+10666,Nivea Essential Men 11,Beauty & Personal Care,Men Grooming,Nivea,1286.0,2820.0,2024-02-13,1
+10667,Dove Lite Bath 69,Beauty & Personal Care,Bath & Body,Dove,488.0,1218.0,2024-10-05,1
+10668,Maybelline Essential Bath 90,Beauty & Personal Care,Bath & Body,Maybelline,2291.0,4875.0,2022-10-15,1
+10669,Lakme Plus Haircare 12,Beauty & Personal Care,Haircare,Lakme,500.0,1077.0,2023-10-29,1
+10670,Forest Essentials Eco Skincare 78,Beauty & Personal Care,Skincare,Forest Essentials,269.0,453.0,2023-07-29,1
+10671,Nivea Max Men 2,Beauty & Personal Care,Men Grooming,Nivea,691.0,1362.0,2023-07-19,1
+10672,Lakme Lite Men 64,Beauty & Personal Care,Men Grooming,Lakme,1979.0,4354.0,2025-01-02,0
+10673,Himalaya Lite Bath 48,Beauty & Personal Care,Bath & Body,Himalaya,1925.0,3738.0,2025-06-17,1
+10674,Maybelline Pro Makeup 43,Beauty & Personal Care,Makeup,Maybelline,943.0,1794.0,2023-01-25,1
+10675,Maybelline Essential Makeup 92,Beauty & Personal Care,Makeup,Maybelline,2923.0,4938.0,2024-03-03,0
+10676,Maybelline Ultra Men 59,Beauty & Personal Care,Men Grooming,Maybelline,2105.0,4347.0,2024-02-17,1
+10677,Forest Essentials Eco Skincare 22,Beauty & Personal Care,Skincare,Forest Essentials,1023.0,2248.0,2024-08-02,1
+10678,Maybelline Eco Makeup 87,Beauty & Personal Care,Makeup,Maybelline,1056.0,2484.0,2025-04-24,1
+10679,Lakme Pro Haircare 2,Beauty & Personal Care,Haircare,Lakme,2327.0,4512.0,2022-09-23,1
+10680,Mamaearth Classic Fragrances 20,Beauty & Personal Care,Fragrances,Mamaearth,701.0,1455.0,2022-09-27,1
+10681,The Body Shop Plus Skincare 42,Beauty & Personal Care,Skincare,The Body Shop,2549.0,4570.0,2024-04-22,1
+10682,Mamaearth Essential Men 10,Beauty & Personal Care,Men Grooming,Mamaearth,1493.0,3152.0,2022-07-20,1
+10683,Lakme Lite Skincare 29,Beauty & Personal Care,Skincare,Lakme,2117.0,3691.0,2022-08-10,1
+10684,The Body Shop Max Skincare 60,Beauty & Personal Care,Skincare,The Body Shop,1508.0,3607.0,2022-04-06,1
+10685,Mamaearth Max Makeup 71,Beauty & Personal Care,Makeup,Mamaearth,541.0,979.0,2022-01-04,1
+10686,Dove Essential Makeup 73,Beauty & Personal Care,Makeup,Dove,2740.0,4859.0,2023-07-29,1
+10687,Dove Ultra Men 48,Beauty & Personal Care,Men Grooming,Dove,2149.0,4285.0,2024-01-28,1
+10688,Dove Smart Fragrances 98,Beauty & Personal Care,Fragrances,Dove,558.0,1310.0,2023-01-07,1
+10689,Lakme Classic Haircare 4,Beauty & Personal Care,Haircare,Lakme,1134.0,2281.0,2022-10-23,1
+10690,Lakme Premium Makeup 1,Beauty & Personal Care,Makeup,Lakme,895.0,1859.0,2024-06-21,1
+10691,Himalaya Max Fragrances 27,Beauty & Personal Care,Fragrances,Himalaya,470.0,900.0,2024-06-16,1
+10692,The Body Shop Ultra Haircare 8,Beauty & Personal Care,Haircare,The Body Shop,2659.0,4849.0,2023-08-03,0
+10693,Himalaya Max Haircare 6,Beauty & Personal Care,Haircare,Himalaya,1774.0,3317.0,2024-05-27,1
+10694,The Body Shop Premium Bath 59,Beauty & Personal Care,Bath & Body,The Body Shop,2232.0,3889.0,2025-03-24,0
+10695,Maybelline Smart Skincare 18,Beauty & Personal Care,Skincare,Maybelline,2470.0,4851.0,2024-10-02,1
+10696,Maybelline Eco Fragrances 73,Beauty & Personal Care,Fragrances,Maybelline,735.0,1256.0,2024-03-08,1
+10697,Nivea Plus Men 38,Beauty & Personal Care,Men Grooming,Nivea,462.0,931.0,2024-04-23,1
+10698,The Body Shop Premium Makeup 41,Beauty & Personal Care,Makeup,The Body Shop,760.0,1750.0,2025-04-06,1
+10699,Maybelline Plus Haircare 18,Beauty & Personal Care,Haircare,Maybelline,1216.0,2210.0,2023-06-27,1
+10700,Maybelline Lite Bath 14,Beauty & Personal Care,Bath & Body,Maybelline,1432.0,3123.0,2023-11-26,1
+10701,Mamaearth Classic Fragrances 16,Beauty & Personal Care,Fragrances,Mamaearth,520.0,918.0,2024-04-06,1
+10702,Forest Essentials Essential Haircare 60,Beauty & Personal Care,Haircare,Forest Essentials,126.0,279.0,2025-03-05,1
+10703,Maybelline Lite Skincare 88,Beauty & Personal Care,Skincare,Maybelline,1693.0,3352.0,2024-11-20,1
+10704,Lakme Plus Men 42,Beauty & Personal Care,Men Grooming,Lakme,1859.0,4235.0,2022-04-02,1
+10705,Dove Premium Men 51,Beauty & Personal Care,Men Grooming,Dove,1265.0,2967.0,2022-07-31,1
+10706,Himalaya Essential Men 23,Beauty & Personal Care,Men Grooming,Himalaya,640.0,1108.0,2023-01-28,1
+10707,Forest Essentials Smart Fragrances 96,Beauty & Personal Care,Fragrances,Forest Essentials,836.0,1421.0,2024-08-13,1
+10708,Forest Essentials Max Skincare 18,Beauty & Personal Care,Skincare,Forest Essentials,1115.0,2702.0,2023-12-28,1
+10709,Dove Lite Skincare 26,Beauty & Personal Care,Skincare,Dove,168.0,292.0,2023-01-04,1
+10710,Maybelline Eco Makeup 76,Beauty & Personal Care,Makeup,Maybelline,957.0,2315.0,2022-06-08,1
+10711,Lakme Max Skincare 26,Beauty & Personal Care,Skincare,Lakme,822.0,1648.0,2024-05-28,1
+10712,Nivea Max Fragrances 43,Beauty & Personal Care,Fragrances,Nivea,173.0,303.0,2024-06-11,1
+10713,Lakme Lite Fragrances 74,Beauty & Personal Care,Fragrances,Lakme,2008.0,4933.0,2025-04-17,1
+10714,The Body Shop Ultra Men 4,Beauty & Personal Care,Men Grooming,The Body Shop,50.0,123.0,2023-10-01,1
+10715,Nivea Premium Fragrances 28,Beauty & Personal Care,Fragrances,Nivea,1378.0,3231.0,2023-09-23,1
+10716,Himalaya Ultra Makeup 20,Beauty & Personal Care,Makeup,Himalaya,1156.0,2327.0,2022-04-13,1
+10717,Dove Essential Bath 64,Beauty & Personal Care,Bath & Body,Dove,1164.0,2494.0,2022-02-20,1
+10718,Forest Essentials Pro Bath 12,Beauty & Personal Care,Bath & Body,Forest Essentials,465.0,783.0,2023-07-06,1
+10719,The Body Shop Plus Haircare 83,Beauty & Personal Care,Haircare,The Body Shop,738.0,1608.0,2023-02-16,1
+10720,Dove Smart Bath 3,Beauty & Personal Care,Bath & Body,Dove,506.0,1088.0,2022-11-16,0
+10721,Mamaearth Ultra Men 70,Beauty & Personal Care,Men Grooming,Mamaearth,2820.0,4852.0,2022-04-27,1
+10722,Mamaearth Classic Makeup 35,Beauty & Personal Care,Makeup,Mamaearth,1736.0,3395.0,2025-05-12,1
+10723,Dove Pro Makeup 36,Beauty & Personal Care,Makeup,Dove,2458.0,4353.0,2024-12-02,1
+10724,Mamaearth Eco Fragrances 30,Beauty & Personal Care,Fragrances,Mamaearth,1510.0,3493.0,2024-01-04,0
+10725,Dove Plus Skincare 35,Beauty & Personal Care,Skincare,Dove,2191.0,4728.0,2025-04-28,1
+10726,Lakme Plus Men 74,Beauty & Personal Care,Men Grooming,Lakme,1208.0,2535.0,2025-06-29,1
+10727,Mamaearth Lite Fragrances 23,Beauty & Personal Care,Fragrances,Mamaearth,2117.0,4357.0,2024-05-07,1
+10728,Mamaearth Eco Makeup 4,Beauty & Personal Care,Makeup,Mamaearth,103.0,248.0,2022-12-10,1
+10729,Nivea Eco Makeup 25,Beauty & Personal Care,Makeup,Nivea,1616.0,3478.0,2022-02-21,1
+10730,Himalaya Lite Fragrances 63,Beauty & Personal Care,Fragrances,Himalaya,541.0,1156.0,2024-08-22,1
+10731,Dove Eco Skincare 29,Beauty & Personal Care,Skincare,Dove,953.0,2029.0,2023-08-24,1
+10732,Lakme Premium Fragrances 79,Beauty & Personal Care,Fragrances,Lakme,291.0,621.0,2024-04-11,1
+10733,Mamaearth Lite Haircare 42,Beauty & Personal Care,Haircare,Mamaearth,2949.0,4996.0,2025-03-14,1
+10734,Nivea Max Haircare 68,Beauty & Personal Care,Haircare,Nivea,2534.0,4887.0,2022-08-20,1
+10735,Mamaearth Classic Skincare 76,Beauty & Personal Care,Skincare,Mamaearth,1936.0,4366.0,2024-01-17,1
+10736,Mamaearth Lite Makeup 21,Beauty & Personal Care,Makeup,Mamaearth,1301.0,2877.0,2024-03-20,1
+10737,Forest Essentials Premium Fragrances 23,Beauty & Personal Care,Fragrances,Forest Essentials,2286.0,4404.0,2023-09-20,1
+10738,Mamaearth Plus Bath 86,Beauty & Personal Care,Bath & Body,Mamaearth,793.0,1701.0,2022-04-27,1
+10739,The Body Shop Essential Haircare 94,Beauty & Personal Care,Haircare,The Body Shop,1816.0,4057.0,2023-03-20,1
+10740,Nivea Pro Haircare 90,Beauty & Personal Care,Haircare,Nivea,2056.0,4008.0,2023-03-02,0
+10741,Lakme Lite Fragrances 78,Beauty & Personal Care,Fragrances,Lakme,2365.0,4106.0,2024-05-05,1
+10742,Dove Eco Bath 14,Beauty & Personal Care,Bath & Body,Dove,1657.0,2767.0,2024-12-30,0
+10743,Mamaearth Max Haircare 31,Beauty & Personal Care,Haircare,Mamaearth,890.0,1689.0,2023-02-25,1
+10744,Nivea Max Makeup 91,Beauty & Personal Care,Makeup,Nivea,940.0,2040.0,2024-06-04,1
+10745,Mamaearth Ultra Men 2,Beauty & Personal Care,Men Grooming,Mamaearth,1022.0,2003.0,2023-01-03,1
+10746,Maybelline Premium Haircare 33,Beauty & Personal Care,Haircare,Maybelline,664.0,1263.0,2025-04-21,1
+10747,Lakme Pro Men 50,Beauty & Personal Care,Men Grooming,Lakme,710.0,1213.0,2024-11-04,1
+10748,Nivea Classic Fragrances 64,Beauty & Personal Care,Fragrances,Nivea,1425.0,3056.0,2023-12-03,1
+10749,The Body Shop Max Makeup 62,Beauty & Personal Care,Makeup,The Body Shop,1590.0,3135.0,2023-08-04,1
+10750,Dove Lite Bath 58,Beauty & Personal Care,Bath & Body,Dove,838.0,1960.0,2023-02-06,1
+10751,Himalaya Pro Skincare 41,Beauty & Personal Care,Skincare,Himalaya,1333.0,2643.0,2023-02-17,1
+10752,Maybelline Premium Skincare 22,Beauty & Personal Care,Skincare,Maybelline,120.0,225.0,2025-05-22,1
+10753,Maybelline Smart Haircare 12,Beauty & Personal Care,Haircare,Maybelline,1021.0,1962.0,2023-05-31,1
+10754,Forest Essentials Pro Bath 56,Beauty & Personal Care,Bath & Body,Forest Essentials,1451.0,2942.0,2023-10-19,0
+10755,The Body Shop Lite Haircare 7,Beauty & Personal Care,Haircare,The Body Shop,1376.0,3078.0,2025-06-14,1
+10756,Dove Classic Haircare 90,Beauty & Personal Care,Haircare,Dove,1863.0,4083.0,2024-04-19,1
+10757,Himalaya Essential Men 39,Beauty & Personal Care,Men Grooming,Himalaya,2851.0,4781.0,2023-11-24,1
+10758,The Body Shop Eco Skincare 71,Beauty & Personal Care,Skincare,The Body Shop,633.0,1058.0,2023-06-12,1
+10759,Lakme Premium Haircare 1,Beauty & Personal Care,Haircare,Lakme,1376.0,3272.0,2022-08-28,1
+10760,Forest Essentials Plus Makeup 13,Beauty & Personal Care,Makeup,Forest Essentials,536.0,1292.0,2023-04-07,1
+10761,Himalaya Max Haircare 61,Beauty & Personal Care,Haircare,Himalaya,163.0,394.0,2024-08-23,1
+10762,The Body Shop Ultra Makeup 63,Beauty & Personal Care,Makeup,The Body Shop,1056.0,1822.0,2024-03-09,1
+10763,Maybelline Smart Makeup 50,Beauty & Personal Care,Makeup,Maybelline,1361.0,2480.0,2024-08-27,1
+10764,Mamaearth Lite Fragrances 58,Beauty & Personal Care,Fragrances,Mamaearth,805.0,1495.0,2022-09-17,1
+10765,Forest Essentials Essential Fragrances 29,Beauty & Personal Care,Fragrances,Forest Essentials,1985.0,4034.0,2023-12-02,1
+10766,Lakme Lite Bath 97,Beauty & Personal Care,Bath & Body,Lakme,776.0,1624.0,2025-03-29,1
+10767,Maybelline Premium Skincare 70,Beauty & Personal Care,Skincare,Maybelline,1968.0,3608.0,2023-07-14,1
+10768,Dove Smart Bath 8,Beauty & Personal Care,Bath & Body,Dove,1223.0,2125.0,2024-06-09,1
+10769,The Body Shop Smart Bath 88,Beauty & Personal Care,Bath & Body,The Body Shop,458.0,987.0,2022-06-04,1
+10770,Dove Ultra Fragrances 39,Beauty & Personal Care,Fragrances,Dove,489.0,988.0,2025-05-26,1
+10771,Lakme Smart Men 74,Beauty & Personal Care,Men Grooming,Lakme,2067.0,3573.0,2024-02-16,1
+10772,Nivea Max Bath 97,Beauty & Personal Care,Bath & Body,Nivea,1580.0,2879.0,2022-11-02,1
+10773,Dove Plus Haircare 17,Beauty & Personal Care,Haircare,Dove,2424.0,4817.0,2022-07-22,1
+10774,The Body Shop Plus Skincare 81,Beauty & Personal Care,Skincare,The Body Shop,1983.0,4048.0,2023-12-04,1
+10775,Himalaya Premium Bath 94,Beauty & Personal Care,Bath & Body,Himalaya,148.0,312.0,2023-12-06,1
+10776,Maybelline Classic Skincare 72,Beauty & Personal Care,Skincare,Maybelline,2284.0,4761.0,2022-04-29,1
+10777,Himalaya Smart Makeup 59,Beauty & Personal Care,Makeup,Himalaya,1740.0,4113.0,2025-06-20,1
+10778,The Body Shop Max Skincare 54,Beauty & Personal Care,Skincare,The Body Shop,679.0,1217.0,2025-03-10,1
+10779,Maybelline Max Bath 73,Beauty & Personal Care,Bath & Body,Maybelline,1602.0,3093.0,2023-08-12,1
+10780,Mamaearth Classic Makeup 34,Beauty & Personal Care,Makeup,Mamaearth,1770.0,4214.0,2022-05-30,1
+10781,Forest Essentials Pro Fragrances 23,Beauty & Personal Care,Fragrances,Forest Essentials,1012.0,1831.0,2024-11-27,1
+10782,The Body Shop Pro Haircare 51,Beauty & Personal Care,Haircare,The Body Shop,2139.0,3924.0,2023-09-28,1
+10783,Dove Pro Makeup 96,Beauty & Personal Care,Makeup,Dove,2128.0,4130.0,2024-07-03,1
+10784,Mamaearth Pro Makeup 44,Beauty & Personal Care,Makeup,Mamaearth,1958.0,3370.0,2023-10-12,1
+10785,Himalaya Essential Makeup 63,Beauty & Personal Care,Makeup,Himalaya,1608.0,3156.0,2022-12-15,1
+10786,Maybelline Plus Men 18,Beauty & Personal Care,Men Grooming,Maybelline,1684.0,2973.0,2024-12-01,1
+10787,Forest Essentials Premium Men 35,Beauty & Personal Care,Men Grooming,Forest Essentials,1586.0,3710.0,2025-06-04,1
+10788,Maybelline Plus Bath 57,Beauty & Personal Care,Bath & Body,Maybelline,674.0,1161.0,2022-11-08,1
+10789,Forest Essentials Smart Fragrances 48,Beauty & Personal Care,Fragrances,Forest Essentials,101.0,215.0,2023-12-05,1
+10790,Nivea Max Bath 40,Beauty & Personal Care,Bath & Body,Nivea,1508.0,3074.0,2023-05-05,1
+10791,Nivea Smart Fragrances 73,Beauty & Personal Care,Fragrances,Nivea,645.0,1236.0,2025-03-22,1
+10792,Dove Pro Haircare 32,Beauty & Personal Care,Haircare,Dove,1508.0,3012.0,2023-10-11,1
+10793,Mamaearth Plus Skincare 36,Beauty & Personal Care,Skincare,Mamaearth,2829.0,4939.0,2025-01-27,1
+10794,The Body Shop Max Fragrances 88,Beauty & Personal Care,Fragrances,The Body Shop,1820.0,3505.0,2025-01-07,1
+10795,Forest Essentials Eco Makeup 58,Beauty & Personal Care,Makeup,Forest Essentials,1003.0,2197.0,2022-12-19,1
+10796,Mamaearth Premium Fragrances 21,Beauty & Personal Care,Fragrances,Mamaearth,1403.0,3492.0,2024-10-05,1
+10797,Maybelline Essential Makeup 4,Beauty & Personal Care,Makeup,Maybelline,422.0,728.0,2023-06-14,1
+10798,Dove Plus Haircare 83,Beauty & Personal Care,Haircare,Dove,1767.0,3648.0,2025-04-07,1
+10799,Himalaya Classic Haircare 66,Beauty & Personal Care,Haircare,Himalaya,842.0,1442.0,2023-10-10,1
+10800,Lakme Ultra Men 17,Beauty & Personal Care,Men Grooming,Lakme,219.0,519.0,2024-11-13,1
+10801,Lakme Plus Bath 33,Beauty & Personal Care,Bath & Body,Lakme,556.0,1039.0,2022-12-27,1
+10802,Himalaya Classic Makeup 49,Beauty & Personal Care,Makeup,Himalaya,640.0,1210.0,2023-01-16,1
+10803,Himalaya Plus Fragrances 60,Beauty & Personal Care,Fragrances,Himalaya,218.0,439.0,2024-01-19,1
+10804,The Body Shop Eco Bath 14,Beauty & Personal Care,Bath & Body,The Body Shop,189.0,430.0,2025-06-28,1
+10805,Mamaearth Smart Men 83,Beauty & Personal Care,Men Grooming,Mamaearth,612.0,1244.0,2023-09-17,1
+10806,Himalaya Max Makeup 62,Beauty & Personal Care,Makeup,Himalaya,2072.0,4411.0,2022-07-09,1
+10807,Mamaearth Essential Makeup 34,Beauty & Personal Care,Makeup,Mamaearth,1450.0,2710.0,2023-11-19,1
+10808,Himalaya Plus Men 20,Beauty & Personal Care,Men Grooming,Himalaya,807.0,1731.0,2023-03-17,1
+10809,Lakme Eco Haircare 52,Beauty & Personal Care,Haircare,Lakme,2324.0,4970.0,2023-12-06,1
+10810,Nivea Pro Men 84,Beauty & Personal Care,Men Grooming,Nivea,1285.0,2832.0,2023-11-25,1
+10811,Himalaya Classic Makeup 52,Beauty & Personal Care,Makeup,Himalaya,1399.0,2379.0,2023-08-05,1
+10812,Dove Premium Skincare 93,Beauty & Personal Care,Skincare,Dove,1166.0,2854.0,2023-02-15,1
+10813,Forest Essentials Premium Men 65,Beauty & Personal Care,Men Grooming,Forest Essentials,443.0,958.0,2022-08-29,1
+10814,Adidas Essential Team 13,Sports & Fitness,Team Sports,Adidas,3096.0,5222.0,2024-06-09,1
+10815,Nivia Smart Team 98,Sports & Fitness,Team Sports,Nivia,1611.0,2642.0,2023-12-31,1
+10816,Cosco Max Team 29,Sports & Fitness,Team Sports,Cosco,11957.0,18965.0,2022-10-26,1
+10817,Nivia Classic Team 43,Sports & Fitness,Team Sports,Nivia,9036.0,16706.0,2024-09-16,1
+10818,Nivia Ultra Cycling 16,Sports & Fitness,Cycling,Nivia,15150.0,23198.0,2022-02-25,1
+10819,Nike Ultra Team 25,Sports & Fitness,Team Sports,Nike,6784.0,10132.0,2024-08-08,1
+10820,Yonex Smart Team 39,Sports & Fitness,Team Sports,Yonex,12769.0,24814.0,2024-06-18,1
+10821,Adidas Plus Sportswear 44,Sports & Fitness,Sportswear,Adidas,7237.0,13613.0,2024-11-01,1
+10822,Vector X Lite Cycling 41,Sports & Fitness,Cycling,Vector X,7561.0,13143.0,2023-05-08,1
+10823,Nike Ultra Sportswear 43,Sports & Fitness,Sportswear,Nike,1348.0,2455.0,2024-04-26,1
+10824,Cosco Pro Sportswear 1,Sports & Fitness,Sportswear,Cosco,1824.0,3410.0,2024-11-13,1
+10825,Adidas Eco Sportswear 98,Sports & Fitness,Sportswear,Adidas,10945.0,19605.0,2025-06-05,1
+10826,Adidas Eco Fitness 56,Sports & Fitness,Fitness Equipment,Adidas,731.0,1144.0,2023-09-25,1
+10827,Yonex Ultra Yoga 50,Sports & Fitness,Yoga,Yonex,4246.0,6761.0,2022-02-17,1
+10828,Puma Premium Cycling 2,Sports & Fitness,Cycling,Puma,1239.0,2418.0,2023-10-03,1
+10829,Puma Pro Cycling 87,Sports & Fitness,Cycling,Puma,8916.0,13956.0,2024-01-24,1
+10830,Puma Plus Team 89,Sports & Fitness,Team Sports,Puma,6151.0,10075.0,2025-01-14,1
+10831,Adidas Max Outdoor 50,Sports & Fitness,Outdoor Gear,Adidas,9021.0,15114.0,2025-01-20,1
+10832,Adidas Max Outdoor 6,Sports & Fitness,Outdoor Gear,Adidas,13817.0,23005.0,2023-07-16,1
+10833,Vector X Smart Outdoor 77,Sports & Fitness,Outdoor Gear,Vector X,13140.0,24806.0,2023-11-03,1
+10834,Adidas Premium Yoga 63,Sports & Fitness,Yoga,Adidas,2780.0,5410.0,2023-08-07,1
+10835,Adidas Classic Sportswear 3,Sports & Fitness,Sportswear,Adidas,1679.0,3129.0,2024-07-10,1
+10836,Adidas Plus Team 94,Sports & Fitness,Team Sports,Adidas,5071.0,9670.0,2023-06-08,1
+10837,Adidas Max Cycling 47,Sports & Fitness,Cycling,Adidas,11711.0,21734.0,2024-04-15,1
+10838,Yonex Essential Fitness 99,Sports & Fitness,Fitness Equipment,Yonex,12655.0,19803.0,2022-07-16,1
+10839,Decathlon Max Fitness 84,Sports & Fitness,Fitness Equipment,Decathlon,1395.0,2252.0,2023-08-23,1
+10840,Nike Classic Fitness 57,Sports & Fitness,Fitness Equipment,Nike,2549.0,4544.0,2025-05-21,1
+10841,Nivia Ultra Cycling 90,Sports & Fitness,Cycling,Nivia,4450.0,8815.0,2023-03-09,1
+10842,Decathlon Essential Team 54,Sports & Fitness,Team Sports,Decathlon,8629.0,16114.0,2024-06-02,1
+10843,Nivia Eco Team 78,Sports & Fitness,Team Sports,Nivia,1862.0,3529.0,2024-04-09,1
+10844,Nike Smart Yoga 93,Sports & Fitness,Yoga,Nike,13913.0,23088.0,2024-12-22,1
+10845,Nike Max Outdoor 64,Sports & Fitness,Outdoor Gear,Nike,8345.0,15254.0,2024-12-23,1
+10846,Nivia Smart Sportswear 26,Sports & Fitness,Sportswear,Nivia,2743.0,4576.0,2025-01-01,1
+10847,Nivia Lite Yoga 6,Sports & Fitness,Yoga,Nivia,6785.0,10116.0,2023-04-30,1
+10848,Vector X Premium Sportswear 31,Sports & Fitness,Sportswear,Vector X,6415.0,9346.0,2023-02-09,1
+10849,Nike Max Team 74,Sports & Fitness,Team Sports,Nike,598.0,888.0,2024-07-06,1
+10850,Nike Smart Sportswear 10,Sports & Fitness,Sportswear,Nike,14214.0,24087.0,2024-08-26,1
+10851,Nivia Plus Fitness 59,Sports & Fitness,Fitness Equipment,Nivia,14818.0,24154.0,2025-01-18,0
+10852,Nivia Ultra Outdoor 7,Sports & Fitness,Outdoor Gear,Nivia,4770.0,7967.0,2022-02-15,1
+10853,Decathlon Essential Sportswear 47,Sports & Fitness,Sportswear,Decathlon,7554.0,11127.0,2022-03-29,1
+10854,Yonex Max Outdoor 13,Sports & Fitness,Outdoor Gear,Yonex,10581.0,16110.0,2024-03-16,1
+10855,Decathlon Lite Fitness 85,Sports & Fitness,Fitness Equipment,Decathlon,8882.0,15584.0,2025-03-21,1
+10856,Cosco Ultra Outdoor 80,Sports & Fitness,Outdoor Gear,Cosco,2759.0,4012.0,2025-06-26,1
+10857,Nike Premium Team 44,Sports & Fitness,Team Sports,Nike,11902.0,19574.0,2024-08-10,1
+10858,Yonex Ultra Yoga 35,Sports & Fitness,Yoga,Yonex,846.0,1689.0,2023-07-08,1
+10859,Vector X Classic Team 84,Sports & Fitness,Team Sports,Vector X,942.0,1679.0,2022-05-06,1
+10860,Nike Lite Sportswear 90,Sports & Fitness,Sportswear,Nike,16041.0,24596.0,2024-03-19,1
+10861,Nike Classic Sportswear 76,Sports & Fitness,Sportswear,Nike,2547.0,3770.0,2025-01-18,1
+10862,Vector X Lite Cycling 79,Sports & Fitness,Cycling,Vector X,5272.0,7755.0,2023-07-21,1
+10863,Decathlon Lite Outdoor 62,Sports & Fitness,Outdoor Gear,Decathlon,11950.0,17381.0,2024-06-04,1
+10864,Yonex Ultra Fitness 6,Sports & Fitness,Fitness Equipment,Yonex,6437.0,12858.0,2025-02-26,1
+10865,Cosco Pro Team 91,Sports & Fitness,Team Sports,Cosco,11768.0,20396.0,2022-02-28,1
+10866,Puma Premium Cycling 67,Sports & Fitness,Cycling,Puma,4503.0,7829.0,2024-10-12,1
+10867,Nike Classic Team 85,Sports & Fitness,Team Sports,Nike,8173.0,13294.0,2023-01-10,1
+10868,Cosco Classic Yoga 20,Sports & Fitness,Yoga,Cosco,1821.0,3484.0,2023-04-24,1
+10869,Decathlon Pro Cycling 83,Sports & Fitness,Cycling,Decathlon,7524.0,11382.0,2022-07-05,0
+10870,Vector X Ultra Cycling 22,Sports & Fitness,Cycling,Vector X,5771.0,9351.0,2023-11-09,1
+10871,Cosco Plus Yoga 43,Sports & Fitness,Yoga,Cosco,11470.0,20731.0,2023-12-24,0
+10872,Puma Smart Fitness 83,Sports & Fitness,Fitness Equipment,Puma,13460.0,19290.0,2024-10-08,1
+10873,Nike Ultra Sportswear 57,Sports & Fitness,Sportswear,Nike,6369.0,10549.0,2022-08-05,1
+10874,Nike Ultra Yoga 58,Sports & Fitness,Yoga,Nike,469.0,724.0,2022-04-11,1
+10875,Decathlon Max Yoga 52,Sports & Fitness,Yoga,Decathlon,12824.0,19067.0,2025-01-16,1
+10876,Decathlon Max Cycling 78,Sports & Fitness,Cycling,Decathlon,8868.0,13498.0,2024-03-01,0
+10877,Nivia Smart Team 72,Sports & Fitness,Team Sports,Nivia,358.0,549.0,2022-11-04,1
+10878,Vector X Premium Team 47,Sports & Fitness,Team Sports,Vector X,13170.0,24403.0,2025-03-10,1
+10879,Vector X Premium Sportswear 72,Sports & Fitness,Sportswear,Vector X,14458.0,23999.0,2022-07-02,1
+10880,Vector X Premium Cycling 92,Sports & Fitness,Cycling,Vector X,1751.0,2965.0,2023-08-12,1
+10881,Puma Pro Fitness 44,Sports & Fitness,Fitness Equipment,Puma,6105.0,11495.0,2022-11-21,1
+10882,Nivia Smart Team 67,Sports & Fitness,Team Sports,Nivia,1612.0,2677.0,2022-11-22,1
+10883,Decathlon Lite Fitness 64,Sports & Fitness,Fitness Equipment,Decathlon,2517.0,3963.0,2022-01-12,1
+10884,Yonex Max Team 33,Sports & Fitness,Team Sports,Yonex,11188.0,18499.0,2024-10-23,1
+10885,Nike Classic Sportswear 28,Sports & Fitness,Sportswear,Nike,5933.0,9553.0,2025-02-23,1
+10886,Cosco Max Sportswear 97,Sports & Fitness,Sportswear,Cosco,6310.0,11621.0,2024-05-14,1
+10887,Nike Ultra Team 59,Sports & Fitness,Team Sports,Nike,11364.0,22329.0,2022-07-21,1
+10888,Adidas Ultra Cycling 1,Sports & Fitness,Cycling,Adidas,12564.0,19726.0,2023-07-18,1
+10889,Yonex Eco Fitness 62,Sports & Fitness,Fitness Equipment,Yonex,10584.0,17281.0,2023-03-17,1
+10890,Adidas Lite Sportswear 14,Sports & Fitness,Sportswear,Adidas,3485.0,6552.0,2024-01-20,1
+10891,Cosco Smart Cycling 50,Sports & Fitness,Cycling,Cosco,624.0,1200.0,2024-03-26,1
+10892,Puma Essential Cycling 51,Sports & Fitness,Cycling,Puma,6682.0,11671.0,2023-06-26,0
+10893,Vector X Lite Outdoor 18,Sports & Fitness,Outdoor Gear,Vector X,8632.0,16569.0,2022-11-16,1
+10894,Nivia Smart Team 41,Sports & Fitness,Team Sports,Nivia,9239.0,16007.0,2024-12-14,1
+10895,Puma Plus Cycling 27,Sports & Fitness,Cycling,Puma,1132.0,1899.0,2022-09-12,1
+10896,Cosco Lite Outdoor 91,Sports & Fitness,Outdoor Gear,Cosco,2191.0,3966.0,2023-05-06,1
+10897,Cosco Max Sportswear 98,Sports & Fitness,Sportswear,Cosco,7290.0,12927.0,2023-09-09,1
+10898,Yonex Smart Yoga 37,Sports & Fitness,Yoga,Yonex,874.0,1280.0,2022-10-30,1
+10899,Decathlon Smart Yoga 14,Sports & Fitness,Yoga,Decathlon,12326.0,17979.0,2023-12-31,1
+10900,Decathlon Pro Sportswear 26,Sports & Fitness,Sportswear,Decathlon,1404.0,2013.0,2024-01-04,1
+10901,Nivia Essential Sportswear 19,Sports & Fitness,Sportswear,Nivia,13217.0,23923.0,2025-06-20,1
+10902,Nivia Plus Team 97,Sports & Fitness,Team Sports,Nivia,5761.0,8992.0,2023-01-12,1
+10903,Vector X Max Outdoor 79,Sports & Fitness,Outdoor Gear,Vector X,4854.0,8905.0,2025-06-01,1
+10904,Puma Smart Team 50,Sports & Fitness,Team Sports,Puma,11018.0,16619.0,2024-04-19,1
+10905,Nivia Pro Team 49,Sports & Fitness,Team Sports,Nivia,3101.0,4558.0,2022-12-17,1
+10906,Cosco Smart Team 7,Sports & Fitness,Team Sports,Cosco,9078.0,16592.0,2023-12-24,1
+10907,Puma Eco Outdoor 57,Sports & Fitness,Outdoor Gear,Puma,4738.0,6809.0,2024-05-25,1
+10908,Cosco Eco Team 70,Sports & Fitness,Team Sports,Cosco,1156.0,2283.0,2024-08-08,1
+10909,Puma Essential Sportswear 58,Sports & Fitness,Sportswear,Puma,4130.0,7562.0,2022-03-04,1
+10910,Nike Lite Team 23,Sports & Fitness,Team Sports,Nike,9797.0,15710.0,2024-02-13,1
+10911,Yonex Pro Fitness 55,Sports & Fitness,Fitness Equipment,Yonex,3608.0,5340.0,2023-09-26,1
+10912,Adidas Lite Outdoor 75,Sports & Fitness,Outdoor Gear,Adidas,8433.0,15471.0,2025-02-27,1
+10913,Cosco Ultra Fitness 91,Sports & Fitness,Fitness Equipment,Cosco,9614.0,16186.0,2023-01-01,0
+10914,Adidas Premium Fitness 77,Sports & Fitness,Fitness Equipment,Adidas,652.0,1287.0,2024-10-16,1
+10915,Nivia Ultra Team 74,Sports & Fitness,Team Sports,Nivia,12840.0,20018.0,2024-02-14,1
+10916,Cosco Smart Fitness 29,Sports & Fitness,Fitness Equipment,Cosco,14203.0,24504.0,2023-03-26,0
+10917,Nike Smart Cycling 21,Sports & Fitness,Cycling,Nike,8071.0,14665.0,2024-03-23,1
+10918,Yonex Max Cycling 45,Sports & Fitness,Cycling,Yonex,11568.0,20341.0,2024-03-03,1
+10919,Cosco Premium Sportswear 47,Sports & Fitness,Sportswear,Cosco,2162.0,3419.0,2024-05-14,1
+10920,Vector X Smart Cycling 97,Sports & Fitness,Cycling,Vector X,15211.0,23220.0,2024-07-08,0
+10921,Nike Premium Fitness 58,Sports & Fitness,Fitness Equipment,Nike,5805.0,9461.0,2024-04-21,1
+10922,Puma Pro Team 88,Sports & Fitness,Team Sports,Puma,6424.0,11125.0,2024-12-05,1
+10923,Nike Classic Yoga 33,Sports & Fitness,Yoga,Nike,15378.0,23591.0,2024-03-12,1
+10924,Decathlon Smart Outdoor 99,Sports & Fitness,Outdoor Gear,Decathlon,2151.0,3256.0,2025-02-26,1
+10925,Vector X Ultra Cycling 6,Sports & Fitness,Cycling,Vector X,12673.0,22201.0,2024-04-04,1
+10926,Puma Premium Team 66,Sports & Fitness,Team Sports,Puma,3932.0,7325.0,2023-01-30,1
+10927,Adidas Smart Fitness 69,Sports & Fitness,Fitness Equipment,Adidas,11447.0,21569.0,2023-07-17,1
+10928,Puma Plus Fitness 88,Sports & Fitness,Fitness Equipment,Puma,14935.0,22993.0,2024-01-10,1
+10929,Puma Smart Fitness 90,Sports & Fitness,Fitness Equipment,Puma,11512.0,18937.0,2024-07-23,1
+10930,Yonex Max Team 96,Sports & Fitness,Team Sports,Yonex,11690.0,21089.0,2022-04-26,1
+10931,Vector X Premium Fitness 5,Sports & Fitness,Fitness Equipment,Vector X,11072.0,19467.0,2023-01-12,1
+10932,Adidas Essential Fitness 72,Sports & Fitness,Fitness Equipment,Adidas,2743.0,4641.0,2024-08-11,1
+10933,Nivia Classic Sportswear 50,Sports & Fitness,Sportswear,Nivia,12619.0,24621.0,2022-08-13,1
+10934,Yonex Premium Yoga 3,Sports & Fitness,Yoga,Yonex,879.0,1318.0,2022-06-18,1
+10935,Decathlon Eco Fitness 9,Sports & Fitness,Fitness Equipment,Decathlon,1947.0,3509.0,2023-11-20,1
+10936,Decathlon Max Cycling 46,Sports & Fitness,Cycling,Decathlon,13468.0,20490.0,2025-05-24,1
+10937,Nivia Essential Fitness 78,Sports & Fitness,Fitness Equipment,Nivia,6791.0,12769.0,2023-11-09,1
+10938,Yonex Classic Yoga 85,Sports & Fitness,Yoga,Yonex,10877.0,18387.0,2025-03-11,1
+10939,Puma Lite Sportswear 96,Sports & Fitness,Sportswear,Puma,8892.0,14861.0,2024-11-25,1
+10940,Nivia Lite Cycling 39,Sports & Fitness,Cycling,Nivia,4469.0,7614.0,2022-11-24,1
+10941,Cosco Pro Team 71,Sports & Fitness,Team Sports,Cosco,9088.0,17300.0,2024-11-18,1
+10942,Nike Pro Sportswear 1,Sports & Fitness,Sportswear,Nike,8763.0,15998.0,2023-09-07,1
+10943,Nike Essential Yoga 27,Sports & Fitness,Yoga,Nike,2559.0,4211.0,2024-10-26,1
+10944,Cosco Plus Team 53,Sports & Fitness,Team Sports,Cosco,312.0,480.0,2024-08-10,1
+10945,Adidas Lite Cycling 24,Sports & Fitness,Cycling,Adidas,9145.0,18230.0,2023-03-09,1
+10946,Puma Max Outdoor 24,Sports & Fitness,Outdoor Gear,Puma,1676.0,2704.0,2022-05-27,1
+10947,Decathlon Smart Cycling 60,Sports & Fitness,Cycling,Decathlon,13218.0,20052.0,2025-05-13,1
+10948,Nivia Max Fitness 33,Sports & Fitness,Fitness Equipment,Nivia,7741.0,13988.0,2022-06-29,1
+10949,Vector X Premium Team 46,Sports & Fitness,Team Sports,Vector X,10264.0,15495.0,2025-05-18,1
+10950,Puma Max Team 37,Sports & Fitness,Team Sports,Puma,4914.0,9045.0,2025-01-02,1
+10951,Cosco Ultra Sportswear 58,Sports & Fitness,Sportswear,Cosco,9762.0,13967.0,2024-07-13,1
+10952,Nivia Eco Team 20,Sports & Fitness,Team Sports,Nivia,13224.0,19084.0,2025-06-04,1
+10953,Cosco Classic Outdoor 22,Sports & Fitness,Outdoor Gear,Cosco,12337.0,18707.0,2025-05-19,1
+10954,Puma Classic Sportswear 36,Sports & Fitness,Sportswear,Puma,15010.0,23962.0,2024-10-23,1
+10955,Cosco Ultra Sportswear 60,Sports & Fitness,Sportswear,Cosco,5590.0,8341.0,2023-04-12,1
+10956,Vector X Smart Outdoor 14,Sports & Fitness,Outdoor Gear,Vector X,4099.0,7813.0,2024-10-05,1
+10957,Nike Essential Cycling 18,Sports & Fitness,Cycling,Nike,15601.0,24909.0,2022-01-18,1
+10958,Nivia Max Sportswear 94,Sports & Fitness,Sportswear,Nivia,6308.0,11353.0,2023-11-16,1
+10959,Decathlon Eco Fitness 75,Sports & Fitness,Fitness Equipment,Decathlon,12897.0,22183.0,2023-08-04,1
+10960,Puma Pro Cycling 71,Sports & Fitness,Cycling,Puma,6138.0,9940.0,2024-05-08,1
+10961,Vector X Lite Cycling 47,Sports & Fitness,Cycling,Vector X,12215.0,17466.0,2024-05-07,1
+10962,Nivia Lite Cycling 60,Sports & Fitness,Cycling,Nivia,9801.0,15584.0,2024-01-16,1
+10963,Yonex Premium Fitness 65,Sports & Fitness,Fitness Equipment,Yonex,13564.0,19906.0,2024-11-15,1
+10964,Adidas Smart Sportswear 18,Sports & Fitness,Sportswear,Adidas,8941.0,14808.0,2025-04-14,1
+10965,Adidas Ultra Sportswear 46,Sports & Fitness,Sportswear,Adidas,11093.0,16147.0,2022-05-19,1
+10966,Puma Max Yoga 34,Sports & Fitness,Yoga,Puma,8583.0,14604.0,2022-10-26,1
+10967,Puma Smart Fitness 47,Sports & Fitness,Fitness Equipment,Puma,8183.0,14126.0,2022-02-01,1
+10968,Decathlon Pro Yoga 84,Sports & Fitness,Yoga,Decathlon,9159.0,16992.0,2025-02-02,1
+10969,Nivia Essential Team 75,Sports & Fitness,Team Sports,Nivia,3706.0,6927.0,2023-12-18,1
+10970,Yonex Classic Sportswear 47,Sports & Fitness,Sportswear,Yonex,8613.0,12581.0,2025-03-13,1
+10971,Nivia Classic Fitness 29,Sports & Fitness,Fitness Equipment,Nivia,1075.0,1698.0,2022-10-10,1
+10972,Cosco Ultra Outdoor 62,Sports & Fitness,Outdoor Gear,Cosco,10988.0,19676.0,2022-03-22,1
+10973,Adidas Ultra Fitness 22,Sports & Fitness,Fitness Equipment,Adidas,11793.0,19768.0,2024-11-17,1
+10974,Nivia Plus Cycling 20,Sports & Fitness,Cycling,Nivia,7472.0,11144.0,2025-03-06,1
+10975,Nike Plus Outdoor 54,Sports & Fitness,Outdoor Gear,Nike,5134.0,8372.0,2023-01-21,1
+10976,Nike Ultra Team 87,Sports & Fitness,Team Sports,Nike,1602.0,2442.0,2023-06-05,1
+10977,Adidas Classic Sportswear 3,Sports & Fitness,Sportswear,Adidas,8324.0,15056.0,2022-06-28,1
+10978,Adidas Lite Sportswear 81,Sports & Fitness,Sportswear,Adidas,12813.0,24959.0,2025-04-22,1
+10979,Adidas Pro Cycling 22,Sports & Fitness,Cycling,Adidas,9946.0,16153.0,2023-01-24,1
+10980,Yonex Eco Sportswear 73,Sports & Fitness,Sportswear,Yonex,8683.0,15995.0,2023-09-21,1
+10981,Nivia Max Team 28,Sports & Fitness,Team Sports,Nivia,1964.0,3178.0,2022-05-05,1
+10982,Vector X Lite Yoga 29,Sports & Fitness,Yoga,Vector X,13110.0,21035.0,2025-02-06,1
+10983,Adidas Eco Cycling 99,Sports & Fitness,Cycling,Adidas,8389.0,14403.0,2022-06-23,1
+10984,Nivia Lite Team 93,Sports & Fitness,Team Sports,Nivia,3022.0,4815.0,2023-08-02,1
+10985,Nike Plus Yoga 49,Sports & Fitness,Yoga,Nike,5925.0,8528.0,2024-05-05,1
+10986,Decathlon Plus Fitness 67,Sports & Fitness,Fitness Equipment,Decathlon,453.0,848.0,2024-08-06,1
+10987,Yonex Lite Cycling 78,Sports & Fitness,Cycling,Yonex,4179.0,7008.0,2025-04-22,1
+10988,Decathlon Smart Yoga 65,Sports & Fitness,Yoga,Decathlon,3912.0,7643.0,2023-06-19,1
+10989,Vector X Lite Fitness 78,Sports & Fitness,Fitness Equipment,Vector X,4094.0,6667.0,2024-08-05,1
+10990,Yonex Smart Fitness 54,Sports & Fitness,Fitness Equipment,Yonex,11616.0,21850.0,2022-07-17,1
+10991,Yonex Plus Fitness 62,Sports & Fitness,Fitness Equipment,Yonex,2619.0,4855.0,2023-06-14,1
+10992,Cosco Eco Yoga 95,Sports & Fitness,Yoga,Cosco,6993.0,11590.0,2022-05-07,1
+10993,Nike Classic Team 18,Sports & Fitness,Team Sports,Nike,2430.0,3553.0,2023-09-17,1
+10994,Nike Essential Sportswear 77,Sports & Fitness,Sportswear,Nike,10973.0,18266.0,2023-06-05,1
+10995,Nivia Plus Yoga 1,Sports & Fitness,Yoga,Nivia,6129.0,11061.0,2025-04-29,1
+10996,Nike Smart Fitness 1,Sports & Fitness,Fitness Equipment,Nike,12827.0,19196.0,2022-02-11,1
+10997,Cosco Classic Sportswear 47,Sports & Fitness,Sportswear,Cosco,10331.0,15353.0,2023-04-18,1
+10998,Nivia Essential Yoga 69,Sports & Fitness,Yoga,Nivia,10716.0,18846.0,2023-07-20,1
+10999,Nivia Classic Outdoor 97,Sports & Fitness,Outdoor Gear,Nivia,16418.0,23926.0,2025-04-27,1
+11000,Vector X Lite Cycling 48,Sports & Fitness,Cycling,Vector X,1069.0,1661.0,2024-12-27,1
+11001,Nivia Essential Yoga 74,Sports & Fitness,Yoga,Nivia,4376.0,6726.0,2022-05-07,1
+11002,Yonex Lite Team 85,Sports & Fitness,Team Sports,Yonex,14744.0,22680.0,2024-05-24,1
+11003,Vector X Lite Sportswear 13,Sports & Fitness,Sportswear,Vector X,3826.0,6980.0,2023-11-26,1
+11004,Cosco Smart Yoga 79,Sports & Fitness,Yoga,Cosco,6199.0,11381.0,2025-06-01,1
+11005,Decathlon Lite Team 50,Sports & Fitness,Team Sports,Decathlon,1125.0,1867.0,2023-04-03,0
+11006,Nike Lite Fitness 61,Sports & Fitness,Fitness Equipment,Nike,743.0,1081.0,2023-05-24,1
+11007,Nike Max Yoga 34,Sports & Fitness,Yoga,Nike,15247.0,22684.0,2022-08-31,1
+11008,Decathlon Classic Fitness 52,Sports & Fitness,Fitness Equipment,Decathlon,8295.0,13427.0,2022-06-05,1
+11009,Penguin Lite Academic 82,Books & Media,Academic,Penguin,574.0,933.0,2024-12-18,1
+11010,Scholastic Smart Fiction 37,Books & Media,Fiction,Scholastic,98.0,151.0,2023-08-04,1
+11011,Scholastic Eco Comics 22,Books & Media,Comics,Scholastic,1606.0,2411.0,2024-04-25,1
+11012,Scholastic Pro Academic 21,Books & Media,Academic,Scholastic,1742.0,2347.0,2024-03-29,1
+11013,DC Premium Academic 86,Books & Media,Academic,DC,785.0,1104.0,2024-02-01,1
+11014,Scholastic Smart Comics 2,Books & Media,Comics,Scholastic,1117.0,1853.0,2022-01-28,1
+11015,HarperCollins Smart Fiction 37,Books & Media,Fiction,HarperCollins,466.0,715.0,2024-09-30,1
+11016,Navneet Premium Comics 36,Books & Media,Comics,Navneet,382.0,574.0,2022-11-07,1
+11017,Marvel Classic Non-Fiction 74,Books & Media,Non-Fiction,Marvel,732.0,1212.0,2022-06-10,1
+11018,DC Smart Non-Fiction 14,Books & Media,Non-Fiction,DC,1088.0,1559.0,2023-12-22,1
+11019,Classmate Premium Comics 15,Books & Media,Comics,Classmate,271.0,373.0,2022-03-29,1
+11020,Classmate Ultra Academic 49,Books & Media,Academic,Classmate,456.0,640.0,2024-09-03,1
+11021,Navneet Ultra Non-Fiction 88,Books & Media,Non-Fiction,Navneet,1425.0,2140.0,2022-09-22,1
+11022,Penguin Ultra Comics 15,Books & Media,Comics,Penguin,993.0,1355.0,2022-10-03,1
+11023,Scholastic Plus Children 41,Books & Media,Children Books,Scholastic,1388.0,2163.0,2025-01-14,1
+11024,Penguin Essential Academic 32,Books & Media,Academic,Penguin,168.0,261.0,2023-02-24,1
+11025,Navneet Max Children 71,Books & Media,Children Books,Navneet,1035.0,1403.0,2022-07-08,0
+11026,Navneet Premium Children 28,Books & Media,Children Books,Navneet,812.0,1199.0,2025-02-23,1
+11027,Rupa Plus Academic 64,Books & Media,Academic,Rupa,302.0,497.0,2022-01-04,1
+11028,Scholastic Essential Non-Fiction 27,Books & Media,Non-Fiction,Scholastic,1390.0,2139.0,2024-12-31,1
+11029,Navneet Lite Non-Fiction 14,Books & Media,Non-Fiction,Navneet,832.0,1209.0,2022-07-04,1
+11030,Marvel Eco Fiction 1,Books & Media,Fiction,Marvel,1110.0,1661.0,2022-06-15,1
+11031,Penguin Ultra Comics 48,Books & Media,Comics,Penguin,167.0,248.0,2022-11-16,1
+11032,Classmate Ultra Children 24,Books & Media,Children Books,Classmate,1385.0,2034.0,2022-08-11,0
+11033,Classmate Classic Comics 29,Books & Media,Comics,Classmate,142.0,224.0,2024-04-23,1
+11034,Penguin Smart Non-Fiction 55,Books & Media,Non-Fiction,Penguin,414.0,582.0,2022-02-02,1
+11035,Penguin Smart Comics 45,Books & Media,Comics,Penguin,346.0,494.0,2022-01-19,1
+11036,Rupa Ultra Stationery 16,Books & Media,Stationery,Rupa,1287.0,1915.0,2024-10-05,1
+11037,Navneet Pro Children 2,Books & Media,Children Books,Navneet,365.0,591.0,2022-10-31,1
+11038,HarperCollins Premium Children 47,Books & Media,Children Books,HarperCollins,1369.0,2210.0,2023-02-18,1
+11039,Rupa Smart Academic 34,Books & Media,Academic,Rupa,459.0,672.0,2022-08-11,1
+11040,Navneet Premium Children 24,Books & Media,Children Books,Navneet,1562.0,2463.0,2022-03-08,1
+11041,DC Premium Non-Fiction 47,Books & Media,Non-Fiction,DC,121.0,164.0,2024-08-04,1
+11042,Marvel Lite Academic 74,Books & Media,Academic,Marvel,744.0,1212.0,2023-11-03,1
+11043,Scholastic Max Comics 93,Books & Media,Comics,Scholastic,940.0,1392.0,2024-08-09,1
+11044,DC Classic Non-Fiction 26,Books & Media,Non-Fiction,DC,229.0,352.0,2023-08-31,1
+11045,Rupa Ultra Stationery 2,Books & Media,Stationery,Rupa,1436.0,2072.0,2024-09-19,1
+11046,Rupa Smart Children 69,Books & Media,Children Books,Rupa,1186.0,1960.0,2023-10-17,1
+11047,Classmate Essential Children 72,Books & Media,Children Books,Classmate,395.0,588.0,2022-05-20,1
+11048,DC Max Fiction 89,Books & Media,Fiction,DC,497.0,788.0,2023-10-05,1
+11049,Classmate Ultra Non-Fiction 81,Books & Media,Non-Fiction,Classmate,972.0,1485.0,2025-04-21,1
+11050,Navneet Essential Stationery 47,Books & Media,Stationery,Navneet,1391.0,2014.0,2022-02-25,1
+11051,Classmate Premium Comics 3,Books & Media,Comics,Classmate,1538.0,2295.0,2024-09-26,1
+11052,Scholastic Eco Academic 74,Books & Media,Academic,Scholastic,309.0,478.0,2025-01-11,1
+11053,Rupa Essential Comics 46,Books & Media,Comics,Rupa,1407.0,2003.0,2023-10-28,1
+11054,Marvel Ultra Comics 11,Books & Media,Comics,Marvel,1324.0,2156.0,2023-08-08,1
+11055,Marvel Lite Academic 22,Books & Media,Academic,Marvel,460.0,764.0,2025-05-15,1
+11056,DC Eco Academic 74,Books & Media,Academic,DC,315.0,437.0,2022-03-19,1
+11057,HarperCollins Lite Fiction 44,Books & Media,Fiction,HarperCollins,333.0,541.0,2023-09-04,1
+11058,Classmate Essential Academic 78,Books & Media,Academic,Classmate,1214.0,1669.0,2023-05-28,1
+11059,Marvel Premium Academic 96,Books & Media,Academic,Marvel,760.0,1156.0,2024-05-25,1
+11060,DC Lite Children 24,Books & Media,Children Books,DC,185.0,299.0,2023-09-18,1
+11061,Scholastic Essential Non-Fiction 96,Books & Media,Non-Fiction,Scholastic,1367.0,2028.0,2025-03-06,1
+11062,Scholastic Lite Fiction 51,Books & Media,Fiction,Scholastic,1663.0,2420.0,2022-04-04,1
+11063,Marvel Smart Fiction 7,Books & Media,Fiction,Marvel,1599.0,2461.0,2022-04-14,1
+11064,HarperCollins Max Children 34,Books & Media,Children Books,HarperCollins,1176.0,1622.0,2024-02-16,1
+11065,DC Essential Fiction 30,Books & Media,Fiction,DC,1520.0,2216.0,2022-03-25,1
+11066,Marvel Lite Academic 17,Books & Media,Academic,Marvel,365.0,488.0,2022-12-17,1
+11067,Penguin Pro Non-Fiction 85,Books & Media,Non-Fiction,Penguin,967.0,1442.0,2024-03-18,1
+11068,Marvel Ultra Academic 70,Books & Media,Academic,Marvel,1125.0,1825.0,2023-12-01,0
+11069,Marvel Lite Comics 90,Books & Media,Comics,Marvel,186.0,290.0,2023-02-19,1
+11070,Marvel Eco Comics 56,Books & Media,Comics,Marvel,341.0,549.0,2025-06-23,1
+11071,Classmate Premium Stationery 62,Books & Media,Stationery,Classmate,1381.0,2065.0,2023-11-08,1
+11072,Marvel Essential Fiction 47,Books & Media,Fiction,Marvel,1268.0,1804.0,2023-08-02,1
+11073,Classmate Pro Non-Fiction 1,Books & Media,Non-Fiction,Classmate,771.0,1230.0,2024-02-12,1
+11074,Navneet Essential Non-Fiction 61,Books & Media,Non-Fiction,Navneet,836.0,1201.0,2022-05-07,1
+11075,Marvel Ultra Stationery 39,Books & Media,Stationery,Marvel,804.0,1285.0,2024-06-14,1
+11076,Classmate Eco Children 30,Books & Media,Children Books,Classmate,654.0,903.0,2024-12-24,1
+11077,Navneet Plus Comics 53,Books & Media,Comics,Navneet,1132.0,1808.0,2024-04-10,1
+11078,DC Plus Children 21,Books & Media,Children Books,DC,243.0,341.0,2024-09-08,1
+11079,DC Classic Stationery 29,Books & Media,Stationery,DC,307.0,440.0,2024-07-08,1
+11080,Scholastic Smart Children 98,Books & Media,Children Books,Scholastic,752.0,1180.0,2022-10-02,1
+11081,Classmate Essential Comics 84,Books & Media,Comics,Classmate,1092.0,1662.0,2023-07-31,1
+11082,DC Plus Academic 9,Books & Media,Academic,DC,589.0,945.0,2022-10-19,1
+11083,HarperCollins Ultra Academic 80,Books & Media,Academic,HarperCollins,742.0,1230.0,2023-03-09,1
+11084,Marvel Plus Stationery 42,Books & Media,Stationery,Marvel,1185.0,1621.0,2023-08-02,1
+11085,Penguin Lite Fiction 14,Books & Media,Fiction,Penguin,1208.0,1722.0,2023-06-15,1
+11086,Marvel Pro Non-Fiction 30,Books & Media,Non-Fiction,Marvel,1291.0,1746.0,2022-05-02,1
+11087,Marvel Plus Fiction 44,Books & Media,Fiction,Marvel,323.0,519.0,2023-06-29,1
+11088,Navneet Ultra Children 90,Books & Media,Children Books,Navneet,402.0,644.0,2024-04-28,1
+11089,HarperCollins Lite Academic 8,Books & Media,Academic,HarperCollins,503.0,769.0,2023-04-23,1
+11090,HarperCollins Smart Children 61,Books & Media,Children Books,HarperCollins,1188.0,1765.0,2022-07-14,1
+11091,DC Pro Academic 16,Books & Media,Academic,DC,597.0,832.0,2025-03-23,0
+11092,Scholastic Classic Stationery 99,Books & Media,Stationery,Scholastic,126.0,179.0,2022-03-27,0
+11093,Penguin Plus Non-Fiction 59,Books & Media,Non-Fiction,Penguin,1016.0,1667.0,2024-11-27,1
+11094,Scholastic Ultra Fiction 50,Books & Media,Fiction,Scholastic,1391.0,2190.0,2022-04-29,1
+11095,Navneet Lite Academic 81,Books & Media,Academic,Navneet,1295.0,1991.0,2022-05-04,1
+11096,HarperCollins Essential Stationery 62,Books & Media,Stationery,HarperCollins,444.0,724.0,2024-07-31,1
+11097,Navneet Pro Non-Fiction 86,Books & Media,Non-Fiction,Navneet,1138.0,1709.0,2024-11-01,1
+11098,Scholastic Classic Fiction 42,Books & Media,Fiction,Scholastic,249.0,365.0,2023-12-11,1
+11099,HarperCollins Classic Academic 32,Books & Media,Academic,HarperCollins,747.0,1204.0,2024-01-19,1
+11100,Marvel Eco Fiction 20,Books & Media,Fiction,Marvel,978.0,1411.0,2023-12-18,1
+11101,Scholastic Lite Fiction 64,Books & Media,Fiction,Scholastic,1792.0,2443.0,2023-02-25,1
+11102,Navneet Pro Comics 8,Books & Media,Comics,Navneet,828.0,1113.0,2022-06-05,1
+11103,HarperCollins Lite Non-Fiction 63,Books & Media,Non-Fiction,HarperCollins,1148.0,1875.0,2023-03-28,1
+11104,Navneet Ultra Comics 94,Books & Media,Comics,Navneet,479.0,771.0,2024-04-28,1
+11105,DC Premium Stationery 93,Books & Media,Stationery,DC,491.0,800.0,2024-08-15,1
+11106,Marvel Ultra Fiction 72,Books & Media,Fiction,Marvel,1201.0,1909.0,2025-01-12,1
+11107,Marvel Plus Stationery 73,Books & Media,Stationery,Marvel,86.0,142.0,2024-07-09,1
+11108,Navneet Ultra Academic 36,Books & Media,Academic,Navneet,1298.0,1843.0,2025-05-20,1
+11109,Rupa Max Comics 68,Books & Media,Comics,Rupa,1479.0,2090.0,2024-02-06,1
+11110,Classmate Smart Academic 47,Books & Media,Academic,Classmate,1608.0,2194.0,2023-03-25,1
+11111,DC Lite Stationery 3,Books & Media,Stationery,DC,1196.0,1788.0,2024-01-08,1
+11112,Scholastic Premium Academic 93,Books & Media,Academic,Scholastic,236.0,331.0,2022-09-29,1
+11113,DC Plus Comics 68,Books & Media,Comics,DC,88.0,129.0,2024-04-17,1
+11114,Rupa Eco Comics 37,Books & Media,Comics,Rupa,543.0,822.0,2022-10-14,1
+11115,Navneet Max Stationery 13,Books & Media,Stationery,Navneet,572.0,812.0,2022-05-19,1
+11116,Penguin Lite Fiction 23,Books & Media,Fiction,Penguin,1399.0,1883.0,2024-12-14,1
+11117,HarperCollins Ultra Non-Fiction 25,Books & Media,Non-Fiction,HarperCollins,1410.0,2266.0,2023-04-15,1
+11118,DC Ultra Comics 68,Books & Media,Comics,DC,1125.0,1702.0,2024-08-31,1
+11119,Classmate Pro Comics 47,Books & Media,Comics,Classmate,1618.0,2241.0,2024-01-03,1
+11120,HarperCollins Pro Stationery 27,Books & Media,Stationery,HarperCollins,206.0,289.0,2024-10-27,1
+11121,Marvel Pro Fiction 47,Books & Media,Fiction,Marvel,1494.0,2006.0,2024-12-14,1
+11122,Navneet Pro Children 79,Books & Media,Children Books,Navneet,900.0,1498.0,2025-05-28,1
+11123,HarperCollins Essential Fiction 10,Books & Media,Fiction,HarperCollins,1446.0,2153.0,2024-11-10,0
+11124,HarperCollins Max Comics 93,Books & Media,Comics,HarperCollins,158.0,252.0,2024-02-22,1
+11125,Scholastic Plus Children 68,Books & Media,Children Books,Scholastic,1126.0,1537.0,2024-03-31,1
+11126,Rupa Smart Comics 96,Books & Media,Comics,Rupa,199.0,324.0,2022-02-03,1
+11127,HarperCollins Eco Stationery 46,Books & Media,Stationery,HarperCollins,1067.0,1705.0,2025-03-31,1
+11128,DC Max Stationery 22,Books & Media,Stationery,DC,1467.0,2209.0,2024-11-24,1
+11129,DC Smart Comics 44,Books & Media,Comics,DC,919.0,1341.0,2022-12-08,1
+11130,Marvel Premium Comics 41,Books & Media,Comics,Marvel,589.0,860.0,2022-08-19,1
+11131,Navneet Classic Academic 98,Books & Media,Academic,Navneet,1290.0,1956.0,2024-06-15,1
+11132,Navneet Eco Stationery 31,Books & Media,Stationery,Navneet,1532.0,2241.0,2023-01-30,1
+11133,DC Smart Non-Fiction 96,Books & Media,Non-Fiction,DC,1020.0,1556.0,2023-03-10,1
+11134,Marvel Classic Children 1,Books & Media,Children Books,Marvel,979.0,1519.0,2022-01-08,1
+11135,Penguin Smart Academic 18,Books & Media,Academic,Penguin,450.0,669.0,2025-01-14,0
+11136,Penguin Essential Academic 29,Books & Media,Academic,Penguin,242.0,349.0,2023-12-24,1
+11137,Penguin Essential Academic 71,Books & Media,Academic,Penguin,828.0,1269.0,2023-05-27,1
+11138,Rupa Max Comics 5,Books & Media,Comics,Rupa,1571.0,2380.0,2022-07-01,1
+11139,Rupa Essential Non-Fiction 47,Books & Media,Non-Fiction,Rupa,1270.0,1884.0,2024-03-18,1
+11140,Scholastic Essential Non-Fiction 39,Books & Media,Non-Fiction,Scholastic,1199.0,1621.0,2022-02-09,1
+11141,Scholastic Max Children 93,Books & Media,Children Books,Scholastic,494.0,710.0,2024-08-10,1
+11142,Rupa Ultra Children 89,Books & Media,Children Books,Rupa,916.0,1233.0,2022-10-02,1
+11143,Classmate Pro Fiction 94,Books & Media,Fiction,Classmate,308.0,435.0,2023-06-20,1
+11144,HarperCollins Pro Children 99,Books & Media,Children Books,HarperCollins,1702.0,2431.0,2023-03-11,1
+11145,DC Max Children 99,Books & Media,Children Books,DC,905.0,1256.0,2023-04-18,1
+11146,Penguin Classic Stationery 7,Books & Media,Stationery,Penguin,1108.0,1565.0,2024-07-09,1
+11147,Navneet Smart Fiction 73,Books & Media,Fiction,Navneet,401.0,596.0,2024-09-18,1
+11148,Scholastic Lite Comics 7,Books & Media,Comics,Scholastic,84.0,112.0,2023-12-26,1
+11149,Marvel Eco Children 74,Books & Media,Children Books,Marvel,465.0,625.0,2022-04-19,1
+11150,DC Essential Non-Fiction 51,Books & Media,Non-Fiction,DC,250.0,358.0,2022-03-09,1
+11151,HarperCollins Ultra Academic 74,Books & Media,Academic,HarperCollins,1345.0,2025.0,2022-07-20,1
+11152,DC Essential Comics 11,Books & Media,Comics,DC,938.0,1329.0,2024-02-28,1
+11153,Rupa Lite Children 62,Books & Media,Children Books,Rupa,1612.0,2335.0,2024-05-09,1
+11154,DC Eco Children 26,Books & Media,Children Books,DC,202.0,308.0,2022-12-14,1
+11155,Scholastic Plus Stationery 10,Books & Media,Stationery,Scholastic,260.0,372.0,2024-04-24,1
+11156,Navneet Eco Children 12,Books & Media,Children Books,Navneet,815.0,1317.0,2023-09-12,1
+11157,DC Premium Children 45,Books & Media,Children Books,DC,828.0,1284.0,2023-07-19,1
+11158,Penguin Essential Academic 22,Books & Media,Academic,Penguin,1813.0,2482.0,2022-12-15,0
+11159,Marvel Eco Comics 19,Books & Media,Comics,Marvel,524.0,758.0,2024-08-21,1
+11160,Scholastic Premium Non-Fiction 20,Books & Media,Non-Fiction,Scholastic,765.0,1111.0,2022-05-26,1
+11161,HarperCollins Pro Fiction 32,Books & Media,Fiction,HarperCollins,1464.0,2277.0,2023-07-03,0
+11162,Classmate Pro Non-Fiction 44,Books & Media,Non-Fiction,Classmate,1096.0,1558.0,2022-12-28,1
+11163,Classmate Ultra Fiction 61,Books & Media,Fiction,Classmate,1260.0,2076.0,2024-05-15,1
+11164,Scholastic Plus Non-Fiction 70,Books & Media,Non-Fiction,Scholastic,1552.0,2070.0,2023-09-13,1
+11165,Marvel Eco Academic 94,Books & Media,Academic,Marvel,1207.0,1626.0,2024-05-01,0
+11166,Penguin Classic Stationery 75,Books & Media,Stationery,Penguin,531.0,717.0,2022-02-27,1
+11167,Penguin Essential Comics 22,Books & Media,Comics,Penguin,1002.0,1548.0,2023-05-20,1
+11168,Classmate Pro Non-Fiction 60,Books & Media,Non-Fiction,Classmate,259.0,374.0,2024-02-04,1
+11169,HarperCollins Classic Fiction 85,Books & Media,Fiction,HarperCollins,829.0,1194.0,2022-01-10,1
+11170,Navneet Max Stationery 3,Books & Media,Stationery,Navneet,267.0,389.0,2023-01-20,1
+11171,DC Plus Stationery 49,Books & Media,Stationery,DC,1406.0,1902.0,2022-09-27,1
+11172,HarperCollins Premium Stationery 63,Books & Media,Stationery,HarperCollins,203.0,291.0,2022-06-25,1
+11173,HarperCollins Lite Comics 26,Books & Media,Comics,HarperCollins,1533.0,2359.0,2022-11-23,1
+11174,Penguin Pro Children 32,Books & Media,Children Books,Penguin,1202.0,1728.0,2023-02-23,1
+11175,Navneet Ultra Academic 51,Books & Media,Academic,Navneet,1141.0,1524.0,2022-01-10,1
+11176,Navneet Premium Fiction 46,Books & Media,Fiction,Navneet,997.0,1626.0,2024-08-11,1
+11177,Classmate Pro Non-Fiction 81,Books & Media,Non-Fiction,Classmate,971.0,1569.0,2022-08-13,1
+11178,Penguin Smart Children 36,Books & Media,Children Books,Penguin,1345.0,1837.0,2023-05-01,1
+11179,DC Lite Academic 12,Books & Media,Academic,DC,1676.0,2265.0,2024-06-16,1
+11180,Scholastic Classic Comics 31,Books & Media,Comics,Scholastic,1006.0,1381.0,2023-10-01,1
+11181,Classmate Eco Children 43,Books & Media,Children Books,Classmate,87.0,127.0,2024-11-29,1
+11182,Scholastic Lite Non-Fiction 75,Books & Media,Non-Fiction,Scholastic,546.0,807.0,2024-10-25,1
+11183,Rupa Essential Non-Fiction 89,Books & Media,Non-Fiction,Rupa,1103.0,1484.0,2022-04-02,1
+11184,Rupa Classic Comics 99,Books & Media,Comics,Rupa,262.0,394.0,2025-01-04,1
+11185,Rupa Premium Comics 9,Books & Media,Comics,Rupa,591.0,923.0,2022-02-23,1
+11186,HarperCollins Lite Stationery 41,Books & Media,Stationery,HarperCollins,1037.0,1664.0,2022-01-24,1
+11187,Penguin Premium Non-Fiction 53,Books & Media,Non-Fiction,Penguin,1207.0,1761.0,2025-03-21,0
+11188,Marvel Essential Academic 20,Books & Media,Academic,Marvel,1215.0,1714.0,2025-01-05,1
+11189,Rupa Lite Fiction 4,Books & Media,Fiction,Rupa,527.0,834.0,2024-01-05,1
+11190,Classmate Eco Comics 73,Books & Media,Comics,Classmate,737.0,1170.0,2024-01-02,1
+11191,Scholastic Plus Comics 88,Books & Media,Comics,Scholastic,1288.0,2073.0,2024-06-24,1
+11192,Marvel Lite Fiction 65,Books & Media,Fiction,Marvel,1576.0,2299.0,2023-06-17,1
+11193,Navneet Lite Children 50,Books & Media,Children Books,Navneet,573.0,864.0,2022-05-27,1
+11194,Rupa Plus Non-Fiction 29,Books & Media,Non-Fiction,Rupa,653.0,990.0,2022-01-27,1
+11195,Classmate Classic Fiction 29,Books & Media,Fiction,Classmate,1159.0,1792.0,2023-02-19,1
+11196,Scholastic Max Non-Fiction 23,Books & Media,Non-Fiction,Scholastic,724.0,998.0,2024-10-19,1
+11197,Marvel Premium Children 59,Books & Media,Children Books,Marvel,825.0,1132.0,2024-02-28,1
+11198,DC Pro Children 78,Books & Media,Children Books,DC,1560.0,2235.0,2024-11-27,1
+11199,Navneet Classic Children 79,Books & Media,Children Books,Navneet,351.0,470.0,2025-03-19,0
+11200,Penguin Smart Comics 14,Books & Media,Comics,Penguin,1079.0,1649.0,2022-04-23,1
+11201,Scholastic Smart Fiction 69,Books & Media,Fiction,Scholastic,677.0,916.0,2024-12-13,1
+11202,Penguin Smart Stationery 50,Books & Media,Stationery,Penguin,761.0,1082.0,2022-11-07,1
+11203,Penguin Plus Stationery 38,Books & Media,Stationery,Penguin,1136.0,1724.0,2024-01-22,1
+11204,Classmate Ultra Academic 22,Books & Media,Academic,Classmate,699.0,974.0,2023-10-31,1
+11205,Penguin Smart Comics 19,Books & Media,Comics,Penguin,1684.0,2470.0,2023-05-20,1
+11206,Marvel Max Stationery 93,Books & Media,Stationery,Marvel,1276.0,1751.0,2023-01-31,1
+11207,Rupa Classic Non-Fiction 53,Books & Media,Non-Fiction,Rupa,943.0,1264.0,2023-03-10,1
+11208,Rupa Ultra Fiction 76,Books & Media,Fiction,Rupa,794.0,1312.0,2023-03-01,1
+11209,Marvel Max Non-Fiction 33,Books & Media,Non-Fiction,Marvel,760.0,1021.0,2022-08-03,1
+11210,Rupa Max Stationery 12,Books & Media,Stationery,Rupa,120.0,173.0,2023-10-14,1
+11211,Navneet Max Children 68,Books & Media,Children Books,Navneet,361.0,483.0,2022-05-26,1
+11212,Rupa Classic Stationery 71,Books & Media,Stationery,Rupa,1304.0,1914.0,2023-10-13,1
+11213,Navneet Eco Non-Fiction 85,Books & Media,Non-Fiction,Navneet,488.0,793.0,2025-03-01,1
+11214,Rupa Lite Non-Fiction 99,Books & Media,Non-Fiction,Rupa,229.0,378.0,2023-03-22,1
