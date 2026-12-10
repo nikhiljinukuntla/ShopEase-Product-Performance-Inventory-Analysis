@@ -45,7 +45,7 @@ Leadership sees an inventory imbalance: some fast-selling products run low on st
 | Class A products at or below reorder point | 68 of 256 |
 | Discounts | 65% of order lines are discounted (₹18.3 Cr given away); line margin falls from 25.8% with no discount to 0.6% at a 25% discount |
 
-Full write-up: `docs/10_Key_Findings.pdf`.
+Full write-up: [`Docs/Key_Findings.pdf`](Docs/Key_Findings.pdf).
 
 ---
 
@@ -86,30 +86,33 @@ Full write-up: `docs/10_Key_Findings.pdf`.
 ## 5. Project Structure
 
 ```
-ShopEase_Product_Inventory_Analysis/
-├── data/
-│   ├── raw/                      # Original synthetic CSVs (5 tables)
-│   └── cleaned/                  # Analysis-ready CSVs (7 files, incl. sales_master, product_performance)
-├── scripts/
-│   └── python/
-│       └── 01_generate_synthetic_data.py    # data generator (SEED = 42)
-├── notebooks/
-│   ├── 01_Data_Cleaning.ipynb
-│   └── 02_Exploratory_Data_Analysis.ipynb
-├── sql/
+ShopEase-Product-Performance-Inventory-Analysis/
+├── Data/
+│   ├── Raw/                      # Original synthetic CSVs (5 tables)
+│   └── Cleaned/                  # Analysis-ready CSVs (6 stored; sales_master.csv is built by the cleaning notebook)
+├── Scripts/
+│   ├── python/
+│   │   └── 01_generate_synthetic_data.py    # data generator (SEED = 42)
+│   └── notebooks/
+│       ├── Data_Cleaning.ipynb
+│       └── Exploratory_Data_Analysis.ipynb
+├── Sql/
 │   ├── 01_schema_and_load.sql
 │   ├── 02_product_performance_analysis.sql
 │   └── 03_inventory_and_risk_analysis.sql
-├── dashboards/
+├── Dashboards/
 │   ├── ShopEase_Product_Inventory_Dashboards.pbix
 │   ├── ShopEase_Product_Inventory_Dashboards.pdf
-│   └── images/                   # dashboard screenshots
-├── docs/                         # Key findings, presentation, summaries
-├── outputs/                      # EDA charts and insight CSVs
-├── README.md
-├── METHODOLOGY.md
-├── REQUIREMENTS.md
-└── WORKFLOW.md
+│   └── 01_Product_Performance.png, 02_Inventory_Health.png
+├── Docs/
+│   ├── Key_Findings.pdf
+│   ├── ShopEase_Project_Presentation.pptx
+│   ├── METHODOLOGY.md
+│   ├── WORKFLOW.md
+│   └── REQUIREMENTS.md
+├── Outputs/                      # EDA charts
+├── LICENSE
+└── README.md
 ```
 
 ---
@@ -118,24 +121,24 @@ ShopEase_Product_Inventory_Analysis/
 
 ### Python
 ```bash
-pip install pandas numpy faker matplotlib seaborn scipy jupyter    # see REQUIREMENTS.md
-python scripts/python/01_generate_synthetic_data.py                # optional: regenerates data/raw (SEED = 42)
+pip install pandas numpy faker matplotlib seaborn jupyter    # see Docs/REQUIREMENTS.md
+python Scripts/python/01_generate_synthetic_data.py                # optional: regenerates the raw CSVs (SEED = 42)
 jupyter notebook
 ```
-1. Run `notebooks/01_Data_Cleaning.ipynb`: reads the raw CSVs, writes 7 files to the cleaned folder.
-2. Run `notebooks/02_Exploratory_Data_Analysis.ipynb`: reads the cleaned CSVs and produces the charts and insight tables.
+1. Run `Scripts/notebooks/Data_Cleaning.ipynb`: reads the raw CSVs and writes 7 files to `Data/Cleaned`, including `sales_master.csv` (about 33 MB, so it is not stored in the repo).
+2. Run `Scripts/notebooks/Exploratory_Data_Analysis.ipynb`: reads the cleaned CSVs and produces the charts and insight tables.
 
 The notebooks set `RAW_DIR` and `CLEANED_DIR` in their first code cell; change them to the folders on your machine.
 
 ### MySQL 8
 1. Check the upload folder: `SHOW VARIABLES LIKE 'secure_file_priv';` and copy the cleaned CSVs there (or edit the paths in the script).
-2. Run `sql/01_schema_and_load.sql` (creates `shopease_analytics`, 5 tables, loads CSVs, validates row counts).
+2. Run `Sql/01_schema_and_load.sql` (creates `shopease_analytics`, 5 tables, loads CSVs, validates row counts).
 3. Run `02_product_performance_analysis.sql` (creates `vw_product_performance`, then the analysis queries).
 4. Run `03_inventory_and_risk_analysis.sql`.
 5. Reconciliation: Delivered revenue from `fact_order_items` must equal **₹252.20 Cr**.
 
 ### Power BI
-Open `dashboards/ShopEase_Product_Inventory_Dashboards.pbix`, or rebuild it with `docs/07_PowerBI_Dashboard_Build_Guide.pdf`.
+Open `Dashboards/ShopEase_Product_Inventory_Dashboards.pbix`. A PDF export and screenshots of both pages are in the same folder.
 If prompted, point the data source folder to `Data/Cleaned`.
 
 ---
@@ -143,6 +146,10 @@ If prompted, point the data source folder to `Data/Cleaned`.
 ## 7. Dashboards
 
 Palette: Dark Green `#1F3D2B` · Cream `#E8DCC4` · Purple `#8B5CF6`
+
+![Product Performance dashboard](Dashboards/01_Product_Performance.png)
+
+![Inventory Health dashboard](Dashboards/02_Inventory_Health.png)
 
 **Page 1 – Product Performance**
 - KPI cards: Total Orders, Total Revenue, Products Sold, Gross Margin %, Catalog Products, Average Order Value
@@ -180,6 +187,11 @@ Key DAX measures: `Festive Revenue`, `Total Revenue`, `Total Profit`, `Gross Mar
 - Product costs are current catalogue costs, not historical landed costs.
 - Returns are captured via order status only; no return reasons.
 - No customer lifetime value or cohort analysis (out of scope).
-- `docs/09_Interview_Explanation.pdf` – full walkthrough and Q&A
-- `docs/10_Key_Findings.pdf` – insights to speak from
-- `docs/11_Resume_LinkedIn_Summaries.md` – resume and LinkedIn text
+
+---
+
+## 10. Documentation
+
+- [`Docs/Key_Findings.pdf`](Docs/Key_Findings.pdf) – insights and recommendations
+- [`Docs/ShopEase_Project_Presentation.pptx`](Docs/ShopEase_Project_Presentation.pptx) – project presentation
+- [`Docs/METHODOLOGY.md`](Docs/METHODOLOGY.md), [`Docs/WORKFLOW.md`](Docs/WORKFLOW.md), [`Docs/REQUIREMENTS.md`](Docs/REQUIREMENTS.md)
